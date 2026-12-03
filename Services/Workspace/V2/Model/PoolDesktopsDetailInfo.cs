@@ -361,6 +361,12 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         public string DesktopType { get; set; }
 
         /// <summary>
+        /// 桌面池类型。  - DYNAMIC：动态池。 - STATIC：静态池。
+        /// </summary>
+        [JsonProperty("desktop_pool_type", NullValueHandling = NullValueHandling.Ignore)]
+        public string DesktopPoolType { get; set; }
+
+        /// <summary>
         /// 桌面元数据。   - image_name 创建桌面的镜像名称。 - image_cloud_service_type 镜像云服务类型。 - image_resource_type 镜像资源类型。 - image_spec_code 镜像规格编码。 - image_bill_resource_id 镜像计费资源ID。 - metering.image_id 镜像ID。 - metering.resourcespeccode 桌面资源编码。 - metering.resourcetype 桌面资源类型。 - os_bit 操作系统位数：32或64。 - os_type 操作系统类型：Linux、Windows或Others。 - desktop_os_version 操作系统版本。
         /// </summary>
         [JsonProperty("metadata", NullValueHandling = NullValueHandling.Ignore)]
@@ -599,7 +605,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         public string AgentVersion { get; set; }
 
         /// <summary>
-        /// 桌面与桌面池不一致的规格类型: - PRODUCT: 产品ID不一致 - IMAGE: 镜像ID不一致
+        /// 桌面与桌面池不一致的规格类型: - PRODUCT_ID: 产品ID不一致 - IMAGE_ID: 镜像ID不一致 - DISK_NUM: 数据盘数量不一致 - DISK_SIZE: 磁盘容量不一致 - DISK_TYPE: 磁盘类型不一致
         /// </summary>
         [JsonProperty("inconsistent_types", NullValueHandling = NullValueHandling.Ignore)]
         public List<string> InconsistentTypes { get; set; }
@@ -623,6 +629,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             sb.Append("  userList: ").Append(UserList).Append("\n");
             sb.Append("  userGroupList: ").Append(UserGroupList).Append("\n");
             sb.Append("  desktopType: ").Append(DesktopType).Append("\n");
+            sb.Append("  desktopPoolType: ").Append(DesktopPoolType).Append("\n");
             sb.Append("  metadata: ").Append(Metadata).Append("\n");
             sb.Append("  flavor: ").Append(Flavor).Append("\n");
             sb.Append("  status: ").Append(Status).Append("\n");
@@ -692,6 +699,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             if (this.UserList != input.UserList || (this.UserList != null && input.UserList != null && !this.UserList.SequenceEqual(input.UserList))) return false;
             if (this.UserGroupList != input.UserGroupList || (this.UserGroupList != null && input.UserGroupList != null && !this.UserGroupList.SequenceEqual(input.UserGroupList))) return false;
             if (this.DesktopType != input.DesktopType || (this.DesktopType != null && !this.DesktopType.Equals(input.DesktopType))) return false;
+            if (this.DesktopPoolType != input.DesktopPoolType || (this.DesktopPoolType != null && !this.DesktopPoolType.Equals(input.DesktopPoolType))) return false;
             if (this.Metadata != input.Metadata || (this.Metadata != null && input.Metadata != null && !this.Metadata.SequenceEqual(input.Metadata))) return false;
             if (this.Flavor != input.Flavor || (this.Flavor != null && !this.Flavor.Equals(input.Flavor))) return false;
             if (this.Status != input.Status || (this.Status != null && !this.Status.Equals(input.Status))) return false;
@@ -755,6 +763,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
                 if (this.UserList != null) hashCode = hashCode * 59 + this.UserList.GetHashCode();
                 if (this.UserGroupList != null) hashCode = hashCode * 59 + this.UserGroupList.GetHashCode();
                 if (this.DesktopType != null) hashCode = hashCode * 59 + this.DesktopType.GetHashCode();
+                if (this.DesktopPoolType != null) hashCode = hashCode * 59 + this.DesktopPoolType.GetHashCode();
                 if (this.Metadata != null) hashCode = hashCode * 59 + this.Metadata.GetHashCode();
                 if (this.Flavor != null) hashCode = hashCode * 59 + this.Flavor.GetHashCode();
                 if (this.Status != null) hashCode = hashCode * 59 + this.Status.GetHashCode();

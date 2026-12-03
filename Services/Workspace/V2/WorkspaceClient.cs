@@ -1237,6 +1237,78 @@ namespace HuaweiCloud.SDK.Workspace.V2
         }
         
         /// <summary>
+        /// 批量删除辅助认证策略
+        ///
+        /// 根据策略ID列表批量删除辅助认证策略。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public BatchDeleteAssistAuthConfigsResponse BatchDeleteAssistAuthConfigs(BatchDeleteAssistAuthConfigsRequest batchDeleteAssistAuthConfigsRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/assist-auth-config/batch-delete", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", batchDeleteAssistAuthConfigsRequest);
+            var response = DoHttpRequestSync("POST", request);
+            return JsonUtils.DeSerializeNull<BatchDeleteAssistAuthConfigsResponse>(response);
+        }
+
+        public SyncInvoker<BatchDeleteAssistAuthConfigsResponse> BatchDeleteAssistAuthConfigsInvoker(BatchDeleteAssistAuthConfigsRequest batchDeleteAssistAuthConfigsRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/assist-auth-config/batch-delete", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", batchDeleteAssistAuthConfigsRequest);
+            return new SyncInvoker<BatchDeleteAssistAuthConfigsResponse>(this, "POST", request, JsonUtils.DeSerializeNull<BatchDeleteAssistAuthConfigsResponse>);
+        }
+        
+        /// <summary>
+        /// 检测相关状态
+        ///
+        /// 检测相关状态。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public CheckStatusResponse CheckStatus(CheckStatusRequest checkStatusRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/auth-config/status", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", checkStatusRequest);
+            var response = DoHttpRequestSync("GET", request);
+            return JsonUtils.DeSerialize<CheckStatusResponse>(response);
+        }
+
+        public SyncInvoker<CheckStatusResponse> CheckStatusInvoker(CheckStatusRequest checkStatusRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/auth-config/status", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", checkStatusRequest);
+            return new SyncInvoker<CheckStatusResponse>(this, "GET", request, JsonUtils.DeSerialize<CheckStatusResponse>);
+        }
+        
+        /// <summary>
+        /// 创建辅助认证策略配置
+        ///
+        /// 创建辅助认证策略配置。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public CreateAssistAuthMethodConfigResponse CreateAssistAuthMethodConfig(CreateAssistAuthMethodConfigRequest createAssistAuthMethodConfigRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/assist-auth-config/method-config", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", createAssistAuthMethodConfigRequest);
+            var response = DoHttpRequestSync("POST", request);
+            return JsonUtils.DeSerialize<CreateAssistAuthMethodConfigResponse>(response);
+        }
+
+        public SyncInvoker<CreateAssistAuthMethodConfigResponse> CreateAssistAuthMethodConfigInvoker(CreateAssistAuthMethodConfigRequest createAssistAuthMethodConfigRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/assist-auth-config/method-config", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", createAssistAuthMethodConfigRequest);
+            return new SyncInvoker<CreateAssistAuthMethodConfigResponse>(this, "POST", request, JsonUtils.DeSerialize<CreateAssistAuthMethodConfigResponse>);
+        }
+        
+        /// <summary>
         /// 下载SAML 2.0元数据信息
         ///
         /// 下载SAML 2.0元数据信息。
@@ -1249,7 +1321,7 @@ namespace HuaweiCloud.SDK.Workspace.V2
             var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/auth-config/saml2/metadata", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", downloadMetadataRequest);
             var response = DoHttpRequestSync("GET", request);
-            return JsonUtils.DeSerializeNull<DownloadMetadataResponse>(response);
+            return JsonUtils.DeSerialize<DownloadMetadataResponse>(response);
         }
 
         public SyncInvoker<DownloadMetadataResponse> DownloadMetadataInvoker(DownloadMetadataRequest downloadMetadataRequest)
@@ -1257,7 +1329,7 @@ namespace HuaweiCloud.SDK.Workspace.V2
             var urlParam = new Dictionary<string, string>();
             var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/auth-config/saml2/metadata", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", downloadMetadataRequest);
-            return new SyncInvoker<DownloadMetadataResponse>(this, "GET", request, JsonUtils.DeSerializeNull<DownloadMetadataResponse>);
+            return new SyncInvoker<DownloadMetadataResponse>(this, "GET", request, JsonUtils.DeSerialize<DownloadMetadataResponse>);
         }
         
         /// <summary>
@@ -1273,7 +1345,7 @@ namespace HuaweiCloud.SDK.Workspace.V2
             var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/auth-config/saml2/sp/metadata", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", downloadSpMetadataRequest);
             var response = DoHttpRequestSync("GET", request);
-            return JsonUtils.DeSerializeNull<DownloadSpMetadataResponse>(response);
+            return JsonUtils.DeSerialize<DownloadSpMetadataResponse>(response);
         }
 
         public SyncInvoker<DownloadSpMetadataResponse> DownloadSpMetadataInvoker(DownloadSpMetadataRequest downloadSpMetadataRequest)
@@ -1281,7 +1353,31 @@ namespace HuaweiCloud.SDK.Workspace.V2
             var urlParam = new Dictionary<string, string>();
             var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/auth-config/saml2/sp/metadata", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", downloadSpMetadataRequest);
-            return new SyncInvoker<DownloadSpMetadataResponse>(this, "GET", request, JsonUtils.DeSerializeNull<DownloadSpMetadataResponse>);
+            return new SyncInvoker<DownloadSpMetadataResponse>(this, "GET", request, JsonUtils.DeSerialize<DownloadSpMetadataResponse>);
+        }
+        
+        /// <summary>
+        /// 查询辅助认证策略列表
+        ///
+        /// 查询辅助认证策略列表。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public ListAssistAuthConfigsResponse ListAssistAuthConfigs(ListAssistAuthConfigsRequest listAssistAuthConfigsRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/assist-auth-config", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listAssistAuthConfigsRequest);
+            var response = DoHttpRequestSync("GET", request);
+            return JsonUtils.DeSerialize<ListAssistAuthConfigsResponse>(response);
+        }
+
+        public SyncInvoker<ListAssistAuthConfigsResponse> ListAssistAuthConfigsInvoker(ListAssistAuthConfigsRequest listAssistAuthConfigsRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/assist-auth-config", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listAssistAuthConfigsRequest);
+            return new SyncInvoker<ListAssistAuthConfigsResponse>(this, "GET", request, JsonUtils.DeSerialize<ListAssistAuthConfigsResponse>);
         }
         
         /// <summary>
@@ -1614,7 +1710,7 @@ namespace HuaweiCloud.SDK.Workspace.V2
             var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/certmanager/private-certificate-authorities/{cert_id}/crl", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", exportCertCrlFileRequest);
             var response = DoHttpRequestSync("POST", request);
-            return JsonUtils.DeSerializeNull<ExportCertCrlFileResponse>(response);
+            return JsonUtils.DeSerialize<ExportCertCrlFileResponse>(response);
         }
 
         public SyncInvoker<ExportCertCrlFileResponse> ExportCertCrlFileInvoker(ExportCertCrlFileRequest exportCertCrlFileRequest)
@@ -1623,7 +1719,7 @@ namespace HuaweiCloud.SDK.Workspace.V2
             if (StringUtils.TryConvertToNonEmptyString(exportCertCrlFileRequest.CertId, out var valueOfCertId)) urlParam.Add("cert_id", valueOfCertId);
             var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/certmanager/private-certificate-authorities/{cert_id}/crl", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", exportCertCrlFileRequest);
-            return new SyncInvoker<ExportCertCrlFileResponse>(this, "POST", request, JsonUtils.DeSerializeNull<ExportCertCrlFileResponse>);
+            return new SyncInvoker<ExportCertCrlFileResponse>(this, "POST", request, JsonUtils.DeSerialize<ExportCertCrlFileResponse>);
         }
         
         /// <summary>
@@ -1639,7 +1735,7 @@ namespace HuaweiCloud.SDK.Workspace.V2
             var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/certmanager/private-certificate-authorities/csr", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", exportCertCsrFileRequest);
             var response = DoHttpRequestSync("POST", request);
-            return JsonUtils.DeSerializeNull<ExportCertCsrFileResponse>(response);
+            return JsonUtils.DeSerialize<ExportCertCsrFileResponse>(response);
         }
 
         public SyncInvoker<ExportCertCsrFileResponse> ExportCertCsrFileInvoker(ExportCertCsrFileRequest exportCertCsrFileRequest)
@@ -1647,7 +1743,7 @@ namespace HuaweiCloud.SDK.Workspace.V2
             var urlParam = new Dictionary<string, string>();
             var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/certmanager/private-certificate-authorities/csr", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", exportCertCsrFileRequest);
-            return new SyncInvoker<ExportCertCsrFileResponse>(this, "POST", request, JsonUtils.DeSerializeNull<ExportCertCsrFileResponse>);
+            return new SyncInvoker<ExportCertCsrFileResponse>(this, "POST", request, JsonUtils.DeSerialize<ExportCertCsrFileResponse>);
         }
         
         /// <summary>
@@ -1664,7 +1760,7 @@ namespace HuaweiCloud.SDK.Workspace.V2
             var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/certmanager/private-certificate-authorities/{cert_id}/export", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", exportCertPemFileRequest);
             var response = DoHttpRequestSync("POST", request);
-            return JsonUtils.DeSerializeNull<ExportCertPemFileResponse>(response);
+            return JsonUtils.DeSerialize<ExportCertPemFileResponse>(response);
         }
 
         public SyncInvoker<ExportCertPemFileResponse> ExportCertPemFileInvoker(ExportCertPemFileRequest exportCertPemFileRequest)
@@ -1673,7 +1769,7 @@ namespace HuaweiCloud.SDK.Workspace.V2
             if (StringUtils.TryConvertToNonEmptyString(exportCertPemFileRequest.CertId, out var valueOfCertId)) urlParam.Add("cert_id", valueOfCertId);
             var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/certmanager/private-certificate-authorities/{cert_id}/export", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", exportCertPemFileRequest);
-            return new SyncInvoker<ExportCertPemFileResponse>(this, "POST", request, JsonUtils.DeSerializeNull<ExportCertPemFileResponse>);
+            return new SyncInvoker<ExportCertPemFileResponse>(this, "POST", request, JsonUtils.DeSerialize<ExportCertPemFileResponse>);
         }
         
         /// <summary>
@@ -2216,6 +2312,30 @@ namespace HuaweiCloud.SDK.Workspace.V2
         }
         
         /// <summary>
+        /// 调整桌面归属
+        ///
+        /// 调整桌面归属。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public BatchMoveDesktopsResponse BatchMoveDesktops(BatchMoveDesktopsRequest batchMoveDesktopsRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/desktops/batch-move", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", batchMoveDesktopsRequest);
+            var response = DoHttpRequestSync("POST", request);
+            return JsonUtils.DeSerialize<BatchMoveDesktopsResponse>(response);
+        }
+
+        public SyncInvoker<BatchMoveDesktopsResponse> BatchMoveDesktopsInvoker(BatchMoveDesktopsRequest batchMoveDesktopsRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/desktops/batch-move", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", batchMoveDesktopsRequest);
+            return new SyncInvoker<BatchMoveDesktopsResponse>(this, "POST", request, JsonUtils.DeSerialize<BatchMoveDesktopsResponse>);
+        }
+        
+        /// <summary>
         /// 重建桌面
         ///
         /// 批量重建桌面系统盘。
@@ -2261,6 +2381,32 @@ namespace HuaweiCloud.SDK.Workspace.V2
             var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/desktops/action", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", batchRunDesktopsRequest);
             return new SyncInvoker<BatchRunDesktopsResponse>(this, "POST", request, JsonUtils.DeSerialize<BatchRunDesktopsResponse>);
+        }
+        
+        /// <summary>
+        /// 批量终止桌面进程
+        ///
+        /// 批量终止指定桌面上的进程。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public BatchStopDesktopProcessesResponse BatchStopDesktopProcesses(BatchStopDesktopProcessesRequest batchStopDesktopProcessesRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(batchStopDesktopProcessesRequest.DesktopId, out var valueOfDesktopId)) urlParam.Add("desktop_id", valueOfDesktopId);
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/desktops/{desktop_id}/processes/batch-stop", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", batchStopDesktopProcessesRequest);
+            var response = DoHttpRequestSync("POST", request);
+            return JsonUtils.DeSerialize<BatchStopDesktopProcessesResponse>(response);
+        }
+
+        public SyncInvoker<BatchStopDesktopProcessesResponse> BatchStopDesktopProcessesInvoker(BatchStopDesktopProcessesRequest batchStopDesktopProcessesRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(batchStopDesktopProcessesRequest.DesktopId, out var valueOfDesktopId)) urlParam.Add("desktop_id", valueOfDesktopId);
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/desktops/{desktop_id}/processes/batch-stop", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", batchStopDesktopProcessesRequest);
+            return new SyncInvoker<BatchStopDesktopProcessesResponse>(this, "POST", request, JsonUtils.DeSerialize<BatchStopDesktopProcessesResponse>);
         }
         
         /// <summary>
@@ -2585,6 +2731,32 @@ namespace HuaweiCloud.SDK.Workspace.V2
             var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/desktops/{desktop_id}/detach-info", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listDesktopDetachInfoRequest);
             return new SyncInvoker<ListDesktopDetachInfoResponse>(this, "GET", request, JsonUtils.DeSerialize<ListDesktopDetachInfoResponse>);
+        }
+        
+        /// <summary>
+        /// 获取桌面实时进程列表
+        ///
+        /// 获取指定桌面的实时进程详细信息列表。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public ListDesktopProcessesResponse ListDesktopProcesses(ListDesktopProcessesRequest listDesktopProcessesRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(listDesktopProcessesRequest.DesktopId, out var valueOfDesktopId)) urlParam.Add("desktop_id", valueOfDesktopId);
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/desktops/{desktop_id}/processes", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listDesktopProcessesRequest);
+            var response = DoHttpRequestSync("GET", request);
+            return JsonUtils.DeSerialize<ListDesktopProcessesResponse>(response);
+        }
+
+        public SyncInvoker<ListDesktopProcessesResponse> ListDesktopProcessesInvoker(ListDesktopProcessesRequest listDesktopProcessesRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(listDesktopProcessesRequest.DesktopId, out var valueOfDesktopId)) urlParam.Add("desktop_id", valueOfDesktopId);
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/desktops/{desktop_id}/processes", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listDesktopProcessesRequest);
+            return new SyncInvoker<ListDesktopProcessesResponse>(this, "GET", request, JsonUtils.DeSerialize<ListDesktopProcessesResponse>);
         }
         
         /// <summary>
@@ -3925,30 +4097,6 @@ namespace HuaweiCloud.SDK.Workspace.V2
         }
         
         /// <summary>
-        /// 导出桌面列表
-        ///
-        /// 导出桌面列表的excel文件。
-        /// 
-        /// Please refer to HUAWEI cloud API Explorer for details.
-        /// </summary>
-        public ExportDesktopListNewResponse ExportDesktopListNew(ExportDesktopListNewRequest exportDesktopListNewRequest)
-        {
-            var urlParam = new Dictionary<string, string>();
-            var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/desktops/export", urlParam);
-            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", exportDesktopListNewRequest);
-            var response = DoHttpRequestSync("GET", request);
-            return JsonUtils.DeSerialize<ExportDesktopListNewResponse>(response);
-        }
-
-        public SyncInvoker<ExportDesktopListNewResponse> ExportDesktopListNewInvoker(ExportDesktopListNewRequest exportDesktopListNewRequest)
-        {
-            var urlParam = new Dictionary<string, string>();
-            var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/desktops/export", urlParam);
-            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", exportDesktopListNewRequest);
-            return new SyncInvoker<ExportDesktopListNewResponse>(this, "GET", request, JsonUtils.DeSerialize<ExportDesktopListNewResponse>);
-        }
-        
-        /// <summary>
         /// 查询休眠类型
         ///
         /// 查询休眠类型
@@ -4470,6 +4618,54 @@ namespace HuaweiCloud.SDK.Workspace.V2
             var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/images", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listImagesRequest);
             return new SyncInvoker<ListImagesResponse>(this, "GET", request, JsonUtils.DeSerialize<ListImagesResponse>);
+        }
+        
+        /// <summary>
+        /// 根据Agent版本和操作系统类型统计镜像数量
+        ///
+        /// 根据(agent_version, os_type)列表批量统计镜像数量。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public CountImagesByAgentVersionAndOsTypeResponse CountImagesByAgentVersionAndOsType(CountImagesByAgentVersionAndOsTypeRequest countImagesByAgentVersionAndOsTypeRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/images/statistics/by-version", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", countImagesByAgentVersionAndOsTypeRequest);
+            var response = DoHttpRequestSync("POST", request);
+            return JsonUtils.DeSerialize<CountImagesByAgentVersionAndOsTypeResponse>(response);
+        }
+
+        public SyncInvoker<CountImagesByAgentVersionAndOsTypeResponse> CountImagesByAgentVersionAndOsTypeInvoker(CountImagesByAgentVersionAndOsTypeRequest countImagesByAgentVersionAndOsTypeRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/images/statistics/by-version", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", countImagesByAgentVersionAndOsTypeRequest);
+            return new SyncInvoker<CountImagesByAgentVersionAndOsTypeResponse>(this, "POST", request, JsonUtils.DeSerialize<CountImagesByAgentVersionAndOsTypeResponse>);
+        }
+        
+        /// <summary>
+        /// 导出镜像列表
+        ///
+        /// 根据筛选条件导出镜像列表Excel，返回导出任务ID。支持按agent_version筛选。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public ExportImagesResponse ExportImages(ExportImagesRequest exportImagesRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/images/export", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", exportImagesRequest);
+            var response = DoHttpRequestSync("GET", request);
+            return JsonUtils.DeSerialize<ExportImagesResponse>(response);
+        }
+
+        public SyncInvoker<ExportImagesResponse> ExportImagesInvoker(ExportImagesRequest exportImagesRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/images/export", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", exportImagesRequest);
+            return new SyncInvoker<ExportImagesResponse>(this, "GET", request, JsonUtils.DeSerialize<ExportImagesResponse>);
         }
         
         /// <summary>
@@ -7174,6 +7370,32 @@ namespace HuaweiCloud.SDK.Workspace.V2
         }
         
         /// <summary>
+        /// 根据升级记录详情重试
+        ///
+        /// 根据升级记录详情重试
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public RetryUpgradeRecordDetailResponse RetryUpgradeRecordDetail(RetryUpgradeRecordDetailRequest retryUpgradeRecordDetailRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(retryUpgradeRecordDetailRequest.RecordId, out var valueOfRecordId)) urlParam.Add("record_id", valueOfRecordId);
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/upgrade-record-details/{record_id}/retry", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", retryUpgradeRecordDetailRequest);
+            var response = DoHttpRequestSync("POST", request);
+            return JsonUtils.DeSerialize<RetryUpgradeRecordDetailResponse>(response);
+        }
+
+        public SyncInvoker<RetryUpgradeRecordDetailResponse> RetryUpgradeRecordDetailInvoker(RetryUpgradeRecordDetailRequest retryUpgradeRecordDetailRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(retryUpgradeRecordDetailRequest.RecordId, out var valueOfRecordId)) urlParam.Add("record_id", valueOfRecordId);
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/upgrade-record-details/{record_id}/retry", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", retryUpgradeRecordDetailRequest);
+            return new SyncInvoker<RetryUpgradeRecordDetailResponse>(this, "POST", request, JsonUtils.DeSerialize<RetryUpgradeRecordDetailResponse>);
+        }
+        
+        /// <summary>
         /// 查询升级任务详情
         ///
         /// 根据任务ID查询升级任务详情。
@@ -8218,6 +8440,59 @@ namespace HuaweiCloud.SDK.Workspace.V2
         }
         
         /// <summary>
+        /// 查询技能安装事件流水
+        ///
+        /// 查询技能安装事件流水列表（数据源：tbl_skill_installation_event 事件流水表）。
+        /// 一次安装/升级可能经历多次尝试（失败→重试→成功），流水表完整呈现每次操作的过程与终态。
+        /// 支持按实例、技能、技能包（匹配 from_package_id 或 to_package_id）、操作类型、操作结果、时间范围组合过滤；
+        /// 租户隔离通过 IAM Token 隐式实现，无需显式传 domainId。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public ListSkillInstallationEventsResponse ListSkillInstallationEvents(ListSkillInstallationEventsRequest listSkillInstallationEventsRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v3/ai-agents/skill-installation-events/query", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listSkillInstallationEventsRequest);
+            var response = DoHttpRequestSync("POST", request);
+            return JsonUtils.DeSerialize<ListSkillInstallationEventsResponse>(response);
+        }
+
+        public SyncInvoker<ListSkillInstallationEventsResponse> ListSkillInstallationEventsInvoker(ListSkillInstallationEventsRequest listSkillInstallationEventsRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v3/ai-agents/skill-installation-events/query", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listSkillInstallationEventsRequest);
+            return new SyncInvoker<ListSkillInstallationEventsResponse>(this, "POST", request, JsonUtils.DeSerialize<ListSkillInstallationEventsResponse>);
+        }
+        
+        /// <summary>
+        /// 查询技能安装状态
+        ///
+        /// 查询技能安装状态列表（数据源：tbl_skill_installation 当前状态表）。
+        /// 支持按实例、技能、技能包、安装状态、时间范围组合过滤，所有过滤条件均可选；
+        /// 租户隔离通过 IAM Token 隐式实现，无需显式传 domainId。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public ListSkillInstallationsResponse ListSkillInstallations(ListSkillInstallationsRequest listSkillInstallationsRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v3/ai-agents/skill-installations/query", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listSkillInstallationsRequest);
+            var response = DoHttpRequestSync("POST", request);
+            return JsonUtils.DeSerialize<ListSkillInstallationsResponse>(response);
+        }
+
+        public SyncInvoker<ListSkillInstallationsResponse> ListSkillInstallationsInvoker(ListSkillInstallationsRequest listSkillInstallationsRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v3/ai-agents/skill-installations/query", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listSkillInstallationsRequest);
+            return new SyncInvoker<ListSkillInstallationsResponse>(this, "POST", request, JsonUtils.DeSerialize<ListSkillInstallationsResponse>);
+        }
+        
+        /// <summary>
         /// 批量查询技能包
         ///
         /// 根据技能ID列表批量查询当前生效的技能包信息。
@@ -8759,6 +9034,54 @@ namespace HuaweiCloud.SDK.Workspace.V2
             var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/snapshots", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listDesktopSnapshotRequest);
             return new SyncInvoker<ListDesktopSnapshotResponse>(this, "GET", request, JsonUtils.DeSerialize<ListDesktopSnapshotResponse>);
+        }
+        
+        /// <summary>
+        /// 查询限速配额
+        ///
+        /// 查询租户的限速配额信息，支持按站点过滤。未配置的站点返回默认值100MB/s。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public ShowSpeedLimitQuotasResponse ShowSpeedLimitQuotas(ShowSpeedLimitQuotasRequest showSpeedLimitQuotasRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/sites/bandwidth-quota/configurations", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", showSpeedLimitQuotasRequest);
+            var response = DoHttpRequestSync("GET", request);
+            return JsonUtils.DeSerialize<ShowSpeedLimitQuotasResponse>(response);
+        }
+
+        public SyncInvoker<ShowSpeedLimitQuotasResponse> ShowSpeedLimitQuotasInvoker(ShowSpeedLimitQuotasRequest showSpeedLimitQuotasRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/sites/bandwidth-quota/configurations", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", showSpeedLimitQuotasRequest);
+            return new SyncInvoker<ShowSpeedLimitQuotasResponse>(this, "GET", request, JsonUtils.DeSerialize<ShowSpeedLimitQuotasResponse>);
+        }
+        
+        /// <summary>
+        /// 更新限速配额
+        ///
+        /// 更新租户的限速配额信息，支持批量upsert操作。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public UpdateSpeedLimitQuotasResponse UpdateSpeedLimitQuotas(UpdateSpeedLimitQuotasRequest updateSpeedLimitQuotasRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/sites/bandwidth-quota/configurations", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", updateSpeedLimitQuotasRequest);
+            var response = DoHttpRequestSync("PUT", request);
+            return JsonUtils.DeSerialize<UpdateSpeedLimitQuotasResponse>(response);
+        }
+
+        public SyncInvoker<UpdateSpeedLimitQuotasResponse> UpdateSpeedLimitQuotasInvoker(UpdateSpeedLimitQuotasRequest updateSpeedLimitQuotasRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/sites/bandwidth-quota/configurations", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", updateSpeedLimitQuotasRequest);
+            return new SyncInvoker<UpdateSpeedLimitQuotasResponse>(this, "PUT", request, JsonUtils.DeSerialize<UpdateSpeedLimitQuotasResponse>);
         }
         
         /// <summary>
@@ -9351,6 +9674,78 @@ namespace HuaweiCloud.SDK.Workspace.V2
         }
         
         /// <summary>
+        /// 导出客户端版本用户列表
+        ///
+        /// 创建客户端版本用户列表导出任务。创建后根据taskId调用ListExportTasks查询任务状态，调用DownloadExportFile下载导出文件。数据来源于离线统计表，每小时刷新一次。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public ExportClientVersionUsersResponse ExportClientVersionUsers(ExportClientVersionUsersRequest exportClientVersionUsersRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/users/list-by-version/export", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", exportClientVersionUsersRequest);
+            var response = DoHttpRequestSync("GET", request);
+            return JsonUtils.DeSerialize<ExportClientVersionUsersResponse>(response);
+        }
+
+        public SyncInvoker<ExportClientVersionUsersResponse> ExportClientVersionUsersInvoker(ExportClientVersionUsersRequest exportClientVersionUsersRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/users/list-by-version/export", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", exportClientVersionUsersRequest);
+            return new SyncInvoker<ExportClientVersionUsersResponse>(this, "GET", request, JsonUtils.DeSerialize<ExportClientVersionUsersResponse>);
+        }
+        
+        /// <summary>
+        /// 查询客户端版本用户统计
+        ///
+        /// 根据租户ID和客户端版本号列表，统计每个版本号下的用户数量。数据来源于离线统计表，每小时刷新一次。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public ListClientVersionStatisticsResponse ListClientVersionStatistics(ListClientVersionStatisticsRequest listClientVersionStatisticsRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/users/statistics/by-version", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json;charset=UTF-8", listClientVersionStatisticsRequest);
+            var response = DoHttpRequestSync("POST", request);
+            return JsonUtils.DeSerialize<ListClientVersionStatisticsResponse>(response);
+        }
+
+        public SyncInvoker<ListClientVersionStatisticsResponse> ListClientVersionStatisticsInvoker(ListClientVersionStatisticsRequest listClientVersionStatisticsRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/users/statistics/by-version", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json;charset=UTF-8", listClientVersionStatisticsRequest);
+            return new SyncInvoker<ListClientVersionStatisticsResponse>(this, "POST", request, JsonUtils.DeSerialize<ListClientVersionStatisticsResponse>);
+        }
+        
+        /// <summary>
+        /// 查询客户端版本用户列表
+        ///
+        /// 根据租户ID、客户端版本号和操作系统类型，分页查询使用该版本的用户列表，支持用户名模糊筛选。数据来源于离线统计表，每小时刷新一次。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public ListClientVersionUsersResponse ListClientVersionUsers(ListClientVersionUsersRequest listClientVersionUsersRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/users/list-by-version", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listClientVersionUsersRequest);
+            var response = DoHttpRequestSync("GET", request);
+            return JsonUtils.DeSerialize<ListClientVersionUsersResponse>(response);
+        }
+
+        public SyncInvoker<ListClientVersionUsersResponse> ListClientVersionUsersInvoker(ListClientVersionUsersRequest listClientVersionUsersRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/users/list-by-version", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listClientVersionUsersRequest);
+            return new SyncInvoker<ListClientVersionUsersResponse>(this, "GET", request, JsonUtils.DeSerialize<ListClientVersionUsersResponse>);
+        }
+        
+        /// <summary>
         /// 创建升级策略
         ///
         /// 创建升级策略，同时支持关联应用对象。
@@ -9588,6 +9983,32 @@ namespace HuaweiCloud.SDK.Workspace.V2
         }
         
         /// <summary>
+        /// 自定义版本配置
+        ///
+        /// 自定义版本配置（租户自定义客户端版本的描述和下载地址）
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public UpdateCustomVersionConfigResponse UpdateCustomVersionConfig(UpdateCustomVersionConfigRequest updateCustomVersionConfigRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(updateCustomVersionConfigRequest.VersionConfigId, out var valueOfVersionConfigId)) urlParam.Add("version_config_id", valueOfVersionConfigId);
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/version-config/{version_config_id}/customization", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", updateCustomVersionConfigRequest);
+            var response = DoHttpRequestSync("PUT", request);
+            return JsonUtils.DeSerialize<UpdateCustomVersionConfigResponse>(response);
+        }
+
+        public SyncInvoker<UpdateCustomVersionConfigResponse> UpdateCustomVersionConfigInvoker(UpdateCustomVersionConfigRequest updateCustomVersionConfigRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(updateCustomVersionConfigRequest.VersionConfigId, out var valueOfVersionConfigId)) urlParam.Add("version_config_id", valueOfVersionConfigId);
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/version-config/{version_config_id}/customization", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", updateCustomVersionConfigRequest);
+            return new SyncInvoker<UpdateCustomVersionConfigResponse>(this, "PUT", request, JsonUtils.DeSerialize<UpdateCustomVersionConfigResponse>);
+        }
+        
+        /// <summary>
         /// 增加终端与桌面绑定配置
         ///
         /// 增加终端与桌面绑定配置。
@@ -9648,7 +10069,7 @@ namespace HuaweiCloud.SDK.Workspace.V2
             var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/terminals/binding-desktops/template", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", exportTerminalsBindingDesktopsTemplateRequest);
             var response = DoHttpRequestSync("GET", request);
-            return JsonUtils.DeSerializeNull<ExportTerminalsBindingDesktopsTemplateResponse>(response);
+            return JsonUtils.DeSerialize<ExportTerminalsBindingDesktopsTemplateResponse>(response);
         }
 
         public SyncInvoker<ExportTerminalsBindingDesktopsTemplateResponse> ExportTerminalsBindingDesktopsTemplateInvoker(ExportTerminalsBindingDesktopsTemplateRequest exportTerminalsBindingDesktopsTemplateRequest)
@@ -9656,7 +10077,7 @@ namespace HuaweiCloud.SDK.Workspace.V2
             var urlParam = new Dictionary<string, string>();
             var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/terminals/binding-desktops/template", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", exportTerminalsBindingDesktopsTemplateRequest);
-            return new SyncInvoker<ExportTerminalsBindingDesktopsTemplateResponse>(this, "GET", request, JsonUtils.DeSerializeNull<ExportTerminalsBindingDesktopsTemplateResponse>);
+            return new SyncInvoker<ExportTerminalsBindingDesktopsTemplateResponse>(this, "GET", request, JsonUtils.DeSerialize<ExportTerminalsBindingDesktopsTemplateResponse>);
         }
         
         /// <summary>
@@ -9777,6 +10198,30 @@ namespace HuaweiCloud.SDK.Workspace.V2
             var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/terminals/binding-desktops/template/export", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", exportTerminalsBindingDesktopsInfoNewRequest);
             return new SyncInvoker<ExportTerminalsBindingDesktopsInfoNewResponse>(this, "GET", request, JsonUtils.DeSerialize<ExportTerminalsBindingDesktopsInfoNewResponse>);
+        }
+        
+        /// <summary>
+        /// 批量删除历史升级记录详情
+        ///
+        /// 批量删除历史升级记录详情
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public DeleteUpgradeRecordDetailsResponse DeleteUpgradeRecordDetails(DeleteUpgradeRecordDetailsRequest deleteUpgradeRecordDetailsRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/upgrade-record-details/batch-delete", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", deleteUpgradeRecordDetailsRequest);
+            var response = DoHttpRequestSync("POST", request);
+            return JsonUtils.DeSerialize<DeleteUpgradeRecordDetailsResponse>(response);
+        }
+
+        public SyncInvoker<DeleteUpgradeRecordDetailsResponse> DeleteUpgradeRecordDetailsInvoker(DeleteUpgradeRecordDetailsRequest deleteUpgradeRecordDetailsRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/upgrade-record-details/batch-delete", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", deleteUpgradeRecordDetailsRequest);
+            return new SyncInvoker<DeleteUpgradeRecordDetailsResponse>(this, "POST", request, JsonUtils.DeSerialize<DeleteUpgradeRecordDetailsResponse>);
         }
         
         /// <summary>

@@ -52,6 +52,12 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         [JsonProperty("desktop_sids", NullValueHandling = NullValueHandling.Ignore)]
         public List<string> DesktopSids { get; set; }
 
+        /// <summary>
+        /// 镜像ids列表
+        /// </summary>
+        [JsonProperty("image_ids", NullValueHandling = NullValueHandling.Ignore)]
+        public List<string> ImageIds { get; set; }
+
 
 
         /// <summary>
@@ -67,6 +73,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             sb.Append("  isNotify: ").Append(IsNotify).Append("\n");
             sb.Append("  extraParams: ").Append(ExtraParams).Append("\n");
             sb.Append("  desktopSids: ").Append(DesktopSids).Append("\n");
+            sb.Append("  imageIds: ").Append(ImageIds).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -91,6 +98,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             if (this.IsNotify != input.IsNotify || (this.IsNotify != null && !this.IsNotify.Equals(input.IsNotify))) return false;
             if (this.ExtraParams != input.ExtraParams || (this.ExtraParams != null && !this.ExtraParams.Equals(input.ExtraParams))) return false;
             if (this.DesktopSids != input.DesktopSids || (this.DesktopSids != null && input.DesktopSids != null && !this.DesktopSids.SequenceEqual(input.DesktopSids))) return false;
+            if (this.ImageIds != input.ImageIds || (this.ImageIds != null && input.ImageIds != null && !this.ImageIds.SequenceEqual(input.ImageIds))) return false;
 
             return true;
         }
@@ -109,6 +117,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
                 if (this.IsNotify != null) hashCode = hashCode * 59 + this.IsNotify.GetHashCode();
                 if (this.ExtraParams != null) hashCode = hashCode * 59 + this.ExtraParams.GetHashCode();
                 if (this.DesktopSids != null) hashCode = hashCode * 59 + this.DesktopSids.GetHashCode();
+                if (this.ImageIds != null) hashCode = hashCode * 59 + this.ImageIds.GetHashCode();
                 return hashCode;
             }
         }

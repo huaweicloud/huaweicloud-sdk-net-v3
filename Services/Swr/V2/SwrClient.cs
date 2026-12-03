@@ -1312,7 +1312,7 @@ namespace HuaweiCloud.SDK.Swr.V2
             var urlPath = HttpUtils.AddUrlPath("/v2/manage/namespaces/{namespace}/repos/{repository}/tags/{tag}/config", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", showRepoTagConfigRequest);
             var response = DoHttpRequestSync("GET", request);
-            return JsonUtils.DeSerializeNull<ShowRepoTagConfigResponse>(response);
+            return JsonUtils.DeSerialize<ShowRepoTagConfigResponse>(response);
         }
 
         public SyncInvoker<ShowRepoTagConfigResponse> ShowRepoTagConfigInvoker(ShowRepoTagConfigRequest showRepoTagConfigRequest)
@@ -1323,7 +1323,7 @@ namespace HuaweiCloud.SDK.Swr.V2
             if (StringUtils.TryConvertToNonEmptyString(showRepoTagConfigRequest.Tag, out var valueOfTag)) urlParam.Add("tag", valueOfTag);
             var urlPath = HttpUtils.AddUrlPath("/v2/manage/namespaces/{namespace}/repos/{repository}/tags/{tag}/config", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", showRepoTagConfigRequest);
-            return new SyncInvoker<ShowRepoTagConfigResponse>(this, "GET", request, JsonUtils.DeSerializeNull<ShowRepoTagConfigResponse>);
+            return new SyncInvoker<ShowRepoTagConfigResponse>(this, "GET", request, JsonUtils.DeSerialize<ShowRepoTagConfigResponse>);
         }
         
         /// <summary>
@@ -4117,7 +4117,7 @@ namespace HuaweiCloud.SDK.Swr.V2
             var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/instances/{instance_id}/namespaces/{namespace_name}/repositories/{repository_name}/artifacts/{reference}/manifest", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", showInstanceArtifactManifestRequest);
             var response = DoHttpRequestSync("GET", request);
-            return JsonUtils.DeSerializeNull<ShowInstanceArtifactManifestResponse>(response);
+            return JsonUtils.DeSerialize<ShowInstanceArtifactManifestResponse>(response);
         }
 
         public SyncInvoker<ShowInstanceArtifactManifestResponse> ShowInstanceArtifactManifestInvoker(ShowInstanceArtifactManifestRequest showInstanceArtifactManifestRequest)
@@ -4129,7 +4129,7 @@ namespace HuaweiCloud.SDK.Swr.V2
             if (StringUtils.TryConvertToNonEmptyString(showInstanceArtifactManifestRequest.Reference, out var valueOfReference)) urlParam.Add("reference", valueOfReference);
             var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/instances/{instance_id}/namespaces/{namespace_name}/repositories/{repository_name}/artifacts/{reference}/manifest", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", showInstanceArtifactManifestRequest);
-            return new SyncInvoker<ShowInstanceArtifactManifestResponse>(this, "GET", request, JsonUtils.DeSerializeNull<ShowInstanceArtifactManifestResponse>);
+            return new SyncInvoker<ShowInstanceArtifactManifestResponse>(this, "GET", request, JsonUtils.DeSerialize<ShowInstanceArtifactManifestResponse>);
         }
         
         /// <summary>

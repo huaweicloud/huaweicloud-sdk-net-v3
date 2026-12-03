@@ -172,6 +172,12 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         [JsonProperty("network_config", NullValueHandling = NullValueHandling.Ignore)]
         public NetworkConfig NetworkConfig { get; set; }
 
+        /// <summary>
+        /// 站点接入方式。 - 0： 互联网接入 - 1： 互联网&amp;专线接入 - 2： 专线接入
+        /// </summary>
+        [JsonProperty("net_flag", NullValueHandling = NullValueHandling.Ignore)]
+        public int? NetFlag { get; set; }
+
 
 
         /// <summary>
@@ -188,6 +194,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             sb.Append("  status: ").Append(Status).Append("\n");
             sb.Append("  createTime: ").Append(CreateTime).Append("\n");
             sb.Append("  networkConfig: ").Append(NetworkConfig).Append("\n");
+            sb.Append("  netFlag: ").Append(NetFlag).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -213,6 +220,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             if (this.Status != input.Status || (this.Status != null && !this.Status.Equals(input.Status))) return false;
             if (this.CreateTime != input.CreateTime || (this.CreateTime != null && !this.CreateTime.Equals(input.CreateTime))) return false;
             if (this.NetworkConfig != input.NetworkConfig || (this.NetworkConfig != null && !this.NetworkConfig.Equals(input.NetworkConfig))) return false;
+            if (this.NetFlag != input.NetFlag || (this.NetFlag != null && !this.NetFlag.Equals(input.NetFlag))) return false;
 
             return true;
         }
@@ -232,6 +240,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
                 if (this.Status != null) hashCode = hashCode * 59 + this.Status.GetHashCode();
                 if (this.CreateTime != null) hashCode = hashCode * 59 + this.CreateTime.GetHashCode();
                 if (this.NetworkConfig != null) hashCode = hashCode * 59 + this.NetworkConfig.GetHashCode();
+                if (this.NetFlag != null) hashCode = hashCode * 59 + this.NetFlag.GetHashCode();
                 return hashCode;
             }
         }

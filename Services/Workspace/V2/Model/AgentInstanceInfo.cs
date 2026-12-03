@@ -47,6 +47,12 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         public string RegionId { get; set; }
 
         /// <summary>
+        /// 项目 ID
+        /// </summary>
+        [JsonProperty("project_id", NullValueHandling = NullValueHandling.Ignore)]
+        public string ProjectId { get; set; }
+
+        /// <summary>
         /// Agent 类型
         /// </summary>
         [JsonProperty("ai_agent_type", NullValueHandling = NullValueHandling.Ignore)]
@@ -174,6 +180,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             sb.Append("  instanceName: ").Append(InstanceName).Append("\n");
             sb.Append("  desktopId: ").Append(DesktopId).Append("\n");
             sb.Append("  regionId: ").Append(RegionId).Append("\n");
+            sb.Append("  projectId: ").Append(ProjectId).Append("\n");
             sb.Append("  aiAgentType: ").Append(AiAgentType).Append("\n");
             sb.Append("  agentStatus: ").Append(AgentStatus).Append("\n");
             sb.Append("  desktopStatus: ").Append(DesktopStatus).Append("\n");
@@ -216,6 +223,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             if (this.InstanceName != input.InstanceName || (this.InstanceName != null && !this.InstanceName.Equals(input.InstanceName))) return false;
             if (this.DesktopId != input.DesktopId || (this.DesktopId != null && !this.DesktopId.Equals(input.DesktopId))) return false;
             if (this.RegionId != input.RegionId || (this.RegionId != null && !this.RegionId.Equals(input.RegionId))) return false;
+            if (this.ProjectId != input.ProjectId || (this.ProjectId != null && !this.ProjectId.Equals(input.ProjectId))) return false;
             if (this.AiAgentType != input.AiAgentType || (this.AiAgentType != null && !this.AiAgentType.Equals(input.AiAgentType))) return false;
             if (this.AgentStatus != input.AgentStatus || (this.AgentStatus != null && !this.AgentStatus.Equals(input.AgentStatus))) return false;
             if (this.DesktopStatus != input.DesktopStatus || (this.DesktopStatus != null && !this.DesktopStatus.Equals(input.DesktopStatus))) return false;
@@ -252,6 +260,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
                 if (this.InstanceName != null) hashCode = hashCode * 59 + this.InstanceName.GetHashCode();
                 if (this.DesktopId != null) hashCode = hashCode * 59 + this.DesktopId.GetHashCode();
                 if (this.RegionId != null) hashCode = hashCode * 59 + this.RegionId.GetHashCode();
+                if (this.ProjectId != null) hashCode = hashCode * 59 + this.ProjectId.GetHashCode();
                 if (this.AiAgentType != null) hashCode = hashCode * 59 + this.AiAgentType.GetHashCode();
                 if (this.AgentStatus != null) hashCode = hashCode * 59 + this.AgentStatus.GetHashCode();
                 if (this.DesktopStatus != null) hashCode = hashCode * 59 + this.DesktopStatus.GetHashCode();

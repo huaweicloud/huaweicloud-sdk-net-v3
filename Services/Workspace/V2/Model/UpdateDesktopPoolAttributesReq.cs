@@ -118,6 +118,12 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         [JsonProperty("enterprise_project_id", NullValueHandling = NullValueHandling.Ignore)]
         public string EnterpriseProjectId { get; set; }
 
+        /// <summary>
+        /// CBR资源备份存储库ID，用于绑定备份云桌面。
+        /// </summary>
+        [JsonProperty("backup_vault_id", NullValueHandling = NullValueHandling.Ignore)]
+        public string BackupVaultId { get; set; }
+
 
 
         /// <summary>
@@ -144,6 +150,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             sb.Append("  subnetIds: ").Append(SubnetIds).Append("\n");
             sb.Append("  securityGroups: ").Append(SecurityGroups).Append("\n");
             sb.Append("  enterpriseProjectId: ").Append(EnterpriseProjectId).Append("\n");
+            sb.Append("  backupVaultId: ").Append(BackupVaultId).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -179,6 +186,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             if (this.SubnetIds != input.SubnetIds || (this.SubnetIds != null && input.SubnetIds != null && !this.SubnetIds.SequenceEqual(input.SubnetIds))) return false;
             if (this.SecurityGroups != input.SecurityGroups || (this.SecurityGroups != null && input.SecurityGroups != null && !this.SecurityGroups.SequenceEqual(input.SecurityGroups))) return false;
             if (this.EnterpriseProjectId != input.EnterpriseProjectId || (this.EnterpriseProjectId != null && !this.EnterpriseProjectId.Equals(input.EnterpriseProjectId))) return false;
+            if (this.BackupVaultId != input.BackupVaultId || (this.BackupVaultId != null && !this.BackupVaultId.Equals(input.BackupVaultId))) return false;
 
             return true;
         }
@@ -208,6 +216,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
                 if (this.SubnetIds != null) hashCode = hashCode * 59 + this.SubnetIds.GetHashCode();
                 if (this.SecurityGroups != null) hashCode = hashCode * 59 + this.SecurityGroups.GetHashCode();
                 if (this.EnterpriseProjectId != null) hashCode = hashCode * 59 + this.EnterpriseProjectId.GetHashCode();
+                if (this.BackupVaultId != null) hashCode = hashCode * 59 + this.BackupVaultId.GetHashCode();
                 return hashCode;
             }
         }

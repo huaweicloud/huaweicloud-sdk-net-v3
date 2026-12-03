@@ -16,9 +16,9 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
     public class TaskApplyObjectInfo 
     {
         /// <summary>
-        /// 应用对象类型，包括DESKTOP（单桌面）、ALL_DESKTOPS（全部桌面）、DESKTOP_POOL（桌面池）、DESKTOP_TAG（桌面标签）、ALL_USERS（全部用户）、USER（单个用户）、USER_GROUP（用户组）、ALL_IMAGES（全部镜像）、APPLICATION_SERVER（应用服务器）、APPLICATION_SERVER_GROUP（应用服务器组）
+        /// 应用对象类型，包括DESKTOP（单桌面）、ALL_DESKTOPS（全部桌面）、DESKTOP_POOL（桌面池）、DESKTOP_TAG（桌面标签）、ALL_USERS（全部用户）、USER（单个用户）、USER_GROUP（用户组）、IMAGE（镜像）、ALL_IMAGES（全部镜像）、APPLICATION_SERVER（应用服务器）、APPLICATION_SERVER_GROUP（应用服务器组）
         /// </summary>
-        /// <value>应用对象类型，包括DESKTOP（单桌面）、ALL_DESKTOPS（全部桌面）、DESKTOP_POOL（桌面池）、DESKTOP_TAG（桌面标签）、ALL_USERS（全部用户）、USER（单个用户）、USER_GROUP（用户组）、ALL_IMAGES（全部镜像）、APPLICATION_SERVER（应用服务器）、APPLICATION_SERVER_GROUP（应用服务器组）</value>
+        /// <value>应用对象类型，包括DESKTOP（单桌面）、ALL_DESKTOPS（全部桌面）、DESKTOP_POOL（桌面池）、DESKTOP_TAG（桌面标签）、ALL_USERS（全部用户）、USER（单个用户）、USER_GROUP（用户组）、IMAGE（镜像）、ALL_IMAGES（全部镜像）、APPLICATION_SERVER（应用服务器）、APPLICATION_SERVER_GROUP（应用服务器组）</value>
         [JsonConverter(typeof(EnumClassConverter<ObjectTypeEnum>))]
         public class ObjectTypeEnum
         {
@@ -43,6 +43,11 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             public static readonly ObjectTypeEnum DESKTOP_TAG = new ObjectTypeEnum("DESKTOP_TAG");
 
             /// <summary>
+            /// Enum IMAGE for value: IMAGE
+            /// </summary>
+            public static readonly ObjectTypeEnum IMAGE = new ObjectTypeEnum("IMAGE");
+
+            /// <summary>
             /// Enum ALL_IMAGES for value: ALL_IMAGES
             /// </summary>
             public static readonly ObjectTypeEnum ALL_IMAGES = new ObjectTypeEnum("ALL_IMAGES");
@@ -64,6 +69,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
                 { "ALL_DESKTOPS", ALL_DESKTOPS },
                 { "DESKTOP_POOL", DESKTOP_POOL },
                 { "DESKTOP_TAG", DESKTOP_TAG },
+                { "IMAGE", IMAGE },
                 { "ALL_IMAGES", ALL_IMAGES },
                 { "APPLICATION_SERVER", APPLICATION_SERVER },
                 { "APPLICATION_SERVER_GROUP", APPLICATION_SERVER_GROUP },
@@ -162,7 +168,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
 
 
         /// <summary>
-        /// 应用对象类型，包括DESKTOP（单桌面）、ALL_DESKTOPS（全部桌面）、DESKTOP_POOL（桌面池）、DESKTOP_TAG（桌面标签）、ALL_USERS（全部用户）、USER（单个用户）、USER_GROUP（用户组）、ALL_IMAGES（全部镜像）、APPLICATION_SERVER（应用服务器）、APPLICATION_SERVER_GROUP（应用服务器组）
+        /// 应用对象类型，包括DESKTOP（单桌面）、ALL_DESKTOPS（全部桌面）、DESKTOP_POOL（桌面池）、DESKTOP_TAG（桌面标签）、ALL_USERS（全部用户）、USER（单个用户）、USER_GROUP（用户组）、IMAGE（镜像）、ALL_IMAGES（全部镜像）、APPLICATION_SERVER（应用服务器）、APPLICATION_SERVER_GROUP（应用服务器组）
         /// </summary>
         [JsonProperty("object_type", NullValueHandling = NullValueHandling.Ignore)]
         public ObjectTypeEnum ObjectType { get; set; }

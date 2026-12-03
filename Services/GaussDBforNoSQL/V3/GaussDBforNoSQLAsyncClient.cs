@@ -70,6 +70,32 @@ namespace HuaweiCloud.SDK.GaussDBforNoSQL.V3
         }
         
         /// <summary>
+        /// 删除扩容失败的节点
+        ///
+        /// 删除扩容失败的节点
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<BatchDeleteEnlargeFailedNodesResponse> BatchDeleteEnlargeFailedNodesAsync(BatchDeleteEnlargeFailedNodesRequest batchDeleteEnlargeFailedNodesRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(batchDeleteEnlargeFailedNodesRequest.InstanceId, out var valueOfInstanceId)) urlParam.Add("instance_id", valueOfInstanceId);
+            var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/instances/{instance_id}/enlarge-failed-nodes/batch-delete", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", batchDeleteEnlargeFailedNodesRequest);
+            var response = await DoHttpRequestAsync("POST", request);
+            return JsonUtils.DeSerialize<BatchDeleteEnlargeFailedNodesResponse>(response);
+        }
+
+        public AsyncInvoker<BatchDeleteEnlargeFailedNodesResponse> BatchDeleteEnlargeFailedNodesAsyncInvoker(BatchDeleteEnlargeFailedNodesRequest batchDeleteEnlargeFailedNodesRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(batchDeleteEnlargeFailedNodesRequest.InstanceId, out var valueOfInstanceId)) urlParam.Add("instance_id", valueOfInstanceId);
+            var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/instances/{instance_id}/enlarge-failed-nodes/batch-delete", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", batchDeleteEnlargeFailedNodesRequest);
+            return new AsyncInvoker<BatchDeleteEnlargeFailedNodesResponse>(this, "POST", request, JsonUtils.DeSerialize<BatchDeleteEnlargeFailedNodesResponse>);
+        }
+        
+        /// <summary>
         /// 批量删除手动备份
         ///
         /// 批量删除数据库实例的手动备份。
@@ -2742,6 +2768,32 @@ namespace HuaweiCloud.SDK.GaussDBforNoSQL.V3
             var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/instances/{instance_id}/backups/policy", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", showBackupPolicyRequest);
             return new AsyncInvoker<ShowBackupPolicyResponse>(this, "GET", request, JsonUtils.DeSerialize<ShowBackupPolicyResponse>);
+        }
+        
+        /// <summary>
+        /// 查询实例冷数据存储信息
+        ///
+        /// 查询实例冷数据存储信息。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<ShowColdVolumeResponse> ShowColdVolumeAsync(ShowColdVolumeRequest showColdVolumeRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(showColdVolumeRequest.InstanceId, out var valueOfInstanceId)) urlParam.Add("instance_id", valueOfInstanceId);
+            var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/instances/{instance_id}/cold-volume", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", showColdVolumeRequest);
+            var response = await DoHttpRequestAsync("GET", request);
+            return JsonUtils.DeSerialize<ShowColdVolumeResponse>(response);
+        }
+
+        public AsyncInvoker<ShowColdVolumeResponse> ShowColdVolumeAsyncInvoker(ShowColdVolumeRequest showColdVolumeRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(showColdVolumeRequest.InstanceId, out var valueOfInstanceId)) urlParam.Add("instance_id", valueOfInstanceId);
+            var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/instances/{instance_id}/cold-volume", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", showColdVolumeRequest);
+            return new AsyncInvoker<ShowColdVolumeResponse>(this, "GET", request, JsonUtils.DeSerialize<ShowColdVolumeResponse>);
         }
         
         /// <summary>

@@ -28,7 +28,7 @@ namespace HuaweiCloud.SDK.Swr.V2.Model
         /// </summary>
         [SDKProperty("gc_id", IsPath = true)]
         [JsonProperty("gc_id", NullValueHandling = NullValueHandling.Ignore)]
-        public int? GcId { get; set; }
+        public string GcId { get; set; }
 
 
 

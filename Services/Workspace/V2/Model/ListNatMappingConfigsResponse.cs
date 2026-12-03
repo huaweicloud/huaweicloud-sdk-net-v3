@@ -40,6 +40,12 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         [JsonProperty("nat_vag_maps", NullValueHandling = NullValueHandling.Ignore)]
         public List<NatMappingConfig> NatVagMaps { get; set; }
 
+        /// <summary>
+        /// 根据部署形态在对应网络组件上放通9445端口
+        /// </summary>
+        [JsonProperty("internet_port_enabled", NullValueHandling = NullValueHandling.Ignore)]
+        public bool? InternetPortEnabled { get; set; }
+
 
 
         /// <summary>
@@ -53,6 +59,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             sb.Append("  natOn: ").Append(NatOn).Append("\n");
             sb.Append("  vagIps: ").Append(VagIps).Append("\n");
             sb.Append("  natVagMaps: ").Append(NatVagMaps).Append("\n");
+            sb.Append("  internetPortEnabled: ").Append(InternetPortEnabled).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -75,6 +82,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             if (this.NatOn != input.NatOn || (this.NatOn != null && !this.NatOn.Equals(input.NatOn))) return false;
             if (this.VagIps != input.VagIps || (this.VagIps != null && input.VagIps != null && !this.VagIps.SequenceEqual(input.VagIps))) return false;
             if (this.NatVagMaps != input.NatVagMaps || (this.NatVagMaps != null && input.NatVagMaps != null && !this.NatVagMaps.SequenceEqual(input.NatVagMaps))) return false;
+            if (this.InternetPortEnabled != input.InternetPortEnabled || (this.InternetPortEnabled != null && !this.InternetPortEnabled.Equals(input.InternetPortEnabled))) return false;
 
             return true;
         }
@@ -91,6 +99,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
                 if (this.NatOn != null) hashCode = hashCode * 59 + this.NatOn.GetHashCode();
                 if (this.VagIps != null) hashCode = hashCode * 59 + this.VagIps.GetHashCode();
                 if (this.NatVagMaps != null) hashCode = hashCode * 59 + this.NatVagMaps.GetHashCode();
+                if (this.InternetPortEnabled != null) hashCode = hashCode * 59 + this.InternetPortEnabled.GetHashCode();
                 return hashCode;
             }
         }

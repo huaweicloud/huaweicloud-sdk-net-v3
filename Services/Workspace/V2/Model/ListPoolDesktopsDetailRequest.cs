@@ -16,9 +16,9 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
     public class ListPoolDesktopsDetailRequest 
     {
         /// <summary>
-        /// 通过该类型过滤出与桌面池规格类型不一致的桌面 - PRODUCT_ID: 查找productID与桌面池套餐ID不一致的桌面 - IMAGE_ID: 查找imageID与桌面池镜像ID不一致的桌面 - DISK_NUM: 查找数据盘数量与桌面池配置不一致的桌面 - DISK_SIZE: 查找磁盘累加容量与桌面池配置不一致的桌面
+        /// 通过该类型过滤出与桌面池规格类型不一致的桌面 - PRODUCT_ID: 查找productID与桌面池套餐ID不一致的桌面 - IMAGE_ID: 查找imageID与桌面池镜像ID不一致的桌面 - DISK_NUM: 查找数据盘数量与桌面池配置不一致的桌面 - DISK_SIZE: 查找磁盘累加容量与桌面池配置不一致的桌面 - DISK_TYPE: 查找磁盘类型与桌面池配置不一致的桌面
         /// </summary>
-        /// <value>通过该类型过滤出与桌面池规格类型不一致的桌面 - PRODUCT_ID: 查找productID与桌面池套餐ID不一致的桌面 - IMAGE_ID: 查找imageID与桌面池镜像ID不一致的桌面 - DISK_NUM: 查找数据盘数量与桌面池配置不一致的桌面 - DISK_SIZE: 查找磁盘累加容量与桌面池配置不一致的桌面</value>
+        /// <value>通过该类型过滤出与桌面池规格类型不一致的桌面 - PRODUCT_ID: 查找productID与桌面池套餐ID不一致的桌面 - IMAGE_ID: 查找imageID与桌面池镜像ID不一致的桌面 - DISK_NUM: 查找数据盘数量与桌面池配置不一致的桌面 - DISK_SIZE: 查找磁盘累加容量与桌面池配置不一致的桌面 - DISK_TYPE: 查找磁盘类型与桌面池配置不一致的桌面</value>
         [JsonConverter(typeof(EnumClassConverter<InconsistentTypeEnum>))]
         public class InconsistentTypeEnum
         {
@@ -43,6 +43,11 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             public static readonly InconsistentTypeEnum DISK_SIZE = new InconsistentTypeEnum("DISK_SIZE");
 
             /// <summary>
+            /// Enum DISK_TYPE for value: DISK_TYPE
+            /// </summary>
+            public static readonly InconsistentTypeEnum DISK_TYPE = new InconsistentTypeEnum("DISK_TYPE");
+
+            /// <summary>
             /// Enum AUTO_ISOLATION for value: AUTO_ISOLATION
             /// </summary>
             public static readonly InconsistentTypeEnum AUTO_ISOLATION = new InconsistentTypeEnum("AUTO_ISOLATION");
@@ -54,6 +59,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
                 { "IMAGE_ID", IMAGE_ID },
                 { "DISK_NUM", DISK_NUM },
                 { "DISK_SIZE", DISK_SIZE },
+                { "DISK_TYPE", DISK_TYPE },
                 { "AUTO_ISOLATION", AUTO_ISOLATION },
             };
 
@@ -508,7 +514,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         public string PoolId { get; set; }
 
         /// <summary>
-        /// 通过该类型过滤出与桌面池规格类型不一致的桌面 - PRODUCT_ID: 查找productID与桌面池套餐ID不一致的桌面 - IMAGE_ID: 查找imageID与桌面池镜像ID不一致的桌面 - DISK_NUM: 查找数据盘数量与桌面池配置不一致的桌面 - DISK_SIZE: 查找磁盘累加容量与桌面池配置不一致的桌面
+        /// 通过该类型过滤出与桌面池规格类型不一致的桌面 - PRODUCT_ID: 查找productID与桌面池套餐ID不一致的桌面 - IMAGE_ID: 查找imageID与桌面池镜像ID不一致的桌面 - DISK_NUM: 查找数据盘数量与桌面池配置不一致的桌面 - DISK_SIZE: 查找磁盘累加容量与桌面池配置不一致的桌面 - DISK_TYPE: 查找磁盘类型与桌面池配置不一致的桌面
         /// </summary>
         [SDKProperty("inconsistent_type", IsQuery = true)]
         [JsonProperty("inconsistent_type", NullValueHandling = NullValueHandling.Ignore)]
@@ -678,6 +684,13 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         [JsonProperty("isolated", NullValueHandling = NullValueHandling.Ignore)]
         public bool? Isolated { get; set; }
 
+        /// <summary>
+        /// agent版本。
+        /// </summary>
+        [SDKProperty("agent_version", IsQuery = true)]
+        [JsonProperty("agent_version", NullValueHandling = NullValueHandling.Ignore)]
+        public string AgentVersion { get; set; }
+
 
 
         /// <summary>
@@ -713,6 +726,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             sb.Append("  isSupportInternet: ").Append(IsSupportInternet).Append("\n");
             sb.Append("  availabilityZone: ").Append(AvailabilityZone).Append("\n");
             sb.Append("  isolated: ").Append(Isolated).Append("\n");
+            sb.Append("  agentVersion: ").Append(AgentVersion).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -757,6 +771,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             if (this.IsSupportInternet != input.IsSupportInternet || (this.IsSupportInternet != null && !this.IsSupportInternet.Equals(input.IsSupportInternet))) return false;
             if (this.AvailabilityZone != input.AvailabilityZone || (this.AvailabilityZone != null && !this.AvailabilityZone.Equals(input.AvailabilityZone))) return false;
             if (this.Isolated != input.Isolated || (this.Isolated != null && !this.Isolated.Equals(input.Isolated))) return false;
+            if (this.AgentVersion != input.AgentVersion || (this.AgentVersion != null && !this.AgentVersion.Equals(input.AgentVersion))) return false;
 
             return true;
         }
@@ -795,6 +810,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
                 if (this.IsSupportInternet != null) hashCode = hashCode * 59 + this.IsSupportInternet.GetHashCode();
                 if (this.AvailabilityZone != null) hashCode = hashCode * 59 + this.AvailabilityZone.GetHashCode();
                 if (this.Isolated != null) hashCode = hashCode * 59 + this.Isolated.GetHashCode();
+                if (this.AgentVersion != null) hashCode = hashCode * 59 + this.AgentVersion.GetHashCode();
                 return hashCode;
             }
         }

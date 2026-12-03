@@ -41,6 +41,12 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         public string ObsBucketSource { get; set; }
 
         /// <summary>
+        /// obs 桶位置。
+        /// </summary>
+        [JsonProperty("obs_location", NullValueHandling = NullValueHandling.Ignore)]
+        public string ObsLocation { get; set; }
+
+        /// <summary>
         /// obs 桶名。
         /// </summary>
         [JsonProperty("obs_bucket_name", NullValueHandling = NullValueHandling.Ignore)]
@@ -71,6 +77,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             sb.Append("  rules: ").Append(Rules).Append("\n");
             sb.Append("  storageType: ").Append(StorageType).Append("\n");
             sb.Append("  obsBucketSource: ").Append(ObsBucketSource).Append("\n");
+            sb.Append("  obsLocation: ").Append(ObsLocation).Append("\n");
             sb.Append("  obsBucketName: ").Append(ObsBucketName).Append("\n");
             sb.Append("  retentionDuration: ").Append(RetentionDuration).Append("\n");
             sb.Append("  reminderFrequency: ").Append(ReminderFrequency).Append("\n");
@@ -96,6 +103,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             if (this.Rules != input.Rules || (this.Rules != null && !this.Rules.Equals(input.Rules))) return false;
             if (this.StorageType != input.StorageType || (this.StorageType != null && !this.StorageType.Equals(input.StorageType))) return false;
             if (this.ObsBucketSource != input.ObsBucketSource || (this.ObsBucketSource != null && !this.ObsBucketSource.Equals(input.ObsBucketSource))) return false;
+            if (this.ObsLocation != input.ObsLocation || (this.ObsLocation != null && !this.ObsLocation.Equals(input.ObsLocation))) return false;
             if (this.ObsBucketName != input.ObsBucketName || (this.ObsBucketName != null && !this.ObsBucketName.Equals(input.ObsBucketName))) return false;
             if (this.RetentionDuration != input.RetentionDuration || (this.RetentionDuration != null && !this.RetentionDuration.Equals(input.RetentionDuration))) return false;
             if (this.ReminderFrequency != input.ReminderFrequency || (this.ReminderFrequency != null && !this.ReminderFrequency.Equals(input.ReminderFrequency))) return false;
@@ -115,6 +123,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
                 if (this.Rules != null) hashCode = hashCode * 59 + this.Rules.GetHashCode();
                 if (this.StorageType != null) hashCode = hashCode * 59 + this.StorageType.GetHashCode();
                 if (this.ObsBucketSource != null) hashCode = hashCode * 59 + this.ObsBucketSource.GetHashCode();
+                if (this.ObsLocation != null) hashCode = hashCode * 59 + this.ObsLocation.GetHashCode();
                 if (this.ObsBucketName != null) hashCode = hashCode * 59 + this.ObsBucketName.GetHashCode();
                 if (this.RetentionDuration != null) hashCode = hashCode * 59 + this.RetentionDuration.GetHashCode();
                 if (this.ReminderFrequency != null) hashCode = hashCode * 59 + this.ReminderFrequency.GetHashCode();

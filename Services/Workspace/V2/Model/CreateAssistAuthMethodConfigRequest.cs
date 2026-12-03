@@ -11,16 +11,17 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Workspace.V2.Model
 {
     /// <summary>
-    /// Response Object
+    /// Request Object
     /// </summary>
-    public class ExportDesktopListNewResponse : SdkResponse
+    public class CreateAssistAuthMethodConfigRequest 
     {
 
         /// <summary>
-        /// 任务id。
+        /// 
         /// </summary>
-        [JsonProperty("task_id", NullValueHandling = NullValueHandling.Ignore)]
-        public string TaskId { get; set; }
+        [SDKProperty("body", IsBody = true)]
+        [JsonProperty("body", NullValueHandling = NullValueHandling.Ignore)]
+        public CreateAssistAuthMethodConfigRequestBody Body { get; set; }
 
 
 
@@ -30,8 +31,8 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         public override string ToString()
         {
             var sb = new StringBuilder();
-            sb.Append("class ExportDesktopListNewResponse {\n");
-            sb.Append("  taskId: ").Append(TaskId).Append("\n");
+            sb.Append("class CreateAssistAuthMethodConfigRequest {\n");
+            sb.Append("  body: ").Append(Body).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -41,16 +42,16 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         /// </summary>
         public override bool Equals(object input)
         {
-            return this.Equals(input as ExportDesktopListNewResponse);
+            return this.Equals(input as CreateAssistAuthMethodConfigRequest);
         }
 
         /// <summary>
         /// Returns true if objects are equal
         /// </summary>
-        public bool Equals(ExportDesktopListNewResponse input)
+        public bool Equals(CreateAssistAuthMethodConfigRequest input)
         {
             if (input == null) return false;
-            if (this.TaskId != input.TaskId || (this.TaskId != null && !this.TaskId.Equals(input.TaskId))) return false;
+            if (this.Body != input.Body || (this.Body != null && !this.Body.Equals(input.Body))) return false;
 
             return true;
         }
@@ -63,7 +64,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             unchecked // Overflow is fine, just wrap
             {
                 var hashCode = 41;
-                if (this.TaskId != null) hashCode = hashCode * 59 + this.TaskId.GetHashCode();
+                if (this.Body != null) hashCode = hashCode * 59 + this.Body.GetHashCode();
                 return hashCode;
             }
         }

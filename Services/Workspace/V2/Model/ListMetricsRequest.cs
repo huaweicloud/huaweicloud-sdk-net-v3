@@ -153,7 +153,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         public string EndTime { get; set; }
 
         /// <summary>
-        /// 指标名称列表。
+        /// 指标名称列表。说明：单次查询只能传同组内参数。 - 软件清单参数组：inventory_apps,inventory_services,inventory_drivers,inventory_devices。
         /// </summary>
         [SDKProperty("metric_names", IsQuery = true)]
         [JsonProperty("metric_names", NullValueHandling = NullValueHandling.Ignore)]

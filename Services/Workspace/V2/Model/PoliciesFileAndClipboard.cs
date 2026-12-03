@@ -190,6 +190,12 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         [JsonProperty("clipboard_redirection_options", NullValueHandling = NullValueHandling.Ignore)]
         public PoliciesFileAndClipboardClipboardRedirectionOptions ClipboardRedirectionOptions { get; set; }
 
+        /// <summary>
+        /// 文件传输开关。取值为： 0：表示禁用。 1：表示单向（客户端到服务端）。 2：表示单向（服务端到客户端）。 3：表示双向。（默认）
+        /// </summary>
+        [JsonProperty("file_transfer_enable", NullValueHandling = NullValueHandling.Ignore)]
+        public string FileTransferEnable { get; set; }
+
 
 
         /// <summary>
@@ -207,6 +213,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             sb.Append("  fdMobileClientRedirEnable: ").Append(FdMobileClientRedirEnable).Append("\n");
             sb.Append("  clipboardRedirection: ").Append(ClipboardRedirection).Append("\n");
             sb.Append("  clipboardRedirectionOptions: ").Append(ClipboardRedirectionOptions).Append("\n");
+            sb.Append("  fileTransferEnable: ").Append(FileTransferEnable).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -233,6 +240,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             if (this.FdMobileClientRedirEnable != input.FdMobileClientRedirEnable || (this.FdMobileClientRedirEnable != null && !this.FdMobileClientRedirEnable.Equals(input.FdMobileClientRedirEnable))) return false;
             if (this.ClipboardRedirection != input.ClipboardRedirection) return false;
             if (this.ClipboardRedirectionOptions != input.ClipboardRedirectionOptions || (this.ClipboardRedirectionOptions != null && !this.ClipboardRedirectionOptions.Equals(input.ClipboardRedirectionOptions))) return false;
+            if (this.FileTransferEnable != input.FileTransferEnable || (this.FileTransferEnable != null && !this.FileTransferEnable.Equals(input.FileTransferEnable))) return false;
 
             return true;
         }
@@ -253,6 +261,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
                 if (this.FdMobileClientRedirEnable != null) hashCode = hashCode * 59 + this.FdMobileClientRedirEnable.GetHashCode();
                 hashCode = hashCode * 59 + this.ClipboardRedirection.GetHashCode();
                 if (this.ClipboardRedirectionOptions != null) hashCode = hashCode * 59 + this.ClipboardRedirectionOptions.GetHashCode();
+                if (this.FileTransferEnable != null) hashCode = hashCode * 59 + this.FileTransferEnable.GetHashCode();
                 return hashCode;
             }
         }

@@ -16,9 +16,9 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
     public class AccessPolicyInfo 
     {
         /// <summary>
-        /// 黑名单类型，当前黑名单只支持互联网。 * INTERNET： 互联网
+        /// 黑名单类型，当前黑名单只支持互联网。 * INTERNET： 互联网 * DEDICATED： 专线
         /// </summary>
-        /// <value>黑名单类型，当前黑名单只支持互联网。 * INTERNET： 互联网</value>
+        /// <value>黑名单类型，当前黑名单只支持互联网。 * INTERNET： 互联网 * DEDICATED： 专线</value>
         [JsonConverter(typeof(EnumClassConverter<BlacklistTypeEnum>))]
         public class BlacklistTypeEnum
         {
@@ -27,10 +27,16 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             /// </summary>
             public static readonly BlacklistTypeEnum INTERNET = new BlacklistTypeEnum("INTERNET");
 
+            /// <summary>
+            /// Enum DEDICATED for value: DEDICATED
+            /// </summary>
+            public static readonly BlacklistTypeEnum DEDICATED = new BlacklistTypeEnum("DEDICATED");
+
             private static readonly Dictionary<string, BlacklistTypeEnum> StaticFields =
             new Dictionary<string, BlacklistTypeEnum>()
             {
                 { "INTERNET", INTERNET },
+                { "DEDICATED", DEDICATED },
             };
 
             private string _value;
@@ -125,9 +131,9 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         }
 
         /// <summary>
-        /// 访问控制类型。默认为接入类型 * ACCESS_TYPE： 接入类型 * IP_WHITE_LIST： IP白名单
+        /// 访问控制类型。默认为接入类型 * ACCESS_TYPE： 接入类型（含专线和互联网接入） * IP_WHITE_LIST： IP白名单
         /// </summary>
-        /// <value>访问控制类型。默认为接入类型 * ACCESS_TYPE： 接入类型 * IP_WHITE_LIST： IP白名单</value>
+        /// <value>访问控制类型。默认为接入类型 * ACCESS_TYPE： 接入类型（含专线和互联网接入） * IP_WHITE_LIST： IP白名单</value>
         [JsonConverter(typeof(EnumClassConverter<AccessControlTypeEnum>))]
         public class AccessControlTypeEnum
         {
@@ -247,12 +253,12 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         public string PolicyName { get; set; }
 
         /// <summary>
-        /// 黑名单类型，当前黑名单只支持互联网。 * INTERNET： 互联网
+        /// 黑名单类型，当前黑名单只支持互联网。 * INTERNET： 互联网 * DEDICATED： 专线
         /// </summary>
         [JsonProperty("blacklist_type", NullValueHandling = NullValueHandling.Ignore)]
         public BlacklistTypeEnum BlacklistType { get; set; }
         /// <summary>
-        /// 访问控制类型。默认为接入类型 * ACCESS_TYPE： 接入类型 * IP_WHITE_LIST： IP白名单
+        /// 访问控制类型。默认为接入类型 * ACCESS_TYPE： 接入类型（含专线和互联网接入） * IP_WHITE_LIST： IP白名单
         /// </summary>
         [JsonProperty("access_control_type", NullValueHandling = NullValueHandling.Ignore)]
         public AccessControlTypeEnum AccessControlType { get; set; }

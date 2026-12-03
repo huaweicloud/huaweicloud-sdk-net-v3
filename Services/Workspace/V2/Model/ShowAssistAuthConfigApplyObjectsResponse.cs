@@ -20,7 +20,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         /// 应用对象。
         /// </summary>
         [JsonProperty("objects", NullValueHandling = NullValueHandling.Ignore)]
-        public List<ApplyObjects> Objects { get; set; }
+        public List<ApplyObjectsForStrategy> Objects { get; set; }
 
         /// <summary>
         /// 满足条件的用户、用户组总数。

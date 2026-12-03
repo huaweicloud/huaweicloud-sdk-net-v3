@@ -17,7 +17,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
     {
 
         /// <summary>
-        /// 接入策略控制类型 * ACCESS_TYPE： 接入类型 * IP_WHITE_LIST： IP白名单
+        /// 接入策略控制类型 * ACCESS_TYPE： 接入类型（含专线和互联网接入） * IP_WHITE_LIST： IP白名单
         /// </summary>
         [SDKProperty("access_control_type", IsQuery = true)]
         [JsonProperty("access_control_type", NullValueHandling = NullValueHandling.Ignore)]

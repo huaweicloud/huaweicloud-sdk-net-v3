@@ -40,6 +40,12 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         [JsonProperty("idp_metadata_info", NullValueHandling = NullValueHandling.Ignore)]
         public IdpMetadataInfo IdpMetadataInfo { get; set; }
 
+        /// <summary>
+        /// 是否启用平台认证。
+        /// </summary>
+        [JsonProperty("platform_auth_enabled", NullValueHandling = NullValueHandling.Ignore)]
+        public bool? PlatformAuthEnabled { get; set; }
+
 
 
         /// <summary>
@@ -53,6 +59,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             sb.Append("  accessServerAddress: ").Append(AccessServerAddress).Append("\n");
             sb.Append("  uniqueUserIdentifier: ").Append(UniqueUserIdentifier).Append("\n");
             sb.Append("  idpMetadataInfo: ").Append(IdpMetadataInfo).Append("\n");
+            sb.Append("  platformAuthEnabled: ").Append(PlatformAuthEnabled).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -75,6 +82,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             if (this.AccessServerAddress != input.AccessServerAddress || (this.AccessServerAddress != null && !this.AccessServerAddress.Equals(input.AccessServerAddress))) return false;
             if (this.UniqueUserIdentifier != input.UniqueUserIdentifier || (this.UniqueUserIdentifier != null && !this.UniqueUserIdentifier.Equals(input.UniqueUserIdentifier))) return false;
             if (this.IdpMetadataInfo != input.IdpMetadataInfo || (this.IdpMetadataInfo != null && !this.IdpMetadataInfo.Equals(input.IdpMetadataInfo))) return false;
+            if (this.PlatformAuthEnabled != input.PlatformAuthEnabled || (this.PlatformAuthEnabled != null && !this.PlatformAuthEnabled.Equals(input.PlatformAuthEnabled))) return false;
 
             return true;
         }
@@ -91,6 +99,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
                 if (this.AccessServerAddress != null) hashCode = hashCode * 59 + this.AccessServerAddress.GetHashCode();
                 if (this.UniqueUserIdentifier != null) hashCode = hashCode * 59 + this.UniqueUserIdentifier.GetHashCode();
                 if (this.IdpMetadataInfo != null) hashCode = hashCode * 59 + this.IdpMetadataInfo.GetHashCode();
+                if (this.PlatformAuthEnabled != null) hashCode = hashCode * 59 + this.PlatformAuthEnabled.GetHashCode();
                 return hashCode;
             }
         }

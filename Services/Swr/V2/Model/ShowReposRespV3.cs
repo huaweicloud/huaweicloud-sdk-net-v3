@@ -89,7 +89,7 @@ namespace HuaweiCloud.SDK.Swr.V2.Model
         public string NamespaceName { get; set; }
 
         /// <summary>
-        /// 查询他人共享镜像：共享是否过期 查询我共享的镜像：默认为false,无意义
+        /// 查询他人共享的镜像：true表示共享未过期（正常），false表示共享已过期；查询我共享的镜像：不返回该字段
         /// </summary>
         [JsonProperty("status", NullValueHandling = NullValueHandling.Ignore)]
         public bool? Status { get; set; }

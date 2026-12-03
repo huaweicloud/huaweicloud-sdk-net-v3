@@ -161,7 +161,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         public string ImageType { get; set; }
 
         /// <summary>
-        /// 镜像ID，用于私有镜像创建桌面场景，配合product_id使用。
+        /// 镜像ID，用于私有镜像创建桌面场景，配合product_id使用。创建桌面时必传。
         /// </summary>
         [JsonProperty("image_id", NullValueHandling = NullValueHandling.Ignore)]
         public string ImageId { get; set; }
@@ -221,10 +221,28 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         public bool? EmailNotification { get; set; }
 
         /// <summary>
+        /// 是否禁用20分钟自动关机定时任务。当创建不分配用户的桌面时，默认会创建20分钟后自动关机的定时任务。 设置为true时跳过该定时任务创建。默认为false。
+        /// </summary>
+        [JsonProperty("disable_scheduled_stop_vm", NullValueHandling = NullValueHandling.Ignore)]
+        public bool? DisableScheduledStopVm { get; set; }
+
+        /// <summary>
         /// 企业项目ID，默认\&quot;0。\&quot;
         /// </summary>
         [JsonProperty("enterprise_project_id", NullValueHandling = NullValueHandling.Ignore)]
         public string EnterpriseProjectId { get; set; }
+
+        /// <summary>
+        /// CBR资源备份存储库ID，用于绑定备份云桌面。
+        /// </summary>
+        [JsonProperty("backup_vault_id", NullValueHandling = NullValueHandling.Ignore)]
+        public string BackupVaultId { get; set; }
+
+        /// <summary>
+        /// CBR资源备份ID，基于备份恢复云桌面。
+        /// </summary>
+        [JsonProperty("backup_id", NullValueHandling = NullValueHandling.Ignore)]
+        public string BackupId { get; set; }
 
         /// <summary>
         /// OU名称，在对接AD时使用，需提前在AD中创建OU。
@@ -304,7 +322,10 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             sb.Append("  desktopIps: ").Append(DesktopIps).Append("\n");
             sb.Append("  size: ").Append(Size).Append("\n");
             sb.Append("  emailNotification: ").Append(EmailNotification).Append("\n");
+            sb.Append("  disableScheduledStopVm: ").Append(DisableScheduledStopVm).Append("\n");
             sb.Append("  enterpriseProjectId: ").Append(EnterpriseProjectId).Append("\n");
+            sb.Append("  backupVaultId: ").Append(BackupVaultId).Append("\n");
+            sb.Append("  backupId: ").Append(BackupId).Append("\n");
             sb.Append("  ouName: ").Append(OuName).Append("\n");
             sb.Append("  tags: ").Append(Tags).Append("\n");
             sb.Append("  applySharedVpcDedicatedParam: ").Append(ApplySharedVpcDedicatedParam).Append("\n");
@@ -347,7 +368,10 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             if (this.DesktopIps != input.DesktopIps || (this.DesktopIps != null && input.DesktopIps != null && !this.DesktopIps.SequenceEqual(input.DesktopIps))) return false;
             if (this.Size != input.Size || (this.Size != null && !this.Size.Equals(input.Size))) return false;
             if (this.EmailNotification != input.EmailNotification || (this.EmailNotification != null && !this.EmailNotification.Equals(input.EmailNotification))) return false;
+            if (this.DisableScheduledStopVm != input.DisableScheduledStopVm || (this.DisableScheduledStopVm != null && !this.DisableScheduledStopVm.Equals(input.DisableScheduledStopVm))) return false;
             if (this.EnterpriseProjectId != input.EnterpriseProjectId || (this.EnterpriseProjectId != null && !this.EnterpriseProjectId.Equals(input.EnterpriseProjectId))) return false;
+            if (this.BackupVaultId != input.BackupVaultId || (this.BackupVaultId != null && !this.BackupVaultId.Equals(input.BackupVaultId))) return false;
+            if (this.BackupId != input.BackupId || (this.BackupId != null && !this.BackupId.Equals(input.BackupId))) return false;
             if (this.OuName != input.OuName || (this.OuName != null && !this.OuName.Equals(input.OuName))) return false;
             if (this.Tags != input.Tags || (this.Tags != null && input.Tags != null && !this.Tags.SequenceEqual(input.Tags))) return false;
             if (this.ApplySharedVpcDedicatedParam != input.ApplySharedVpcDedicatedParam || (this.ApplySharedVpcDedicatedParam != null && !this.ApplySharedVpcDedicatedParam.Equals(input.ApplySharedVpcDedicatedParam))) return false;
@@ -384,7 +408,10 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
                 if (this.DesktopIps != null) hashCode = hashCode * 59 + this.DesktopIps.GetHashCode();
                 if (this.Size != null) hashCode = hashCode * 59 + this.Size.GetHashCode();
                 if (this.EmailNotification != null) hashCode = hashCode * 59 + this.EmailNotification.GetHashCode();
+                if (this.DisableScheduledStopVm != null) hashCode = hashCode * 59 + this.DisableScheduledStopVm.GetHashCode();
                 if (this.EnterpriseProjectId != null) hashCode = hashCode * 59 + this.EnterpriseProjectId.GetHashCode();
+                if (this.BackupVaultId != null) hashCode = hashCode * 59 + this.BackupVaultId.GetHashCode();
+                if (this.BackupId != null) hashCode = hashCode * 59 + this.BackupId.GetHashCode();
                 if (this.OuName != null) hashCode = hashCode * 59 + this.OuName.GetHashCode();
                 if (this.Tags != null) hashCode = hashCode * 59 + this.Tags.GetHashCode();
                 if (this.ApplySharedVpcDedicatedParam != null) hashCode = hashCode * 59 + this.ApplySharedVpcDedicatedParam.GetHashCode();

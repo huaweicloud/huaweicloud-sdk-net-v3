@@ -59,6 +59,12 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         public string VersionDownloadUrl { get; set; }
 
         /// <summary>
+        /// 版本下载地址
+        /// </summary>
+        [JsonProperty("origin_version_download_url", NullValueHandling = NullValueHandling.Ignore)]
+        public string OriginVersionDownloadUrl { get; set; }
+
+        /// <summary>
         /// 描述
         /// </summary>
         [JsonProperty("description", NullValueHandling = NullValueHandling.Ignore)]
@@ -98,6 +104,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             sb.Append("  releaseNote: ").Append(ReleaseNote).Append("\n");
             sb.Append("  customReleaseNote: ").Append(CustomReleaseNote).Append("\n");
             sb.Append("  versionDownloadUrl: ").Append(VersionDownloadUrl).Append("\n");
+            sb.Append("  originVersionDownloadUrl: ").Append(OriginVersionDownloadUrl).Append("\n");
             sb.Append("  description: ").Append(Description).Append("\n");
             sb.Append("  versionStatus: ").Append(VersionStatus).Append("\n");
             sb.Append("  publishTime: ").Append(PublishTime).Append("\n");
@@ -127,6 +134,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             if (this.ReleaseNote != input.ReleaseNote || (this.ReleaseNote != null && !this.ReleaseNote.Equals(input.ReleaseNote))) return false;
             if (this.CustomReleaseNote != input.CustomReleaseNote || (this.CustomReleaseNote != null && !this.CustomReleaseNote.Equals(input.CustomReleaseNote))) return false;
             if (this.VersionDownloadUrl != input.VersionDownloadUrl || (this.VersionDownloadUrl != null && !this.VersionDownloadUrl.Equals(input.VersionDownloadUrl))) return false;
+            if (this.OriginVersionDownloadUrl != input.OriginVersionDownloadUrl || (this.OriginVersionDownloadUrl != null && !this.OriginVersionDownloadUrl.Equals(input.OriginVersionDownloadUrl))) return false;
             if (this.Description != input.Description || (this.Description != null && !this.Description.Equals(input.Description))) return false;
             if (this.VersionStatus != input.VersionStatus || (this.VersionStatus != null && !this.VersionStatus.Equals(input.VersionStatus))) return false;
             if (this.PublishTime != input.PublishTime || (this.PublishTime != null && !this.PublishTime.Equals(input.PublishTime))) return false;
@@ -150,6 +158,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
                 if (this.ReleaseNote != null) hashCode = hashCode * 59 + this.ReleaseNote.GetHashCode();
                 if (this.CustomReleaseNote != null) hashCode = hashCode * 59 + this.CustomReleaseNote.GetHashCode();
                 if (this.VersionDownloadUrl != null) hashCode = hashCode * 59 + this.VersionDownloadUrl.GetHashCode();
+                if (this.OriginVersionDownloadUrl != null) hashCode = hashCode * 59 + this.OriginVersionDownloadUrl.GetHashCode();
                 if (this.Description != null) hashCode = hashCode * 59 + this.Description.GetHashCode();
                 if (this.VersionStatus != null) hashCode = hashCode * 59 + this.VersionStatus.GetHashCode();
                 if (this.PublishTime != null) hashCode = hashCode * 59 + this.PublishTime.GetHashCode();

@@ -274,6 +274,12 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         [JsonProperty("domain", NullValueHandling = NullValueHandling.Ignore)]
         public string Domain { get; set; }
 
+        /// <summary>
+        /// CBR资源备份存储库ID，用于绑定云桌面。
+        /// </summary>
+        [JsonProperty("backup_vault_id", NullValueHandling = NullValueHandling.Ignore)]
+        public string BackupVaultId { get; set; }
+
 
 
         /// <summary>
@@ -307,6 +313,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             sb.Append("  userResetPolicy: ").Append(UserResetPolicy).Append("\n");
             sb.Append("  desktopNamePolicyId: ").Append(DesktopNamePolicyId).Append("\n");
             sb.Append("  domain: ").Append(Domain).Append("\n");
+            sb.Append("  backupVaultId: ").Append(BackupVaultId).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -349,6 +356,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             if (this.UserResetPolicy != input.UserResetPolicy || (this.UserResetPolicy != null && !this.UserResetPolicy.Equals(input.UserResetPolicy))) return false;
             if (this.DesktopNamePolicyId != input.DesktopNamePolicyId || (this.DesktopNamePolicyId != null && !this.DesktopNamePolicyId.Equals(input.DesktopNamePolicyId))) return false;
             if (this.Domain != input.Domain || (this.Domain != null && !this.Domain.Equals(input.Domain))) return false;
+            if (this.BackupVaultId != input.BackupVaultId || (this.BackupVaultId != null && !this.BackupVaultId.Equals(input.BackupVaultId))) return false;
 
             return true;
         }
@@ -385,6 +393,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
                 if (this.UserResetPolicy != null) hashCode = hashCode * 59 + this.UserResetPolicy.GetHashCode();
                 if (this.DesktopNamePolicyId != null) hashCode = hashCode * 59 + this.DesktopNamePolicyId.GetHashCode();
                 if (this.Domain != null) hashCode = hashCode * 59 + this.Domain.GetHashCode();
+                if (this.BackupVaultId != null) hashCode = hashCode * 59 + this.BackupVaultId.GetHashCode();
                 return hashCode;
             }
         }

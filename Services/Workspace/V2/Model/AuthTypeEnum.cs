@@ -59,7 +59,13 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         /// Enum SAML2 for value: SAML2
         /// </summary>
         [EnumMember(Value = "SAML2")]
-        SAML2 = 7
+        SAML2 = 7,
+
+        /// <summary>
+        /// Enum KERBEROS_THIRD_SSO for value: KERBEROS_THIRD_SSO
+        /// </summary>
+        [EnumMember(Value = "KERBEROS_THIRD_SSO")]
+        KERBEROS_THIRD_SSO = 8
 
     }
 

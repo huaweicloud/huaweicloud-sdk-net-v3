@@ -13,7 +13,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
     /// <summary>
     /// Response Object
     /// </summary>
-    public class ExportCertPemFileResponse : SdkResponse
+    public class ExportCertPemFileResponse : SdkStreamResponse
     {
 
 

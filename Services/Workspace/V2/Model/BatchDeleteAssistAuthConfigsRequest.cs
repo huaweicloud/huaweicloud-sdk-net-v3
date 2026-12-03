@@ -8,19 +8,20 @@ using Newtonsoft.Json;
 using Newtonsoft.Json.Converters;
 using HuaweiCloud.SDK.Core;
 
-namespace HuaweiCloud.SDK.Iam.V5.Model
+namespace HuaweiCloud.SDK.Workspace.V2.Model
 {
     /// <summary>
-    /// The request body of create access key request.
+    /// Request Object
     /// </summary>
-    public class CreateAccessKeyReqBody 
+    public class BatchDeleteAssistAuthConfigsRequest 
     {
 
         /// <summary>
-        /// 访问密钥描述信息。
+        /// 
         /// </summary>
-        [JsonProperty("description", NullValueHandling = NullValueHandling.Ignore)]
-        public string Description { get; set; }
+        [SDKProperty("body", IsBody = true)]
+        [JsonProperty("body", NullValueHandling = NullValueHandling.Ignore)]
+        public BatchDeleteAssistAuthConfigRequest Body { get; set; }
 
 
 
@@ -30,8 +31,8 @@ namespace HuaweiCloud.SDK.Iam.V5.Model
         public override string ToString()
         {
             var sb = new StringBuilder();
-            sb.Append("class CreateAccessKeyReqBody {\n");
-            sb.Append("  description: ").Append(Description).Append("\n");
+            sb.Append("class BatchDeleteAssistAuthConfigsRequest {\n");
+            sb.Append("  body: ").Append(Body).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -41,16 +42,16 @@ namespace HuaweiCloud.SDK.Iam.V5.Model
         /// </summary>
         public override bool Equals(object input)
         {
-            return this.Equals(input as CreateAccessKeyReqBody);
+            return this.Equals(input as BatchDeleteAssistAuthConfigsRequest);
         }
 
         /// <summary>
         /// Returns true if objects are equal
         /// </summary>
-        public bool Equals(CreateAccessKeyReqBody input)
+        public bool Equals(BatchDeleteAssistAuthConfigsRequest input)
         {
             if (input == null) return false;
-            if (this.Description != input.Description || (this.Description != null && !this.Description.Equals(input.Description))) return false;
+            if (this.Body != input.Body || (this.Body != null && !this.Body.Equals(input.Body))) return false;
 
             return true;
         }
@@ -63,7 +64,7 @@ namespace HuaweiCloud.SDK.Iam.V5.Model
             unchecked // Overflow is fine, just wrap
             {
                 var hashCode = 41;
-                if (this.Description != null) hashCode = hashCode * 59 + this.Description.GetHashCode();
+                if (this.Body != null) hashCode = hashCode * 59 + this.Body.GetHashCode();
                 return hashCode;
             }
         }

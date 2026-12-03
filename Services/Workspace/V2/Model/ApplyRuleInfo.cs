@@ -17,7 +17,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
     {
 
         /// <summary>
-        /// 认证应用对象类型。 - ACCESS_MODE：接入类型
+        /// 认证应用对象类型。 - ACCESS_MODE：接入类型 - EXEMPTION：MFA 黑名单
         /// </summary>
         [JsonProperty("rule_type", NullValueHandling = NullValueHandling.Ignore)]
         public string RuleType { get; set; }

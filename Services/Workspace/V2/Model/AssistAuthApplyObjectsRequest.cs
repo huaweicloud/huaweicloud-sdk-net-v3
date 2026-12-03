@@ -20,13 +20,19 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         /// 需要新增的应用对象。
         /// </summary>
         [JsonProperty("add", NullValueHandling = NullValueHandling.Ignore)]
-        public List<ApplyObjects> Add { get; set; }
+        public List<ApplyObjectsForStrategy> Add { get; set; }
 
         /// <summary>
         /// 要移除的应用对象。
         /// </summary>
         [JsonProperty("delete", NullValueHandling = NullValueHandling.Ignore)]
-        public List<ApplyObjects> Delete { get; set; }
+        public List<ApplyObjectsForStrategy> Delete { get; set; }
+
+        /// <summary>
+        /// 策略ID
+        /// </summary>
+        [JsonProperty("config_id", NullValueHandling = NullValueHandling.Ignore)]
+        public string ConfigId { get; set; }
 
 
 
@@ -39,6 +45,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             sb.Append("class AssistAuthApplyObjectsRequest {\n");
             sb.Append("  add: ").Append(Add).Append("\n");
             sb.Append("  delete: ").Append(Delete).Append("\n");
+            sb.Append("  configId: ").Append(ConfigId).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -59,6 +66,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             if (input == null) return false;
             if (this.Add != input.Add || (this.Add != null && input.Add != null && !this.Add.SequenceEqual(input.Add))) return false;
             if (this.Delete != input.Delete || (this.Delete != null && input.Delete != null && !this.Delete.SequenceEqual(input.Delete))) return false;
+            if (this.ConfigId != input.ConfigId || (this.ConfigId != null && !this.ConfigId.Equals(input.ConfigId))) return false;
 
             return true;
         }
@@ -73,6 +81,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
                 var hashCode = 41;
                 if (this.Add != null) hashCode = hashCode * 59 + this.Add.GetHashCode();
                 if (this.Delete != null) hashCode = hashCode * 59 + this.Delete.GetHashCode();
+                if (this.ConfigId != null) hashCode = hashCode * 59 + this.ConfigId.GetHashCode();
                 return hashCode;
             }
         }

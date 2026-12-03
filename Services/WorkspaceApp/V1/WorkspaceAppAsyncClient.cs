@@ -960,7 +960,6 @@ namespace HuaweiCloud.SDK.WorkspaceApp.V1
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
-        [Obsolete("This method is deprecated and will be removed in the future versions")]
         public async Task<ShowSessionTypesResponse> ShowSessionTypesAsync(ShowSessionTypesRequest showSessionTypesRequest)
         {
             var urlParam = new Dictionary<string, string>();
@@ -970,7 +969,6 @@ namespace HuaweiCloud.SDK.WorkspaceApp.V1
             return JsonUtils.DeSerialize<ShowSessionTypesResponse>(response);
         }
 
-        [Obsolete("This method is deprecated and will be removed in the future versions")]
         public AsyncInvoker<ShowSessionTypesResponse> ShowSessionTypesAsyncInvoker(ShowSessionTypesRequest showSessionTypesRequest)
         {
             var urlParam = new Dictionary<string, string>();
@@ -2015,7 +2013,6 @@ namespace HuaweiCloud.SDK.WorkspaceApp.V1
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
-        [Obsolete("This method is deprecated and will be removed in the future versions")]
         public async Task<ShowJobResponse> ShowJobAsync(ShowJobRequest showJobRequest)
         {
             var urlParam = new Dictionary<string, string>();
@@ -2026,7 +2023,6 @@ namespace HuaweiCloud.SDK.WorkspaceApp.V1
             return JsonUtils.DeSerialize<ShowJobResponse>(response);
         }
 
-        [Obsolete("This method is deprecated and will be removed in the future versions")]
         public AsyncInvoker<ShowJobResponse> ShowJobAsyncInvoker(ShowJobRequest showJobRequest)
         {
             var urlParam = new Dictionary<string, string>();
@@ -3353,6 +3349,31 @@ namespace HuaweiCloud.SDK.WorkspaceApp.V1
         }
         
         /// <summary>
+        /// 批量更新服务器SID
+        ///
+        /// 批量更新服务器SID。
+        /// 该接口为异步接口，可通过返回的job_id查询任务执行状态。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<BatchUpdateSidResponse> BatchUpdateSidAsync(BatchUpdateSidRequest batchUpdateSidRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v1/{project_id}/app-servers/actions/batch-update-sid", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", batchUpdateSidRequest);
+            var response = await DoHttpRequestAsync("POST", request);
+            return JsonUtils.DeSerialize<BatchUpdateSidResponse>(response);
+        }
+
+        public AsyncInvoker<BatchUpdateSidResponse> BatchUpdateSidAsyncInvoker(BatchUpdateSidRequest batchUpdateSidRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v1/{project_id}/app-servers/actions/batch-update-sid", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", batchUpdateSidRequest);
+            return new AsyncInvoker<BatchUpdateSidResponse>(this, "POST", request, JsonUtils.DeSerialize<BatchUpdateSidResponse>);
+        }
+        
+        /// <summary>
         /// 批量更新服务器虚拟会话IP配置
         ///
         /// 批量更新服务器虚拟会话IP配置，按需重启机器。
@@ -3428,6 +3449,30 @@ namespace HuaweiCloud.SDK.WorkspaceApp.V1
         }
         
         /// <summary>
+        /// 按HDA版本统计云应用服务器数量
+        ///
+        /// 根据传入的HDA版本号和操作系统类型列表，统计每个版本和操作系统类型组合下的云应用服务器数量。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<CountServerByHdaVersionResponse> CountServerByHdaVersionAsync(CountServerByHdaVersionRequest countServerByHdaVersionRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v1/{project_id}/app-servers/statistics/by-version", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", countServerByHdaVersionRequest);
+            var response = await DoHttpRequestAsync("POST", request);
+            return JsonUtils.DeSerialize<CountServerByHdaVersionResponse>(response);
+        }
+
+        public AsyncInvoker<CountServerByHdaVersionResponse> CountServerByHdaVersionAsyncInvoker(CountServerByHdaVersionRequest countServerByHdaVersionRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v1/{project_id}/app-servers/statistics/by-version", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", countServerByHdaVersionRequest);
+            return new AsyncInvoker<CountServerByHdaVersionResponse>(this, "POST", request, JsonUtils.DeSerialize<CountServerByHdaVersionResponse>);
+        }
+        
+        /// <summary>
         /// 创建云服务器
         ///
         /// 创建云服务器接口。
@@ -3478,6 +3523,30 @@ namespace HuaweiCloud.SDK.WorkspaceApp.V1
         }
         
         /// <summary>
+        /// 导出服务器的HDA相关信息
+        ///
+        /// 导出服务器的HDA相关信息，支持按HDA版本号和操作系统类型过滤，通过language参数指定导出语言。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<ExportServerHdaDetailsResponse> ExportServerHdaDetailsAsync(ExportServerHdaDetailsRequest exportServerHdaDetailsRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v1/{project_id}/app-servers/access-agent/list/export", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", exportServerHdaDetailsRequest);
+            var response = await DoHttpRequestAsync("GET", request);
+            return JsonUtils.DeSerialize<ExportServerHdaDetailsResponse>(response);
+        }
+
+        public AsyncInvoker<ExportServerHdaDetailsResponse> ExportServerHdaDetailsAsyncInvoker(ExportServerHdaDetailsRequest exportServerHdaDetailsRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v1/{project_id}/app-servers/access-agent/list/export", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", exportServerHdaDetailsRequest);
+            return new AsyncInvoker<ExportServerHdaDetailsResponse>(this, "GET", request, JsonUtils.DeSerialize<ExportServerHdaDetailsResponse>);
+        }
+        
+        /// <summary>
         /// 查询租户的所有HDA最新版本
         ///
         /// 查询租户的所有HDA最新版本。
@@ -3504,7 +3573,7 @@ namespace HuaweiCloud.SDK.WorkspaceApp.V1
         /// <summary>
         /// 查询服务器的HDA相关信息
         ///
-        /// 查询服务器的HDA相关信息。
+        /// 查询服务器的HDA相关信息，支持按HDA版本号和操作系统类型过滤。
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>

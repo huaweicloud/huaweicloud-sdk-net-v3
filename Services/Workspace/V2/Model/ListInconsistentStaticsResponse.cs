@@ -40,6 +40,12 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         [JsonProperty("disk_size", NullValueHandling = NullValueHandling.Ignore)]
         public int? DiskSize { get; set; }
 
+        /// <summary>
+        /// 统计磁盘类型与桌面池配置不一致的桌面数量
+        /// </summary>
+        [JsonProperty("disk_type", NullValueHandling = NullValueHandling.Ignore)]
+        public int? DiskType { get; set; }
+
 
 
         /// <summary>
@@ -53,6 +59,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             sb.Append("  imageId: ").Append(ImageId).Append("\n");
             sb.Append("  diskNum: ").Append(DiskNum).Append("\n");
             sb.Append("  diskSize: ").Append(DiskSize).Append("\n");
+            sb.Append("  diskType: ").Append(DiskType).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -75,6 +82,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             if (this.ImageId != input.ImageId || (this.ImageId != null && !this.ImageId.Equals(input.ImageId))) return false;
             if (this.DiskNum != input.DiskNum || (this.DiskNum != null && !this.DiskNum.Equals(input.DiskNum))) return false;
             if (this.DiskSize != input.DiskSize || (this.DiskSize != null && !this.DiskSize.Equals(input.DiskSize))) return false;
+            if (this.DiskType != input.DiskType || (this.DiskType != null && !this.DiskType.Equals(input.DiskType))) return false;
 
             return true;
         }
@@ -91,6 +99,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
                 if (this.ImageId != null) hashCode = hashCode * 59 + this.ImageId.GetHashCode();
                 if (this.DiskNum != null) hashCode = hashCode * 59 + this.DiskNum.GetHashCode();
                 if (this.DiskSize != null) hashCode = hashCode * 59 + this.DiskSize.GetHashCode();
+                if (this.DiskType != null) hashCode = hashCode * 59 + this.DiskType.GetHashCode();
                 return hashCode;
             }
         }

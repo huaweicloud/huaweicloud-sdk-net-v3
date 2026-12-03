@@ -23,6 +23,13 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         [JsonProperty("main_auth_config_id", NullValueHandling = NullValueHandling.Ignore)]
         public string MainAuthConfigId { get; set; }
 
+        /// <summary>
+        /// 策略 ID
+        /// </summary>
+        [SDKProperty("config_id", IsQuery = true)]
+        [JsonProperty("config_id", NullValueHandling = NullValueHandling.Ignore)]
+        public string ConfigId { get; set; }
+
 
 
         /// <summary>
@@ -33,6 +40,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             var sb = new StringBuilder();
             sb.Append("class ShowAssistAuthConfigRequest {\n");
             sb.Append("  mainAuthConfigId: ").Append(MainAuthConfigId).Append("\n");
+            sb.Append("  configId: ").Append(ConfigId).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -52,6 +60,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         {
             if (input == null) return false;
             if (this.MainAuthConfigId != input.MainAuthConfigId || (this.MainAuthConfigId != null && !this.MainAuthConfigId.Equals(input.MainAuthConfigId))) return false;
+            if (this.ConfigId != input.ConfigId || (this.ConfigId != null && !this.ConfigId.Equals(input.ConfigId))) return false;
 
             return true;
         }
@@ -65,6 +74,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             {
                 var hashCode = 41;
                 if (this.MainAuthConfigId != null) hashCode = hashCode * 59 + this.MainAuthConfigId.GetHashCode();
+                if (this.ConfigId != null) hashCode = hashCode * 59 + this.ConfigId.GetHashCode();
                 return hashCode;
             }
         }

@@ -16,9 +16,9 @@ namespace HuaweiCloud.SDK.Swr.V2.Model
     public class ScheduleDetails 
     {
         /// <summary>
-        /// 计划类型。有效值为&#39;None&#39;（无）和 &#39;Custom&#39;（自定义）。  Custom&#39; 表示按照指定的 cron 计划触发，而 &#39;None&#39; 则表示取消定时计划。 
+        /// 计划类型。有效值为&#39;None&#39;（无）和 &#39;Custom&#39;（自定义）。 &#39;Custom&#39; 表示按照指定的 cron 计划触发，而 &#39;None&#39; 则表示取消定时计划。 
         /// </summary>
-        /// <value>计划类型。有效值为&#39;None&#39;（无）和 &#39;Custom&#39;（自定义）。  Custom&#39; 表示按照指定的 cron 计划触发，而 &#39;None&#39; 则表示取消定时计划。 </value>
+        /// <value>计划类型。有效值为&#39;None&#39;（无）和 &#39;Custom&#39;（自定义）。 &#39;Custom&#39; 表示按照指定的 cron 计划触发，而 &#39;None&#39; 则表示取消定时计划。 </value>
         [JsonConverter(typeof(EnumClassConverter<TypeEnum>))]
         public class TypeEnum
         {
@@ -132,7 +132,7 @@ namespace HuaweiCloud.SDK.Swr.V2.Model
 
 
         /// <summary>
-        /// 计划类型。有效值为&#39;None&#39;（无）和 &#39;Custom&#39;（自定义）。  Custom&#39; 表示按照指定的 cron 计划触发，而 &#39;None&#39; 则表示取消定时计划。 
+        /// 计划类型。有效值为&#39;None&#39;（无）和 &#39;Custom&#39;（自定义）。 &#39;Custom&#39; 表示按照指定的 cron 计划触发，而 &#39;None&#39; 则表示取消定时计划。 
         /// </summary>
         [JsonProperty("type", NullValueHandling = NullValueHandling.Ignore)]
         public TypeEnum Type { get; set; }

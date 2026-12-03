@@ -185,7 +185,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         public string CustomDefinition { get; set; }
 
         /// <summary>
-        /// oauth2配置。
+        /// oauth2配置，JSON格式字符串，包含platform_auth_enabled字段（是否启用平台认证，默认false）。
         /// </summary>
         [JsonProperty("oauth_configs", NullValueHandling = NullValueHandling.Ignore)]
         public string OauthConfigs { get; set; }
@@ -201,6 +201,12 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         /// </summary>
         [JsonProperty("third_password_name", NullValueHandling = NullValueHandling.Ignore)]
         public string ThirdPasswordName { get; set; }
+
+        /// <summary>
+        /// 是否启用平台认证。
+        /// </summary>
+        [JsonProperty("platform_auth_enabled", NullValueHandling = NullValueHandling.Ignore)]
+        public bool? PlatformAuthEnabled { get; set; }
 
 
 
@@ -222,6 +228,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             sb.Append("  oauthConfigs: ").Append(OauthConfigs).Append("\n");
             sb.Append("  ldapConfigs: ").Append(LdapConfigs).Append("\n");
             sb.Append("  thirdPasswordName: ").Append(ThirdPasswordName).Append("\n");
+            sb.Append("  platformAuthEnabled: ").Append(PlatformAuthEnabled).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -251,6 +258,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             if (this.OauthConfigs != input.OauthConfigs || (this.OauthConfigs != null && !this.OauthConfigs.Equals(input.OauthConfigs))) return false;
             if (this.LdapConfigs != input.LdapConfigs || (this.LdapConfigs != null && input.LdapConfigs != null && !this.LdapConfigs.SequenceEqual(input.LdapConfigs))) return false;
             if (this.ThirdPasswordName != input.ThirdPasswordName || (this.ThirdPasswordName != null && !this.ThirdPasswordName.Equals(input.ThirdPasswordName))) return false;
+            if (this.PlatformAuthEnabled != input.PlatformAuthEnabled || (this.PlatformAuthEnabled != null && !this.PlatformAuthEnabled.Equals(input.PlatformAuthEnabled))) return false;
 
             return true;
         }
@@ -274,6 +282,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
                 if (this.OauthConfigs != null) hashCode = hashCode * 59 + this.OauthConfigs.GetHashCode();
                 if (this.LdapConfigs != null) hashCode = hashCode * 59 + this.LdapConfigs.GetHashCode();
                 if (this.ThirdPasswordName != null) hashCode = hashCode * 59 + this.ThirdPasswordName.GetHashCode();
+                if (this.PlatformAuthEnabled != null) hashCode = hashCode * 59 + this.PlatformAuthEnabled.GetHashCode();
                 return hashCode;
             }
         }

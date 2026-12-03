@@ -11,9 +11,9 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Workspace.V2.Model
 {
     /// <summary>
-    /// 认证类型。 OTP：OTP辅助认证 RADIUS: RADIUS认证
+    /// 认证类型。 NONE：无辅助认证类型 OTP：OTP辅助认证 HMFA：硬件MFA辅助认证 RADIUS_GATEWAY：一步法RADIUS辅助认证 RADIUS：RADIUS辅助认证 SMS_MFA：短信MFA辅助认证
     /// </summary>
-    /// <value>认证类型。 OTP：OTP辅助认证 RADIUS: RADIUS认证</value>
+    /// <value>认证类型。 NONE：无辅助认证类型 OTP：OTP辅助认证 HMFA：硬件MFA辅助认证 RADIUS_GATEWAY：一步法RADIUS辅助认证 RADIUS：RADIUS辅助认证 SMS_MFA：短信MFA辅助认证</value>
     
     [JsonConverter(typeof(StringEnumConverter))]
     
@@ -35,7 +35,13 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         /// Enum RADIUS for value: RADIUS
         /// </summary>
         [EnumMember(Value = "RADIUS")]
-        RADIUS = 3
+        RADIUS = 3,
+
+        /// <summary>
+        /// Enum SMS_MFA for value: SMS_MFA
+        /// </summary>
+        [EnumMember(Value = "SMS_MFA")]
+        SMS_MFA = 4
 
     }
 

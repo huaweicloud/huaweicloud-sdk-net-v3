@@ -151,6 +151,20 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         public string ObjectName { get; set; }
 
         /// <summary>
+        /// 策略 ID 列表，支持基于策略 ID 批量查询应用对象。
+        /// </summary>
+        [SDKProperty("config_id", IsQuery = true)]
+        [JsonProperty("config_id", NullValueHandling = NullValueHandling.Ignore)]
+        public List<string> ConfigId { get; set; }
+
+        /// <summary>
+        /// 模糊查询关键词。
+        /// </summary>
+        [SDKProperty("keyword", IsQuery = true)]
+        [JsonProperty("keyword", NullValueHandling = NullValueHandling.Ignore)]
+        public string Keyword { get; set; }
+
+        /// <summary>
         /// 用于分页查询，查询的起始记录序号，从0开始。
         /// </summary>
         [SDKProperty("offset", IsQuery = true)]
@@ -175,6 +189,8 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             sb.Append("class ShowAssistAuthConfigApplyObjectsRequest {\n");
             sb.Append("  objectType: ").Append(ObjectType).Append("\n");
             sb.Append("  objectName: ").Append(ObjectName).Append("\n");
+            sb.Append("  configId: ").Append(ConfigId).Append("\n");
+            sb.Append("  keyword: ").Append(Keyword).Append("\n");
             sb.Append("  offset: ").Append(Offset).Append("\n");
             sb.Append("  limit: ").Append(Limit).Append("\n");
             sb.Append("}\n");
@@ -197,6 +213,8 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             if (input == null) return false;
             if (this.ObjectType != input.ObjectType) return false;
             if (this.ObjectName != input.ObjectName || (this.ObjectName != null && !this.ObjectName.Equals(input.ObjectName))) return false;
+            if (this.ConfigId != input.ConfigId || (this.ConfigId != null && input.ConfigId != null && !this.ConfigId.SequenceEqual(input.ConfigId))) return false;
+            if (this.Keyword != input.Keyword || (this.Keyword != null && !this.Keyword.Equals(input.Keyword))) return false;
             if (this.Offset != input.Offset || (this.Offset != null && !this.Offset.Equals(input.Offset))) return false;
             if (this.Limit != input.Limit || (this.Limit != null && !this.Limit.Equals(input.Limit))) return false;
 
@@ -213,6 +231,8 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
                 var hashCode = 41;
                 hashCode = hashCode * 59 + this.ObjectType.GetHashCode();
                 if (this.ObjectName != null) hashCode = hashCode * 59 + this.ObjectName.GetHashCode();
+                if (this.ConfigId != null) hashCode = hashCode * 59 + this.ConfigId.GetHashCode();
+                if (this.Keyword != null) hashCode = hashCode * 59 + this.Keyword.GetHashCode();
                 if (this.Offset != null) hashCode = hashCode * 59 + this.Offset.GetHashCode();
                 if (this.Limit != null) hashCode = hashCode * 59 + this.Limit.GetHashCode();
                 return hashCode;

@@ -17,6 +17,12 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
     {
 
         /// <summary>
+        /// 供应商模板总数。
+        /// </summary>
+        [JsonProperty("total", NullValueHandling = NullValueHandling.Ignore)]
+        public int? Total { get; set; }
+
+        /// <summary>
         /// 供应商模板列表。
         /// </summary>
         [JsonProperty("templates", NullValueHandling = NullValueHandling.Ignore)]
@@ -31,6 +37,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         {
             var sb = new StringBuilder();
             sb.Append("class ListProviderTemplatesResponse {\n");
+            sb.Append("  total: ").Append(Total).Append("\n");
             sb.Append("  templates: ").Append(Templates).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
@@ -50,6 +57,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         public bool Equals(ListProviderTemplatesResponse input)
         {
             if (input == null) return false;
+            if (this.Total != input.Total || (this.Total != null && !this.Total.Equals(input.Total))) return false;
             if (this.Templates != input.Templates || (this.Templates != null && input.Templates != null && !this.Templates.SequenceEqual(input.Templates))) return false;
 
             return true;
@@ -63,6 +71,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             unchecked // Overflow is fine, just wrap
             {
                 var hashCode = 41;
+                if (this.Total != null) hashCode = hashCode * 59 + this.Total.GetHashCode();
                 if (this.Templates != null) hashCode = hashCode * 59 + this.Templates.GetHashCode();
                 return hashCode;
             }

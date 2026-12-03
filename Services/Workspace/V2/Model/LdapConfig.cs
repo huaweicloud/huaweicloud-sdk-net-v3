@@ -16,9 +16,9 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
     public class LdapConfig 
     {
         /// <summary>
-        /// 安全类型。
+        /// 安全类型。 - USE_SSL - USE_TLS - CLOSE
         /// </summary>
-        /// <value>安全类型。</value>
+        /// <value>安全类型。 - USE_SSL - USE_TLS - CLOSE</value>
         [JsonConverter(typeof(EnumClassConverter<SecurityTypeEnum>))]
         public class SecurityTypeEnum
         {
@@ -198,10 +198,16 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         public string ObjectClass { get; set; }
 
         /// <summary>
-        /// 安全类型。
+        /// 安全类型。 - USE_SSL - USE_TLS - CLOSE
         /// </summary>
         [JsonProperty("security_type", NullValueHandling = NullValueHandling.Ignore)]
         public SecurityTypeEnum SecurityType { get; set; }
+        /// <summary>
+        /// 是否启用平台认证。
+        /// </summary>
+        [JsonProperty("platform_auth_enabled", NullValueHandling = NullValueHandling.Ignore)]
+        public bool? PlatformAuthEnabled { get; set; }
+
 
 
         /// <summary>
@@ -222,6 +228,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             sb.Append("  usernameAttribute: ").Append(UsernameAttribute).Append("\n");
             sb.Append("  objectClass: ").Append(ObjectClass).Append("\n");
             sb.Append("  securityType: ").Append(SecurityType).Append("\n");
+            sb.Append("  platformAuthEnabled: ").Append(PlatformAuthEnabled).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -251,6 +258,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             if (this.UsernameAttribute != input.UsernameAttribute || (this.UsernameAttribute != null && !this.UsernameAttribute.Equals(input.UsernameAttribute))) return false;
             if (this.ObjectClass != input.ObjectClass || (this.ObjectClass != null && !this.ObjectClass.Equals(input.ObjectClass))) return false;
             if (this.SecurityType != input.SecurityType) return false;
+            if (this.PlatformAuthEnabled != input.PlatformAuthEnabled || (this.PlatformAuthEnabled != null && !this.PlatformAuthEnabled.Equals(input.PlatformAuthEnabled))) return false;
 
             return true;
         }
@@ -274,6 +282,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
                 if (this.UsernameAttribute != null) hashCode = hashCode * 59 + this.UsernameAttribute.GetHashCode();
                 if (this.ObjectClass != null) hashCode = hashCode * 59 + this.ObjectClass.GetHashCode();
                 hashCode = hashCode * 59 + this.SecurityType.GetHashCode();
+                if (this.PlatformAuthEnabled != null) hashCode = hashCode * 59 + this.PlatformAuthEnabled.GetHashCode();
                 return hashCode;
             }
         }

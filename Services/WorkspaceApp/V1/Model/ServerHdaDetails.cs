@@ -15,6 +15,121 @@ namespace HuaweiCloud.SDK.WorkspaceApp.V1.Model
     /// </summary>
     public class ServerHdaDetails 
     {
+        /// <summary>
+        /// 操作系统类型： * &#x60;Windows&#x60; - Windows操作系统 * &#x60;Linux&#x60; - Linux操作系统
+        /// </summary>
+        /// <value>操作系统类型： * &#x60;Windows&#x60; - Windows操作系统 * &#x60;Linux&#x60; - Linux操作系统</value>
+        [JsonConverter(typeof(EnumClassConverter<OsTypeEnum>))]
+        public class OsTypeEnum
+        {
+            /// <summary>
+            /// Enum WINDOWS for value: Windows
+            /// </summary>
+            public static readonly OsTypeEnum WINDOWS = new OsTypeEnum("Windows");
+
+            /// <summary>
+            /// Enum LINUX for value: Linux
+            /// </summary>
+            public static readonly OsTypeEnum LINUX = new OsTypeEnum("Linux");
+
+            private static readonly Dictionary<string, OsTypeEnum> StaticFields =
+            new Dictionary<string, OsTypeEnum>()
+            {
+                { "Windows", WINDOWS },
+                { "Linux", LINUX },
+            };
+
+            private string _value;
+
+            public OsTypeEnum()
+            {
+
+            }
+
+            public OsTypeEnum(string value)
+            {
+                _value = value;
+            }
+
+            public static OsTypeEnum FromValue(string value)
+            {
+                if(value == null){
+                    return null;
+                }
+
+                if (StaticFields.ContainsKey(value))
+                {
+                    return StaticFields[value];
+                }
+
+                return null;
+            }
+
+            public string GetValue()
+            {
+                return _value;
+            }
+
+            public override string ToString()
+            {
+                return $"{_value}";
+            }
+
+            public override int GetHashCode()
+            {
+                return this._value.GetHashCode();
+            }
+
+            public override bool Equals(object obj)
+            {
+                if (obj == null)
+                {
+                    return false;
+                }
+
+                if (ReferenceEquals(this, obj))
+                {
+                    return true;
+                }
+
+                if (this.Equals(obj as OsTypeEnum))
+                {
+                    return true;
+                }
+
+                return false;
+            }
+
+            public bool Equals(OsTypeEnum obj)
+            {
+                if ((object)obj == null)
+                {
+                    return false;
+                }
+                return StringComparer.OrdinalIgnoreCase.Equals(this._value, obj.GetValue());
+            }
+
+            public static bool operator ==(OsTypeEnum a, OsTypeEnum b)
+            {
+                if (ReferenceEquals(a, b))
+                {
+                    return true;
+                }
+
+                if ((object)a == null)
+                {
+                    return false;
+                }
+
+                return a.Equals(b);
+            }
+
+            public static bool operator !=(OsTypeEnum a, OsTypeEnum b)
+            {
+                return !(a == b);
+            }
+        }
+
 
         /// <summary>
         /// 服务器id。
@@ -76,6 +191,11 @@ namespace HuaweiCloud.SDK.WorkspaceApp.V1.Model
         [JsonProperty("current_version", NullValueHandling = NullValueHandling.Ignore)]
         public string CurrentVersion { get; set; }
 
+        /// <summary>
+        /// 操作系统类型： * &#x60;Windows&#x60; - Windows操作系统 * &#x60;Linux&#x60; - Linux操作系统
+        /// </summary>
+        [JsonProperty("os_type", NullValueHandling = NullValueHandling.Ignore)]
+        public OsTypeEnum OsType { get; set; }
 
 
         /// <summary>
@@ -95,6 +215,7 @@ namespace HuaweiCloud.SDK.WorkspaceApp.V1.Model
             sb.Append("  sessionCount: ").Append(SessionCount).Append("\n");
             sb.Append("  status: ").Append(Status).Append("\n");
             sb.Append("  currentVersion: ").Append(CurrentVersion).Append("\n");
+            sb.Append("  osType: ").Append(OsType).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -123,6 +244,7 @@ namespace HuaweiCloud.SDK.WorkspaceApp.V1.Model
             if (this.SessionCount != input.SessionCount || (this.SessionCount != null && !this.SessionCount.Equals(input.SessionCount))) return false;
             if (this.Status != input.Status || (this.Status != null && !this.Status.Equals(input.Status))) return false;
             if (this.CurrentVersion != input.CurrentVersion || (this.CurrentVersion != null && !this.CurrentVersion.Equals(input.CurrentVersion))) return false;
+            if (this.OsType != input.OsType) return false;
 
             return true;
         }
@@ -145,6 +267,7 @@ namespace HuaweiCloud.SDK.WorkspaceApp.V1.Model
                 if (this.SessionCount != null) hashCode = hashCode * 59 + this.SessionCount.GetHashCode();
                 if (this.Status != null) hashCode = hashCode * 59 + this.Status.GetHashCode();
                 if (this.CurrentVersion != null) hashCode = hashCode * 59 + this.CurrentVersion.GetHashCode();
+                hashCode = hashCode * 59 + this.OsType.GetHashCode();
                 return hashCode;
             }
         }

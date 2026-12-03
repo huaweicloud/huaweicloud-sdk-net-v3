@@ -71,6 +71,12 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         public string AvailabilityZone { get; set; }
 
         /// <summary>
+        /// 站点类型。例如CENTER表示中心站点，IES表示边缘站点。
+        /// </summary>
+        [JsonProperty("site_type", NullValueHandling = NullValueHandling.Ignore)]
+        public string SiteType { get; set; }
+
+        /// <summary>
         /// 子网ID（已废弃，多个仅取第一个）。
         /// </summary>
         [JsonProperty("subnet_id", NullValueHandling = NullValueHandling.Ignore)]
@@ -232,6 +238,12 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         [JsonProperty("domain", NullValueHandling = NullValueHandling.Ignore)]
         public string Domain { get; set; }
 
+        /// <summary>
+        /// CBR资源备份存储库ID，用于绑定备份云桌面。(仅静态池支持绑定存储库)
+        /// </summary>
+        [JsonProperty("backup_vault_id", NullValueHandling = NullValueHandling.Ignore)]
+        public string BackupVaultId { get; set; }
+
 
 
         /// <summary>
@@ -250,6 +262,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             sb.Append("  desktopCount: ").Append(DesktopCount).Append("\n");
             sb.Append("  desktopUsed: ").Append(DesktopUsed).Append("\n");
             sb.Append("  availabilityZone: ").Append(AvailabilityZone).Append("\n");
+            sb.Append("  siteType: ").Append(SiteType).Append("\n");
             sb.Append("  subnetId: ").Append(SubnetId).Append("\n");
             sb.Append("  subnetIds: ").Append(SubnetIds).Append("\n");
             sb.Append("  product: ").Append(Product).Append("\n");
@@ -277,6 +290,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             sb.Append("  vpcId: ").Append(VpcId).Append("\n");
             sb.Append("  isolationNum: ").Append(IsolationNum).Append("\n");
             sb.Append("  domain: ").Append(Domain).Append("\n");
+            sb.Append("  backupVaultId: ").Append(BackupVaultId).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -304,6 +318,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             if (this.DesktopCount != input.DesktopCount || (this.DesktopCount != null && !this.DesktopCount.Equals(input.DesktopCount))) return false;
             if (this.DesktopUsed != input.DesktopUsed || (this.DesktopUsed != null && !this.DesktopUsed.Equals(input.DesktopUsed))) return false;
             if (this.AvailabilityZone != input.AvailabilityZone || (this.AvailabilityZone != null && !this.AvailabilityZone.Equals(input.AvailabilityZone))) return false;
+            if (this.SiteType != input.SiteType || (this.SiteType != null && !this.SiteType.Equals(input.SiteType))) return false;
             if (this.SubnetId != input.SubnetId || (this.SubnetId != null && !this.SubnetId.Equals(input.SubnetId))) return false;
             if (this.SubnetIds != input.SubnetIds || (this.SubnetIds != null && input.SubnetIds != null && !this.SubnetIds.SequenceEqual(input.SubnetIds))) return false;
             if (this.Product != input.Product || (this.Product != null && !this.Product.Equals(input.Product))) return false;
@@ -331,6 +346,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             if (this.VpcId != input.VpcId || (this.VpcId != null && !this.VpcId.Equals(input.VpcId))) return false;
             if (this.IsolationNum != input.IsolationNum || (this.IsolationNum != null && !this.IsolationNum.Equals(input.IsolationNum))) return false;
             if (this.Domain != input.Domain || (this.Domain != null && !this.Domain.Equals(input.Domain))) return false;
+            if (this.BackupVaultId != input.BackupVaultId || (this.BackupVaultId != null && !this.BackupVaultId.Equals(input.BackupVaultId))) return false;
 
             return true;
         }
@@ -352,6 +368,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
                 if (this.DesktopCount != null) hashCode = hashCode * 59 + this.DesktopCount.GetHashCode();
                 if (this.DesktopUsed != null) hashCode = hashCode * 59 + this.DesktopUsed.GetHashCode();
                 if (this.AvailabilityZone != null) hashCode = hashCode * 59 + this.AvailabilityZone.GetHashCode();
+                if (this.SiteType != null) hashCode = hashCode * 59 + this.SiteType.GetHashCode();
                 if (this.SubnetId != null) hashCode = hashCode * 59 + this.SubnetId.GetHashCode();
                 if (this.SubnetIds != null) hashCode = hashCode * 59 + this.SubnetIds.GetHashCode();
                 if (this.Product != null) hashCode = hashCode * 59 + this.Product.GetHashCode();
@@ -379,6 +396,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
                 if (this.VpcId != null) hashCode = hashCode * 59 + this.VpcId.GetHashCode();
                 if (this.IsolationNum != null) hashCode = hashCode * 59 + this.IsolationNum.GetHashCode();
                 if (this.Domain != null) hashCode = hashCode * 59 + this.Domain.GetHashCode();
+                if (this.BackupVaultId != null) hashCode = hashCode * 59 + this.BackupVaultId.GetHashCode();
                 return hashCode;
             }
         }

@@ -76,6 +76,18 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         [JsonProperty("saml2_auth_config", NullValueHandling = NullValueHandling.Ignore)]
         public Saml2AuthConfig Saml2AuthConfig { get; set; }
 
+        /// <summary>
+        /// 
+        /// </summary>
+        [JsonProperty("third_gateway_config", NullValueHandling = NullValueHandling.Ignore)]
+        public ThirdGatewayConfigInfo ThirdGatewayConfig { get; set; }
+
+        /// <summary>
+        /// AD应急模式（0-非应急，1-强制应急，2-自适应）。
+        /// </summary>
+        [JsonProperty("ad_emergency_mode", NullValueHandling = NullValueHandling.Ignore)]
+        public string AdEmergencyMode { get; set; }
+
 
 
         /// <summary>
@@ -95,6 +107,8 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             sb.Append("  smsLoginEnabled: ").Append(SmsLoginEnabled).Append("\n");
             sb.Append("  loginCaptcha: ").Append(LoginCaptcha).Append("\n");
             sb.Append("  saml2AuthConfig: ").Append(Saml2AuthConfig).Append("\n");
+            sb.Append("  thirdGatewayConfig: ").Append(ThirdGatewayConfig).Append("\n");
+            sb.Append("  adEmergencyMode: ").Append(AdEmergencyMode).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -123,6 +137,8 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             if (this.SmsLoginEnabled != input.SmsLoginEnabled || (this.SmsLoginEnabled != null && !this.SmsLoginEnabled.Equals(input.SmsLoginEnabled))) return false;
             if (this.LoginCaptcha != input.LoginCaptcha || (this.LoginCaptcha != null && !this.LoginCaptcha.Equals(input.LoginCaptcha))) return false;
             if (this.Saml2AuthConfig != input.Saml2AuthConfig || (this.Saml2AuthConfig != null && !this.Saml2AuthConfig.Equals(input.Saml2AuthConfig))) return false;
+            if (this.ThirdGatewayConfig != input.ThirdGatewayConfig || (this.ThirdGatewayConfig != null && !this.ThirdGatewayConfig.Equals(input.ThirdGatewayConfig))) return false;
+            if (this.AdEmergencyMode != input.AdEmergencyMode || (this.AdEmergencyMode != null && !this.AdEmergencyMode.Equals(input.AdEmergencyMode))) return false;
 
             return true;
         }
@@ -145,6 +161,8 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
                 if (this.SmsLoginEnabled != null) hashCode = hashCode * 59 + this.SmsLoginEnabled.GetHashCode();
                 if (this.LoginCaptcha != null) hashCode = hashCode * 59 + this.LoginCaptcha.GetHashCode();
                 if (this.Saml2AuthConfig != null) hashCode = hashCode * 59 + this.Saml2AuthConfig.GetHashCode();
+                if (this.ThirdGatewayConfig != null) hashCode = hashCode * 59 + this.ThirdGatewayConfig.GetHashCode();
+                if (this.AdEmergencyMode != null) hashCode = hashCode * 59 + this.AdEmergencyMode.GetHashCode();
                 return hashCode;
             }
         }

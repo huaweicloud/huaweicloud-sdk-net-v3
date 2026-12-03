@@ -88,6 +88,12 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         [JsonProperty("kms_id", NullValueHandling = NullValueHandling.Ignore)]
         public string KmsId { get; set; }
 
+        /// <summary>
+        /// 镜像标签列表。
+        /// </summary>
+        [JsonProperty("tags", NullValueHandling = NullValueHandling.Ignore)]
+        public List<string> Tags { get; set; }
+
 
 
         /// <summary>
@@ -109,6 +115,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             sb.Append("  productCode: ").Append(ProductCode).Append("\n");
             sb.Append("  createdAt: ").Append(CreatedAt).Append("\n");
             sb.Append("  kmsId: ").Append(KmsId).Append("\n");
+            sb.Append("  tags: ").Append(Tags).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -139,6 +146,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             if (this.ProductCode != input.ProductCode || (this.ProductCode != null && !this.ProductCode.Equals(input.ProductCode))) return false;
             if (this.CreatedAt != input.CreatedAt || (this.CreatedAt != null && !this.CreatedAt.Equals(input.CreatedAt))) return false;
             if (this.KmsId != input.KmsId || (this.KmsId != null && !this.KmsId.Equals(input.KmsId))) return false;
+            if (this.Tags != input.Tags || (this.Tags != null && input.Tags != null && !this.Tags.SequenceEqual(input.Tags))) return false;
 
             return true;
         }
@@ -163,6 +171,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
                 if (this.ProductCode != null) hashCode = hashCode * 59 + this.ProductCode.GetHashCode();
                 if (this.CreatedAt != null) hashCode = hashCode * 59 + this.CreatedAt.GetHashCode();
                 if (this.KmsId != null) hashCode = hashCode * 59 + this.KmsId.GetHashCode();
+                if (this.Tags != null) hashCode = hashCode * 59 + this.Tags.GetHashCode();
                 return hashCode;
             }
         }

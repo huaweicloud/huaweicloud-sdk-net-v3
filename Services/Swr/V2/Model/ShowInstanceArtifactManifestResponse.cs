@@ -17,10 +17,28 @@ namespace HuaweiCloud.SDK.Swr.V2.Model
     {
 
         /// <summary>
+        /// Manifest的schema版本号
+        /// </summary>
+        [JsonProperty("schemaVersion", NullValueHandling = NullValueHandling.Ignore)]
+        public int? SchemaVersion { get; set; }
+
+        /// <summary>
+        /// Manifest的MIME类型
+        /// </summary>
+        [JsonProperty("mediaType", NullValueHandling = NullValueHandling.Ignore)]
+        public string MediaType { get; set; }
+
+        /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("body", NullValueHandling = NullValueHandling.Ignore)]
-        public string Body { get; set; }
+        [JsonProperty("config", NullValueHandling = NullValueHandling.Ignore)]
+        public ManifestDescriptor Config { get; set; }
+
+        /// <summary>
+        /// Manifest引用的镜像层描述信息列表
+        /// </summary>
+        [JsonProperty("layers", NullValueHandling = NullValueHandling.Ignore)]
+        public List<ManifestDescriptor> Layers { get; set; }
 
 
 
@@ -31,7 +49,10 @@ namespace HuaweiCloud.SDK.Swr.V2.Model
         {
             var sb = new StringBuilder();
             sb.Append("class ShowInstanceArtifactManifestResponse {\n");
-            sb.Append("  body: ").Append(Body).Append("\n");
+            sb.Append("  schemaVersion: ").Append(SchemaVersion).Append("\n");
+            sb.Append("  mediaType: ").Append(MediaType).Append("\n");
+            sb.Append("  config: ").Append(Config).Append("\n");
+            sb.Append("  layers: ").Append(Layers).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -50,7 +71,10 @@ namespace HuaweiCloud.SDK.Swr.V2.Model
         public bool Equals(ShowInstanceArtifactManifestResponse input)
         {
             if (input == null) return false;
-            if (this.Body != input.Body || (this.Body != null && !this.Body.Equals(input.Body))) return false;
+            if (this.SchemaVersion != input.SchemaVersion || (this.SchemaVersion != null && !this.SchemaVersion.Equals(input.SchemaVersion))) return false;
+            if (this.MediaType != input.MediaType || (this.MediaType != null && !this.MediaType.Equals(input.MediaType))) return false;
+            if (this.Config != input.Config || (this.Config != null && !this.Config.Equals(input.Config))) return false;
+            if (this.Layers != input.Layers || (this.Layers != null && input.Layers != null && !this.Layers.SequenceEqual(input.Layers))) return false;
 
             return true;
         }
@@ -63,7 +87,10 @@ namespace HuaweiCloud.SDK.Swr.V2.Model
             unchecked // Overflow is fine, just wrap
             {
                 var hashCode = 41;
-                if (this.Body != null) hashCode = hashCode * 59 + this.Body.GetHashCode();
+                if (this.SchemaVersion != null) hashCode = hashCode * 59 + this.SchemaVersion.GetHashCode();
+                if (this.MediaType != null) hashCode = hashCode * 59 + this.MediaType.GetHashCode();
+                if (this.Config != null) hashCode = hashCode * 59 + this.Config.GetHashCode();
+                if (this.Layers != null) hashCode = hashCode * 59 + this.Layers.GetHashCode();
                 return hashCode;
             }
         }
