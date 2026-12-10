@@ -1362,6 +1362,30 @@ namespace HuaweiCloud.SDK.Rds.V3
         }
         
         /// <summary>
+        /// 查询可用管理IP网段
+        ///
+        /// 查询可用管理IP网段
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public ListAvailableManagementIpCidrResponse ListAvailableManagementIpCidr(ListAvailableManagementIpCidrRequest listAvailableManagementIpCidrRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/available-management-ip-cidr", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listAvailableManagementIpCidrRequest);
+            var response = DoHttpRequestSync("GET", request);
+            return JsonUtils.DeSerialize<ListAvailableManagementIpCidrResponse>(response);
+        }
+
+        public SyncInvoker<ListAvailableManagementIpCidrResponse> ListAvailableManagementIpCidrInvoker(ListAvailableManagementIpCidrRequest listAvailableManagementIpCidrRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/available-management-ip-cidr", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listAvailableManagementIpCidrRequest);
+            return new SyncInvoker<ListAvailableManagementIpCidrResponse>(this, "GET", request, JsonUtils.DeSerialize<ListAvailableManagementIpCidrResponse>);
+        }
+        
+        /// <summary>
         /// 查询转储任务列表
         ///
         /// 查询转储任务列表

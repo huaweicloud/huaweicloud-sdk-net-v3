@@ -8,12 +8,12 @@ using Newtonsoft.Json;
 using Newtonsoft.Json.Converters;
 using HuaweiCloud.SDK.Core;
 
-namespace HuaweiCloud.SDK.Workspace.V2.Model
+namespace HuaweiCloud.SDK.Rds.V3.Model
 {
     /// <summary>
     /// Request Object
     /// </summary>
-    public class ListSubnetsRequest 
+    public class ListAvailableManagementIpCidrRequest 
     {
 
         /// <summary>
@@ -24,11 +24,18 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         public string VpcId { get; set; }
 
         /// <summary>
-        /// 可用区id。
+        /// 子网ID。
         /// </summary>
-        [SDKProperty("availability_zone_id", IsQuery = true)]
-        [JsonProperty("availability_zone_id", NullValueHandling = NullValueHandling.Ignore)]
-        public string AvailabilityZoneId { get; set; }
+        [SDKProperty("subnet_id", IsQuery = true)]
+        [JsonProperty("subnet_id", NullValueHandling = NullValueHandling.Ignore)]
+        public string SubnetId { get; set; }
+
+        /// <summary>
+        /// 语言。默认en-us。
+        /// </summary>
+        [SDKProperty("X-Language", IsHeader = true)]
+        [JsonProperty("X-Language", NullValueHandling = NullValueHandling.Ignore)]
+        public string XLanguage { get; set; }
 
 
 
@@ -38,9 +45,10 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         public override string ToString()
         {
             var sb = new StringBuilder();
-            sb.Append("class ListSubnetsRequest {\n");
+            sb.Append("class ListAvailableManagementIpCidrRequest {\n");
             sb.Append("  vpcId: ").Append(VpcId).Append("\n");
-            sb.Append("  availabilityZoneId: ").Append(AvailabilityZoneId).Append("\n");
+            sb.Append("  subnetId: ").Append(SubnetId).Append("\n");
+            sb.Append("  xLanguage: ").Append(XLanguage).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -50,17 +58,18 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         /// </summary>
         public override bool Equals(object input)
         {
-            return this.Equals(input as ListSubnetsRequest);
+            return this.Equals(input as ListAvailableManagementIpCidrRequest);
         }
 
         /// <summary>
         /// Returns true if objects are equal
         /// </summary>
-        public bool Equals(ListSubnetsRequest input)
+        public bool Equals(ListAvailableManagementIpCidrRequest input)
         {
             if (input == null) return false;
             if (this.VpcId != input.VpcId || (this.VpcId != null && !this.VpcId.Equals(input.VpcId))) return false;
-            if (this.AvailabilityZoneId != input.AvailabilityZoneId || (this.AvailabilityZoneId != null && !this.AvailabilityZoneId.Equals(input.AvailabilityZoneId))) return false;
+            if (this.SubnetId != input.SubnetId || (this.SubnetId != null && !this.SubnetId.Equals(input.SubnetId))) return false;
+            if (this.XLanguage != input.XLanguage || (this.XLanguage != null && !this.XLanguage.Equals(input.XLanguage))) return false;
 
             return true;
         }
@@ -74,7 +83,8 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             {
                 var hashCode = 41;
                 if (this.VpcId != null) hashCode = hashCode * 59 + this.VpcId.GetHashCode();
-                if (this.AvailabilityZoneId != null) hashCode = hashCode * 59 + this.AvailabilityZoneId.GetHashCode();
+                if (this.SubnetId != null) hashCode = hashCode * 59 + this.SubnetId.GetHashCode();
+                if (this.XLanguage != null) hashCode = hashCode * 59 + this.XLanguage.GetHashCode();
                 return hashCode;
             }
         }

@@ -71,10 +71,22 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public List<string> Tags { get; set; }
 
         /// <summary>
+        /// **参数解释**：存在tab页签时使用，如四维度数据中的评价指标。 **取值范围**：不涉及。
+        /// </summary>
+        [JsonProperty("tabs", NullValueHandling = NullValueHandling.Ignore)]
+        public List<string> Tabs { get; set; }
+
+        /// <summary>
         /// 单位，如 %、samples/sec，仅用于展示
         /// </summary>
         [JsonProperty("unit", NullValueHandling = NullValueHandling.Ignore)]
         public string Unit { get; set; }
+
+        /// <summary>
+        /// **参数解释**：指标扩展字段(extend)名称国际化配置对象。 **取值范围**：不涉及。
+        /// </summary>
+        [JsonProperty("i18n", NullValueHandling = NullValueHandling.Ignore)]
+        public List<Extend> I18n { get; set; }
 
         /// <summary>
         /// 数据点数组，严格按时间/步序升序排列
@@ -100,7 +112,9 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  groupBy: ").Append(GroupBy).Append("\n");
             sb.Append("  xAxis: ").Append(XAxis).Append("\n");
             sb.Append("  tags: ").Append(Tags).Append("\n");
+            sb.Append("  tabs: ").Append(Tabs).Append("\n");
             sb.Append("  unit: ").Append(Unit).Append("\n");
+            sb.Append("  i18n: ").Append(I18n).Append("\n");
             sb.Append("  data: ").Append(Data).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
@@ -129,7 +143,9 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.GroupBy != input.GroupBy || (this.GroupBy != null && input.GroupBy != null && !this.GroupBy.SequenceEqual(input.GroupBy))) return false;
             if (this.XAxis != input.XAxis || (this.XAxis != null && !this.XAxis.Equals(input.XAxis))) return false;
             if (this.Tags != input.Tags || (this.Tags != null && input.Tags != null && !this.Tags.SequenceEqual(input.Tags))) return false;
+            if (this.Tabs != input.Tabs || (this.Tabs != null && input.Tabs != null && !this.Tabs.SequenceEqual(input.Tabs))) return false;
             if (this.Unit != input.Unit || (this.Unit != null && !this.Unit.Equals(input.Unit))) return false;
+            if (this.I18n != input.I18n || (this.I18n != null && input.I18n != null && !this.I18n.SequenceEqual(input.I18n))) return false;
             if (this.Data != input.Data || (this.Data != null && !this.Data.Equals(input.Data))) return false;
 
             return true;
@@ -152,7 +168,9 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.GroupBy != null) hashCode = hashCode * 59 + this.GroupBy.GetHashCode();
                 if (this.XAxis != null) hashCode = hashCode * 59 + this.XAxis.GetHashCode();
                 if (this.Tags != null) hashCode = hashCode * 59 + this.Tags.GetHashCode();
+                if (this.Tabs != null) hashCode = hashCode * 59 + this.Tabs.GetHashCode();
                 if (this.Unit != null) hashCode = hashCode * 59 + this.Unit.GetHashCode();
+                if (this.I18n != null) hashCode = hashCode * 59 + this.I18n.GetHashCode();
                 if (this.Data != null) hashCode = hashCode * 59 + this.Data.GetHashCode();
                 return hashCode;
             }

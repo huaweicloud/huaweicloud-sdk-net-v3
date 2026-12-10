@@ -5664,30 +5664,6 @@ namespace HuaweiCloud.SDK.Workspace.V2
         }
         
         /// <summary>
-        /// 查询安全组列表
-        ///
-        /// 该接口查询安全组列表。
-        /// 
-        /// Please refer to HUAWEI cloud API Explorer for details.
-        /// </summary>
-        public async Task<ListSecurityGroupsResponse> ListSecurityGroupsAsync(ListSecurityGroupsRequest listSecurityGroupsRequest)
-        {
-            var urlParam = new Dictionary<string, string>();
-            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/security-groups", urlParam);
-            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listSecurityGroupsRequest);
-            var response = await DoHttpRequestAsync("GET", request);
-            return JsonUtils.DeSerialize<ListSecurityGroupsResponse>(response);
-        }
-
-        public AsyncInvoker<ListSecurityGroupsResponse> ListSecurityGroupsAsyncInvoker(ListSecurityGroupsRequest listSecurityGroupsRequest)
-        {
-            var urlParam = new Dictionary<string, string>();
-            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/security-groups", urlParam);
-            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listSecurityGroupsRequest);
-            return new AsyncInvoker<ListSecurityGroupsResponse>(this, "GET", request, JsonUtils.DeSerialize<ListSecurityGroupsResponse>);
-        }
-        
-        /// <summary>
         /// 查询云办公带宽列表
         ///
         /// 查询云办公带宽列表。
@@ -5709,54 +5685,6 @@ namespace HuaweiCloud.SDK.Workspace.V2
             var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/bandwidths", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listSubnetBandwidthsRequest);
             return new AsyncInvoker<ListSubnetBandwidthsResponse>(this, "GET", request, JsonUtils.DeSerialize<ListSubnetBandwidthsResponse>);
-        }
-        
-        /// <summary>
-        /// 查询子网列表
-        ///
-        /// 查询子网列表。
-        /// 
-        /// Please refer to HUAWEI cloud API Explorer for details.
-        /// </summary>
-        public async Task<ListSubnetsResponse> ListSubnetsAsync(ListSubnetsRequest listSubnetsRequest)
-        {
-            var urlParam = new Dictionary<string, string>();
-            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/subnets", urlParam);
-            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listSubnetsRequest);
-            var response = await DoHttpRequestAsync("GET", request);
-            return JsonUtils.DeSerialize<ListSubnetsResponse>(response);
-        }
-
-        public AsyncInvoker<ListSubnetsResponse> ListSubnetsAsyncInvoker(ListSubnetsRequest listSubnetsRequest)
-        {
-            var urlParam = new Dictionary<string, string>();
-            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/subnets", urlParam);
-            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listSubnetsRequest);
-            return new AsyncInvoker<ListSubnetsResponse>(this, "GET", request, JsonUtils.DeSerialize<ListSubnetsResponse>);
-        }
-        
-        /// <summary>
-        /// 查询vpc
-        ///
-        /// 查询vpc。
-        /// 
-        /// Please refer to HUAWEI cloud API Explorer for details.
-        /// </summary>
-        public async Task<ListVpcInfoResponse> ListVpcInfoAsync(ListVpcInfoRequest listVpcInfoRequest)
-        {
-            var urlParam = new Dictionary<string, string>();
-            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/vpcs", urlParam);
-            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listVpcInfoRequest);
-            var response = await DoHttpRequestAsync("GET", request);
-            return JsonUtils.DeSerialize<ListVpcInfoResponse>(response);
-        }
-
-        public AsyncInvoker<ListVpcInfoResponse> ListVpcInfoAsyncInvoker(ListVpcInfoRequest listVpcInfoRequest)
-        {
-            var urlParam = new Dictionary<string, string>();
-            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/vpcs", urlParam);
-            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listVpcInfoRequest);
-            return new AsyncInvoker<ListVpcInfoResponse>(this, "GET", request, JsonUtils.DeSerialize<ListVpcInfoResponse>);
         }
         
         /// <summary>

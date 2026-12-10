@@ -8,19 +8,19 @@ using Newtonsoft.Json;
 using Newtonsoft.Json.Converters;
 using HuaweiCloud.SDK.Core;
 
-namespace HuaweiCloud.SDK.Workspace.V2.Model
+namespace HuaweiCloud.SDK.Rds.V3.Model
 {
     /// <summary>
     /// Response Object
     /// </summary>
-    public class ListVpcInfoResponse : SdkResponse
+    public class ListAvailableManagementIpCidrResponse : SdkResponse
     {
 
         /// <summary>
-        /// vpc信息列表。
+        /// 可用管理IP网段列表。
         /// </summary>
-        [JsonProperty("vpcs", NullValueHandling = NullValueHandling.Ignore)]
-        public List<VpcInfo> Vpcs { get; set; }
+        [JsonProperty("available_cidr_options", NullValueHandling = NullValueHandling.Ignore)]
+        public List<string> AvailableCidrOptions { get; set; }
 
 
 
@@ -30,8 +30,8 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         public override string ToString()
         {
             var sb = new StringBuilder();
-            sb.Append("class ListVpcInfoResponse {\n");
-            sb.Append("  vpcs: ").Append(Vpcs).Append("\n");
+            sb.Append("class ListAvailableManagementIpCidrResponse {\n");
+            sb.Append("  availableCidrOptions: ").Append(AvailableCidrOptions).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -41,16 +41,16 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         /// </summary>
         public override bool Equals(object input)
         {
-            return this.Equals(input as ListVpcInfoResponse);
+            return this.Equals(input as ListAvailableManagementIpCidrResponse);
         }
 
         /// <summary>
         /// Returns true if objects are equal
         /// </summary>
-        public bool Equals(ListVpcInfoResponse input)
+        public bool Equals(ListAvailableManagementIpCidrResponse input)
         {
             if (input == null) return false;
-            if (this.Vpcs != input.Vpcs || (this.Vpcs != null && input.Vpcs != null && !this.Vpcs.SequenceEqual(input.Vpcs))) return false;
+            if (this.AvailableCidrOptions != input.AvailableCidrOptions || (this.AvailableCidrOptions != null && input.AvailableCidrOptions != null && !this.AvailableCidrOptions.SequenceEqual(input.AvailableCidrOptions))) return false;
 
             return true;
         }
@@ -63,7 +63,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             unchecked // Overflow is fine, just wrap
             {
                 var hashCode = 41;
-                if (this.Vpcs != null) hashCode = hashCode * 59 + this.Vpcs.GetHashCode();
+                if (this.AvailableCidrOptions != null) hashCode = hashCode * 59 + this.AvailableCidrOptions.GetHashCode();
                 return hashCode;
             }
         }

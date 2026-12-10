@@ -8,19 +8,19 @@ using Newtonsoft.Json;
 using Newtonsoft.Json.Converters;
 using HuaweiCloud.SDK.Core;
 
-namespace HuaweiCloud.SDK.Workspace.V2.Model
+namespace HuaweiCloud.SDK.ModelArts.V1.Model
 {
     /// <summary>
     /// Response Object
     /// </summary>
-    public class ListSecurityGroupsResponse : SdkResponse
+    public class ShowWorkspaceUserRolesDetailResponse : SdkResponse
     {
 
         /// <summary>
-        /// 安全组列表。
+        /// **参数解释**：用户角色。
         /// </summary>
-        [JsonProperty("security_groups", NullValueHandling = NullValueHandling.Ignore)]
-        public List<SimpleSecurityGroupsInfo> SecurityGroups { get; set; }
+        [JsonProperty("roles", NullValueHandling = NullValueHandling.Ignore)]
+        public List<string> Roles { get; set; }
 
 
 
@@ -30,8 +30,8 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         public override string ToString()
         {
             var sb = new StringBuilder();
-            sb.Append("class ListSecurityGroupsResponse {\n");
-            sb.Append("  securityGroups: ").Append(SecurityGroups).Append("\n");
+            sb.Append("class ShowWorkspaceUserRolesDetailResponse {\n");
+            sb.Append("  roles: ").Append(Roles).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -41,16 +41,16 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
         /// </summary>
         public override bool Equals(object input)
         {
-            return this.Equals(input as ListSecurityGroupsResponse);
+            return this.Equals(input as ShowWorkspaceUserRolesDetailResponse);
         }
 
         /// <summary>
         /// Returns true if objects are equal
         /// </summary>
-        public bool Equals(ListSecurityGroupsResponse input)
+        public bool Equals(ShowWorkspaceUserRolesDetailResponse input)
         {
             if (input == null) return false;
-            if (this.SecurityGroups != input.SecurityGroups || (this.SecurityGroups != null && input.SecurityGroups != null && !this.SecurityGroups.SequenceEqual(input.SecurityGroups))) return false;
+            if (this.Roles != input.Roles || (this.Roles != null && input.Roles != null && !this.Roles.SequenceEqual(input.Roles))) return false;
 
             return true;
         }
@@ -63,7 +63,7 @@ namespace HuaweiCloud.SDK.Workspace.V2.Model
             unchecked // Overflow is fine, just wrap
             {
                 var hashCode = 41;
-                if (this.SecurityGroups != null) hashCode = hashCode * 59 + this.SecurityGroups.GetHashCode();
+                if (this.Roles != null) hashCode = hashCode * 59 + this.Roles.GetHashCode();
                 return hashCode;
             }
         }

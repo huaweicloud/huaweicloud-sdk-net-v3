@@ -94,20 +94,6 @@ namespace HuaweiCloud.SDK.Vpc.V3.Model
         public string Type { get; set; }
 
         /// <summary>
-        /// 使用创建时间戳排序
-        /// </summary>
-        [SDKProperty("created_at", IsQuery = true)]
-        [JsonProperty("created_at", NullValueHandling = NullValueHandling.Ignore)]
-        public string CreatedAt { get; set; }
-
-        /// <summary>
-        /// 使用更新时间戳排序
-        /// </summary>
-        [SDKProperty("updated_at", IsQuery = true)]
-        [JsonProperty("updated_at", NullValueHandling = NullValueHandling.Ignore)]
-        public string UpdatedAt { get; set; }
-
-        /// <summary>
         /// 功能说明：每页返回的个数 取值范围：0-2000
         /// </summary>
         [SDKProperty("limit", IsQuery = true)]
@@ -141,8 +127,6 @@ namespace HuaweiCloud.SDK.Vpc.V3.Model
             sb.Append("  priority: ").Append(Priority).Append("\n");
             sb.Append("  enabled: ").Append(Enabled).Append("\n");
             sb.Append("  type: ").Append(Type).Append("\n");
-            sb.Append("  createdAt: ").Append(CreatedAt).Append("\n");
-            sb.Append("  updatedAt: ").Append(UpdatedAt).Append("\n");
             sb.Append("  limit: ").Append(Limit).Append("\n");
             sb.Append("  marker: ").Append(Marker).Append("\n");
             sb.Append("}\n");
@@ -174,8 +158,6 @@ namespace HuaweiCloud.SDK.Vpc.V3.Model
             if (this.Priority != input.Priority || (this.Priority != null && !this.Priority.Equals(input.Priority))) return false;
             if (this.Enabled != input.Enabled || (this.Enabled != null && !this.Enabled.Equals(input.Enabled))) return false;
             if (this.Type != input.Type || (this.Type != null && !this.Type.Equals(input.Type))) return false;
-            if (this.CreatedAt != input.CreatedAt || (this.CreatedAt != null && !this.CreatedAt.Equals(input.CreatedAt))) return false;
-            if (this.UpdatedAt != input.UpdatedAt || (this.UpdatedAt != null && !this.UpdatedAt.Equals(input.UpdatedAt))) return false;
             if (this.Limit != input.Limit || (this.Limit != null && !this.Limit.Equals(input.Limit))) return false;
             if (this.Marker != input.Marker || (this.Marker != null && !this.Marker.Equals(input.Marker))) return false;
 
@@ -201,8 +183,6 @@ namespace HuaweiCloud.SDK.Vpc.V3.Model
                 if (this.Priority != null) hashCode = hashCode * 59 + this.Priority.GetHashCode();
                 if (this.Enabled != null) hashCode = hashCode * 59 + this.Enabled.GetHashCode();
                 if (this.Type != null) hashCode = hashCode * 59 + this.Type.GetHashCode();
-                if (this.CreatedAt != null) hashCode = hashCode * 59 + this.CreatedAt.GetHashCode();
-                if (this.UpdatedAt != null) hashCode = hashCode * 59 + this.UpdatedAt.GetHashCode();
                 if (this.Limit != null) hashCode = hashCode * 59 + this.Limit.GetHashCode();
                 if (this.Marker != null) hashCode = hashCode * 59 + this.Marker.GetHashCode();
                 return hashCode;

@@ -263,7 +263,7 @@ namespace HuaweiCloud.SDK.Ecs.V2.Model
         public string Infofeatures { get; set; }
 
         /// <summary>
-        /// 规格的CPU资源绑定策略。（该字段是否返回根据云服务器规格而定）  - dedicated，CPU资源独占绑定。
+        /// 规格的CPU资源绑定策略。（该字段是否返回根据云服务器规格而定）  - dedicated，CPU资源独占绑定。 - shared，CPU资源共享调度。
         /// </summary>
         [JsonProperty("hw:cpu_policy", NullValueHandling = NullValueHandling.Ignore)]
         public string HwcpuPolicy { get; set; }

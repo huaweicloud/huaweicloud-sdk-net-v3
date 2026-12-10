@@ -8,12 +8,12 @@ using Newtonsoft.Json;
 using Newtonsoft.Json.Converters;
 using HuaweiCloud.SDK.Core;
 
-namespace HuaweiCloud.SDK.Workspace.V2.Model
+namespace HuaweiCloud.SDK.ModelArts.V1.Model
 {
     /// <summary>
     /// Request Object
     /// </summary>
-    public class ListVpcInfoRequest 
+    public class ShowWorkspaceUserRolesDetailRequest 
     {
 
 
