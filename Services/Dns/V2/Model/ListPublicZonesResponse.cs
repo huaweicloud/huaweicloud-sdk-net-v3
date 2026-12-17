@@ -23,7 +23,7 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
         public PageLink Links { get; set; }
 
         /// <summary>
-        /// **参数解释：** 查询公网域名的列表响应。 **取值范围：** 不涉及。
+        /// **参数解释：** 公网域名列表。该字段为数组，每个元素包含域名的ID、名称、状态、描述等信息。
         /// </summary>
         [JsonProperty("zones", NullValueHandling = NullValueHandling.Ignore)]
         public List<PublicZoneResp> Zones { get; set; }

@@ -11,31 +11,31 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Ces.V1.Model
 {
     /// <summary>
-    /// **参数解释** 指标信息 
+    /// **参数解释**： 指标信息 
     /// </summary>
     public class MetricInfoList 
     {
 
         /// <summary>
-        /// **参数解释** 指标维度 
+        /// **参数解释**： 指标维度 
         /// </summary>
         [JsonProperty("dimensions", NullValueHandling = NullValueHandling.Ignore)]
         public List<MetricsDimensionResp> Dimensions { get; set; }
 
         /// <summary>
-        /// **参数解释** 指标名称 **取值范围** 不涉及 
+        /// **参数解释**： 指标名称 **取值范围**： 不涉及 
         /// </summary>
         [JsonProperty("metric_name", NullValueHandling = NullValueHandling.Ignore)]
         public string MetricName { get; set; }
 
         /// <summary>
-        /// **参数解释** 服务命名空间 **取值范围** 不涉及 
+        /// **参数解释**： 服务命名空间 **取值范围**： 不涉及 
         /// </summary>
         [JsonProperty("namespace", NullValueHandling = NullValueHandling.Ignore)]
         public string Namespace { get; set; }
 
         /// <summary>
-        /// **参数解释** 指标单位 **取值范围** 不涉及 
+        /// **参数解释**： 指标单位 **取值范围**： 不涉及 
         /// </summary>
         [JsonProperty("unit", NullValueHandling = NullValueHandling.Ignore)]
         public string Unit { get; set; }

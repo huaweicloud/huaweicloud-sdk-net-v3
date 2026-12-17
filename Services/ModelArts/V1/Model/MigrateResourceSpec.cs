@@ -62,7 +62,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         /// **参数解释**：支持给创建出来的节点加taints来设置反亲和性，非特权池不能指定。新建节点池时有效。 **约束限制**：不涉及。
         /// </summary>
         [JsonProperty("taints", NullValueHandling = NullValueHandling.Ignore)]
-        public List<Taints> Taints { get; set; }
+        public List<Taint> Taints { get; set; }
 
         /// <summary>
         /// **参数解释**：资源标签。新建节点池时有效。 **约束限制**：不涉及。

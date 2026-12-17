@@ -17,7 +17,7 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
     {
 
         /// <summary>
-        /// 反向解析列表。
+        /// **参数解释：** 反向解析列表。 该字段为数组，每个元素包含弹性公网IP的ID、反向解析记录域名及状态等。
         /// </summary>
         [JsonProperty("floatingips", NullValueHandling = NullValueHandling.Ignore)]
         public List<FloatingIpsPtr> Floatingips { get; set; }

@@ -17,7 +17,7 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
     {
 
         /// <summary>
-        /// 屏蔽规则编号
+        /// **参数解释**： 屏蔽规则编号。 
         /// </summary>
         [JsonProperty("notification_mask_ids", NullValueHandling = NullValueHandling.Ignore)]
         public List<string> NotificationMaskIds { get; set; }

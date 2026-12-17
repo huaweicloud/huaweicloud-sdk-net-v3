@@ -192,7 +192,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public int? Capacity { get; set; }
 
         /// <summary>
-        /// **参数解释**：支持的存储类型。不同存储类型的差异，详见[[开发环境中如何选择存储](https://support.huaweicloud.com/usermanual-standard-modelarts/devtool-modelarts_0004.html#section6)](tag:hc)[[开发环境中如何选择存储](https://support.huaweicloud.com/intl/zh-cn/usermanual-standard-modelarts/devtool-modelarts_0004.html#section5)](tag:hk)[《用户指南》的“开发环境中如何选择存储”章节](tag:fcs,fcs-super)。 **取值范围**：枚举类型，取值如下： - SFS：弹性文件服务 - EVS：云硬盘 - OBS：对象存储服务 - OBSFS：并行文件系统 - EFS：弹性文件服务（SFS Turbo）
+        /// **参数解释**：支持的存储类型。不同存储类型的差异，详见[[开发环境中如何选择存储](https://support.huaweicloud.com/devtool-modelarts/devtool-modelarts_0005.html)](tag:hc)[[开发环境中如何选择存储](https://support.huaweicloud.com/intl/zh-cn/devtool-modelarts/devtool-modelarts_0005.html)](tag:hk)[《用户指南》的“开发环境中如何选择存储”章节](tag:fcs,hcso)。 **取值范围**：枚举类型，取值如下： - SFS：弹性文件服务 - EVS：云硬盘 - OBS：对象存储服务 - OBSFS：并行文件系统 - EFS：弹性文件服务（SFS Turbo）
         /// </summary>
         [JsonProperty("category", NullValueHandling = NullValueHandling.Ignore)]
         public string Category { get; set; }
@@ -250,6 +250,12 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         [JsonProperty("mount_type", NullValueHandling = NullValueHandling.Ignore)]
         public string MountType { get; set; }
 
+        /// <summary>
+        /// **参数解释**：挂载参数列表。 **取值范围**：不涉及。
+        /// </summary>
+        [JsonProperty("mount_options", NullValueHandling = NullValueHandling.Ignore)]
+        public List<string> MountOptions { get; set; }
+
 
 
         /// <summary>
@@ -270,6 +276,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  evsSkuCode: ").Append(EvsSkuCode).Append("\n");
             sb.Append("  uri: ").Append(Uri).Append("\n");
             sb.Append("  mountType: ").Append(MountType).Append("\n");
+            sb.Append("  mountOptions: ").Append(MountOptions).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -299,6 +306,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.EvsSkuCode != input.EvsSkuCode || (this.EvsSkuCode != null && !this.EvsSkuCode.Equals(input.EvsSkuCode))) return false;
             if (this.Uri != input.Uri || (this.Uri != null && !this.Uri.Equals(input.Uri))) return false;
             if (this.MountType != input.MountType || (this.MountType != null && !this.MountType.Equals(input.MountType))) return false;
+            if (this.MountOptions != input.MountOptions || (this.MountOptions != null && input.MountOptions != null && !this.MountOptions.SequenceEqual(input.MountOptions))) return false;
 
             return true;
         }
@@ -322,6 +330,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.EvsSkuCode != null) hashCode = hashCode * 59 + this.EvsSkuCode.GetHashCode();
                 if (this.Uri != null) hashCode = hashCode * 59 + this.Uri.GetHashCode();
                 if (this.MountType != null) hashCode = hashCode * 59 + this.MountType.GetHashCode();
+                if (this.MountOptions != null) hashCode = hashCode * 59 + this.MountOptions.GetHashCode();
                 return hashCode;
             }
         }

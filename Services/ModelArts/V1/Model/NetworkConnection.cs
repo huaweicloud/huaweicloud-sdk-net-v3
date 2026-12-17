@@ -22,6 +22,12 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         [JsonProperty("peerConnectionList", NullValueHandling = NullValueHandling.Ignore)]
         public List<PeerConnectionItem> PeerConnectionList { get; set; }
 
+        /// <summary>
+        /// **参数解释**：挂载网卡方式打通sfsturbo列表。
+        /// </summary>
+        [JsonProperty("sfsTurboConnectionList", NullValueHandling = NullValueHandling.Ignore)]
+        public List<SfsTurboConnectionItem> SfsTurboConnectionList { get; set; }
+
 
 
         /// <summary>
@@ -32,6 +38,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             var sb = new StringBuilder();
             sb.Append("class NetworkConnection {\n");
             sb.Append("  peerConnectionList: ").Append(PeerConnectionList).Append("\n");
+            sb.Append("  sfsTurboConnectionList: ").Append(SfsTurboConnectionList).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -51,6 +58,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         {
             if (input == null) return false;
             if (this.PeerConnectionList != input.PeerConnectionList || (this.PeerConnectionList != null && input.PeerConnectionList != null && !this.PeerConnectionList.SequenceEqual(input.PeerConnectionList))) return false;
+            if (this.SfsTurboConnectionList != input.SfsTurboConnectionList || (this.SfsTurboConnectionList != null && input.SfsTurboConnectionList != null && !this.SfsTurboConnectionList.SequenceEqual(input.SfsTurboConnectionList))) return false;
 
             return true;
         }
@@ -64,6 +72,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             {
                 var hashCode = 41;
                 if (this.PeerConnectionList != null) hashCode = hashCode * 59 + this.PeerConnectionList.GetHashCode();
+                if (this.SfsTurboConnectionList != null) hashCode = hashCode * 59 + this.SfsTurboConnectionList.GetHashCode();
                 return hashCode;
             }
         }

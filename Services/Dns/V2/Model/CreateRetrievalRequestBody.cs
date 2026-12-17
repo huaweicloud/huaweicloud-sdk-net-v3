@@ -11,13 +11,13 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Dns.V2.Model
 {
     /// <summary>
-    /// 
+    /// **参数解释：** 创建公网域名找回请求，包含待找回的域名及记录等信息。 **约束限制：** 不涉及。
     /// </summary>
     public class CreateRetrievalRequestBody 
     {
 
         /// <summary>
-        /// 公网域名。
+        /// **参数解释：** 待找回的公网域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         /// </summary>
         [JsonProperty("zone_name", NullValueHandling = NullValueHandling.Ignore)]
         public string ZoneName { get; set; }

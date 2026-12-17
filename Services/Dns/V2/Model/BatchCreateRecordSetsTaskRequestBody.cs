@@ -11,13 +11,13 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Dns.V2.Model
 {
     /// <summary>
-    /// 
+    /// **参数解释：** 批量创建记录集任务请求，包含待创建的记录集列表。 **约束限制：** 不涉及。
     /// </summary>
     public class BatchCreateRecordSetsTaskRequestBody 
     {
 
         /// <summary>
-        /// 批量创建记录集列表。
+        /// **参数解释：** 批量创建记录集列表。 该字段为数组，每个元素包含记录集ID、名称、类型、TTL及解析记录值列表等字段。 **约束限制：** - 每个任务支持创建1~2000条记录集。
         /// </summary>
         [JsonProperty("recordsets", NullValueHandling = NullValueHandling.Ignore)]
         public List<BatchCreateRecordSetsTaskItem> Recordsets { get; set; }

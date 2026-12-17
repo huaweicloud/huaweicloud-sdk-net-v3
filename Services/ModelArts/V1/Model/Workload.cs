@@ -89,6 +89,12 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public WorkloadResourceRequirement ResourceRequirement { get; set; }
 
         /// <summary>
+        /// **参数解释**：作业按照资源规格分组的资源请求量。
+        /// </summary>
+        [JsonProperty("resourceRequirementList", NullValueHandling = NullValueHandling.Ignore)]
+        public List<WorkloadResourceRequirement> ResourceRequirementList { get; set; }
+
+        /// <summary>
         /// **参数解释**：作业的优先级。 **取值范围**：不涉及。
         /// </summary>
         [JsonProperty("priority", NullValueHandling = NullValueHandling.Ignore)]
@@ -157,6 +163,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  status: ").Append(Status).Append("\n");
             sb.Append("  userName: ").Append(UserName).Append("\n");
             sb.Append("  resourceRequirement: ").Append(ResourceRequirement).Append("\n");
+            sb.Append("  resourceRequirementList: ").Append(ResourceRequirementList).Append("\n");
             sb.Append("  priority: ").Append(Priority).Append("\n");
             sb.Append("  runningDuration: ").Append(RunningDuration).Append("\n");
             sb.Append("  pendingDuration: ").Append(PendingDuration).Append("\n");
@@ -195,6 +202,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.Status != input.Status || (this.Status != null && !this.Status.Equals(input.Status))) return false;
             if (this.UserName != input.UserName || (this.UserName != null && !this.UserName.Equals(input.UserName))) return false;
             if (this.ResourceRequirement != input.ResourceRequirement || (this.ResourceRequirement != null && !this.ResourceRequirement.Equals(input.ResourceRequirement))) return false;
+            if (this.ResourceRequirementList != input.ResourceRequirementList || (this.ResourceRequirementList != null && input.ResourceRequirementList != null && !this.ResourceRequirementList.SequenceEqual(input.ResourceRequirementList))) return false;
             if (this.Priority != input.Priority || (this.Priority != null && !this.Priority.Equals(input.Priority))) return false;
             if (this.RunningDuration != input.RunningDuration || (this.RunningDuration != null && !this.RunningDuration.Equals(input.RunningDuration))) return false;
             if (this.PendingDuration != input.PendingDuration || (this.PendingDuration != null && !this.PendingDuration.Equals(input.PendingDuration))) return false;
@@ -227,6 +235,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.Status != null) hashCode = hashCode * 59 + this.Status.GetHashCode();
                 if (this.UserName != null) hashCode = hashCode * 59 + this.UserName.GetHashCode();
                 if (this.ResourceRequirement != null) hashCode = hashCode * 59 + this.ResourceRequirement.GetHashCode();
+                if (this.ResourceRequirementList != null) hashCode = hashCode * 59 + this.ResourceRequirementList.GetHashCode();
                 if (this.Priority != null) hashCode = hashCode * 59 + this.Priority.GetHashCode();
                 if (this.RunningDuration != null) hashCode = hashCode * 59 + this.RunningDuration.GetHashCode();
                 if (this.PendingDuration != null) hashCode = hashCode * 59 + this.PendingDuration.GetHashCode();

@@ -17,7 +17,7 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
     {
 
         /// <summary>
-        /// 列表对象。
+        /// **参数解释：** 线路分组列表。 该字段为数组，每个元素包含线路分组ID、名称及所含线路等信息。
         /// </summary>
         [JsonProperty("linegroups", NullValueHandling = NullValueHandling.Ignore)]
         public List<CreateLineGroupsResp> Linegroups { get; set; }

@@ -64,6 +64,18 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         [JsonProperty("status", NullValueHandling = NullValueHandling.Ignore)]
         public string Status { get; set; }
 
+        /// <summary>
+        /// **参数解释：** 指标类型，支持CPU，内存，NPU等 **取值范围：** CPU/MEMORY/GPU/GPU_MEMORY/NPU/QPS
+        /// </summary>
+        [JsonProperty("metric_type", NullValueHandling = NullValueHandling.Ignore)]
+        public string MetricType { get; set; }
+
+        /// <summary>
+        /// **参数解释：** 指标扩缩容期望值 **取值范围：** 1-100整数
+        /// </summary>
+        [JsonProperty("metric_value", NullValueHandling = NullValueHandling.Ignore)]
+        public int? MetricValue { get; set; }
+
 
 
         /// <summary>
@@ -81,6 +93,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  targetReplicas: ").Append(TargetReplicas).Append("\n");
             sb.Append("  disable: ").Append(Disable).Append("\n");
             sb.Append("  status: ").Append(Status).Append("\n");
+            sb.Append("  metricType: ").Append(MetricType).Append("\n");
+            sb.Append("  metricValue: ").Append(MetricValue).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -107,6 +121,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.TargetReplicas != input.TargetReplicas || (this.TargetReplicas != null && !this.TargetReplicas.Equals(input.TargetReplicas))) return false;
             if (this.Disable != input.Disable || (this.Disable != null && !this.Disable.Equals(input.Disable))) return false;
             if (this.Status != input.Status || (this.Status != null && !this.Status.Equals(input.Status))) return false;
+            if (this.MetricType != input.MetricType || (this.MetricType != null && !this.MetricType.Equals(input.MetricType))) return false;
+            if (this.MetricValue != input.MetricValue || (this.MetricValue != null && !this.MetricValue.Equals(input.MetricValue))) return false;
 
             return true;
         }
@@ -127,6 +143,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.TargetReplicas != null) hashCode = hashCode * 59 + this.TargetReplicas.GetHashCode();
                 if (this.Disable != null) hashCode = hashCode * 59 + this.Disable.GetHashCode();
                 if (this.Status != null) hashCode = hashCode * 59 + this.Status.GetHashCode();
+                if (this.MetricType != null) hashCode = hashCode * 59 + this.MetricType.GetHashCode();
+                if (this.MetricValue != null) hashCode = hashCode * 59 + this.MetricValue.GetHashCode();
                 return hashCode;
             }
         }

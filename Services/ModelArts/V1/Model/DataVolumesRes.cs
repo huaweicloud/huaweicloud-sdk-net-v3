@@ -16,33 +16,21 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
     public class DataVolumesRes 
     {
         /// <summary>
-        /// **参数解释**：存储类型。可选值为OBS/OBSFS/EFS。 **取值范围**：不涉及。
+        /// **参数解释**：存储类型。 **取值范围**：OBS/OBSFS。
         /// </summary>
-        /// <value>**参数解释**：存储类型。可选值为OBS/OBSFS/EFS。 **取值范围**：不涉及。</value>
+        /// <value>**参数解释**：存储类型。 **取值范围**：OBS/OBSFS。</value>
         [JsonConverter(typeof(EnumClassConverter<CategoryEnum>))]
         public class CategoryEnum
         {
-            /// <summary>
-            /// Enum OBS for value: OBS
-            /// </summary>
-            public static readonly CategoryEnum OBS = new CategoryEnum("OBS");
-
             /// <summary>
             /// Enum OBSFS for value: OBSFS
             /// </summary>
             public static readonly CategoryEnum OBSFS = new CategoryEnum("OBSFS");
 
-            /// <summary>
-            /// Enum EFS for value: EFS
-            /// </summary>
-            public static readonly CategoryEnum EFS = new CategoryEnum("EFS");
-
             private static readonly Dictionary<string, CategoryEnum> StaticFields =
             new Dictionary<string, CategoryEnum>()
             {
-                { "OBS", OBS },
                 { "OBSFS", OBSFS },
-                { "EFS", EFS },
             };
 
             private string _value;
@@ -138,7 +126,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
 
 
         /// <summary>
-        /// **参数解释**：存储类型。可选值为OBS/OBSFS/EFS。 **取值范围**：不涉及。
+        /// **参数解释**：存储类型。 **取值范围**：OBS/OBSFS。
         /// </summary>
         [JsonProperty("category", NullValueHandling = NullValueHandling.Ignore)]
         public CategoryEnum Category { get; set; }
@@ -173,16 +161,28 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public string FailureReason { get; set; }
 
         /// <summary>
+        /// **参数解释**：存储挂载类型。 **取值范围**：枚举类型，取值如下：  - STATIC:不支持在实例运行期间挂载以及卸载的存储 - DYNAMIC:支持在实例运行期间挂载以及卸载的存储
+        /// </summary>
+        [JsonProperty("mount_type", NullValueHandling = NullValueHandling.Ignore)]
+        public string MountType { get; set; }
+
+        /// <summary>
         /// **参数解释**：EFS存储实例ID。 **取值范围**：不涉及。
         /// </summary>
         [JsonProperty("efs_id", NullValueHandling = NullValueHandling.Ignore)]
         public string EfsId { get; set; }
 
         /// <summary>
-        /// **参数解释**：存储挂载类型。 **取值范围**：枚举类型，取值如下：  - STATIC:不支持在实例运行期间挂载以及卸载的存储 - DYNAMIC:支持在实例运行期间挂载以及卸载的存储
+        /// **参数解释**：挂载参数列表。 **取值范围**：不涉及。
         /// </summary>
-        [JsonProperty("mount_type", NullValueHandling = NullValueHandling.Ignore)]
-        public string MountType { get; set; }
+        [JsonProperty("mount_options", NullValueHandling = NullValueHandling.Ignore)]
+        public List<string> MountOptions { get; set; }
+
+        /// <summary>
+        /// **参数解释**：是否只读。 **取值范围**：不涉及。
+        /// </summary>
+        [JsonProperty("read_only", NullValueHandling = NullValueHandling.Ignore)]
+        public bool? ReadOnly { get; set; }
 
 
 
@@ -199,8 +199,10 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  status: ").Append(Status).Append("\n");
             sb.Append("  uri: ").Append(Uri).Append("\n");
             sb.Append("  failureReason: ").Append(FailureReason).Append("\n");
-            sb.Append("  efsId: ").Append(EfsId).Append("\n");
             sb.Append("  mountType: ").Append(MountType).Append("\n");
+            sb.Append("  efsId: ").Append(EfsId).Append("\n");
+            sb.Append("  mountOptions: ").Append(MountOptions).Append("\n");
+            sb.Append("  readOnly: ").Append(ReadOnly).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -225,8 +227,10 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.Status != input.Status || (this.Status != null && !this.Status.Equals(input.Status))) return false;
             if (this.Uri != input.Uri || (this.Uri != null && !this.Uri.Equals(input.Uri))) return false;
             if (this.FailureReason != input.FailureReason || (this.FailureReason != null && !this.FailureReason.Equals(input.FailureReason))) return false;
-            if (this.EfsId != input.EfsId || (this.EfsId != null && !this.EfsId.Equals(input.EfsId))) return false;
             if (this.MountType != input.MountType || (this.MountType != null && !this.MountType.Equals(input.MountType))) return false;
+            if (this.EfsId != input.EfsId || (this.EfsId != null && !this.EfsId.Equals(input.EfsId))) return false;
+            if (this.MountOptions != input.MountOptions || (this.MountOptions != null && input.MountOptions != null && !this.MountOptions.SequenceEqual(input.MountOptions))) return false;
+            if (this.ReadOnly != input.ReadOnly || (this.ReadOnly != null && !this.ReadOnly.Equals(input.ReadOnly))) return false;
 
             return true;
         }
@@ -245,8 +249,10 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.Status != null) hashCode = hashCode * 59 + this.Status.GetHashCode();
                 if (this.Uri != null) hashCode = hashCode * 59 + this.Uri.GetHashCode();
                 if (this.FailureReason != null) hashCode = hashCode * 59 + this.FailureReason.GetHashCode();
-                if (this.EfsId != null) hashCode = hashCode * 59 + this.EfsId.GetHashCode();
                 if (this.MountType != null) hashCode = hashCode * 59 + this.MountType.GetHashCode();
+                if (this.EfsId != null) hashCode = hashCode * 59 + this.EfsId.GetHashCode();
+                if (this.MountOptions != null) hashCode = hashCode * 59 + this.MountOptions.GetHashCode();
+                if (this.ReadOnly != null) hashCode = hashCode * 59 + this.ReadOnly.GetHashCode();
                 return hashCode;
             }
         }

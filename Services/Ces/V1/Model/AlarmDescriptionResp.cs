@@ -11,7 +11,7 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Ces.V1.Model
 {
     /// <summary>
-    /// **参数解释**： 告警描述。 **取值范围**： 长度[0,256]个字符。 
+    /// **参数解释**： 告警规则描述信息。 **取值范围**： 长度[0,256]个字符。 
     /// </summary>
     public class AlarmDescriptionResp 
     {

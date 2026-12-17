@@ -130,8 +130,9 @@ namespace HuaweiCloud.SDK.Rds.V3.Model
         }
 
         /// <summary>
-        /// Defines mode
+        /// 部署模式。Single为单机，Ha为主备。
         /// </summary>
+        /// <value>部署模式。Single为单机，Ha为主备。</value>
         [JsonConverter(typeof(EnumClassConverter<ModeEnum>))]
         public class ModeEnum
         {
@@ -140,10 +141,16 @@ namespace HuaweiCloud.SDK.Rds.V3.Model
             /// </summary>
             public static readonly ModeEnum SINGLE = new ModeEnum("Single");
 
+            /// <summary>
+            /// Enum HA for value: Ha
+            /// </summary>
+            public static readonly ModeEnum HA = new ModeEnum("Ha");
+
             private static readonly Dictionary<string, ModeEnum> StaticFields =
             new Dictionary<string, ModeEnum>()
             {
                 { "Single", SINGLE },
+                { "Ha", HA },
             };
 
             private string _value;
@@ -273,7 +280,7 @@ namespace HuaweiCloud.SDK.Rds.V3.Model
         public bool? IsFree { get; set; }
 
         /// <summary>
-        /// 
+        /// 部署模式。Single为单机，Ha为主备。
         /// </summary>
         [SDKProperty("mode", IsQuery = true)]
         [JsonProperty("mode", NullValueHandling = NullValueHandling.Ignore)]

@@ -11,14 +11,14 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Ces.V2.Model
 {
     /// <summary>
-    /// **参数解释** 额外信息 
+    /// **参数解释**： 额外信息。 
     /// </summary>
     public class BaseWidgetInfoRespProperties 
     {
         /// <summary>
-        /// **参数解释** 聚合类型 **取值范围** 目前只有TopN这一种类型，折线图不支持该参数 
+        /// **参数解释**： 聚合类型。 **取值范围**： 目前只有TopN这一种类型，折线图不支持该参数。 
         /// </summary>
-        /// <value>**参数解释** 聚合类型 **取值范围** 目前只有TopN这一种类型，折线图不支持该参数 </value>
+        /// <value>**参数解释**： 聚合类型。 **取值范围**： 目前只有TopN这一种类型，折线图不支持该参数。 </value>
         [JsonConverter(typeof(EnumClassConverter<FilterEnum>))]
         public class FilterEnum
         {
@@ -125,9 +125,9 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
         }
 
         /// <summary>
-        /// **参数解释** 排序字段 **取值范围** - asc:正序 - desc:倒序 
+        /// **参数解释**： 排序字段。 **取值范围**： - asc：正序 - desc：倒序 
         /// </summary>
-        /// <value>**参数解释** 排序字段 **取值范围** - asc:正序 - desc:倒序 </value>
+        /// <value>**参数解释**： 排序字段。 **取值范围**： - asc：正序 - desc：倒序 </value>
         [JsonConverter(typeof(EnumClassConverter<OrderEnum>))]
         public class OrderEnum
         {
@@ -240,9 +240,9 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
         }
 
         /// <summary>
-        /// **参数解释** 图例位置标记 **取值范围** - hide:表示隐藏图例 - right:表示图例放在监控视图右侧 - bottom:表示图例放在监控视图底部 
+        /// **参数解释**： 图例位置标记。 **取值范围**： - hide：表示隐藏图例 - right：表示图例放在监控视图右侧 - bottom：表示图例放在监控视图底部 
         /// </summary>
-        /// <value>**参数解释** 图例位置标记 **取值范围** - hide:表示隐藏图例 - right:表示图例放在监控视图右侧 - bottom:表示图例放在监控视图底部 </value>
+        /// <value>**参数解释**： 图例位置标记。 **取值范围**： - hide：表示隐藏图例 - right：表示图例放在监控视图右侧 - bottom：表示图例放在监控视图底部 </value>
         [JsonConverter(typeof(EnumClassConverter<LegendLocationEnum>))]
         public class LegendLocationEnum
         {
@@ -361,9 +361,9 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
         }
 
         /// <summary>
-        /// **参数解释** 统计值名称 **取值范围** - last:当前值 - max:最大值 - min:最小值 - avg:平均值 - sum:求和值 
+        /// **参数解释**： 统计值名称。 **取值范围**： - last：当前值 - max：最大值 - min：最小值 - avg：平均值 - sum：求和值 
         /// </summary>
-        /// <value>**参数解释** 统计值名称 **取值范围** - last:当前值 - max:最大值 - min:最小值 - avg:平均值 - sum:求和值 </value>
+        /// <value>**参数解释**： 统计值名称。 **取值范围**： - last：当前值 - max：最大值 - min：最小值 - avg：平均值 - sum：求和值 </value>
         [JsonConverter(typeof(EnumClassConverter<LegendValuesEnum>))]
         public class LegendValuesEnum
         {
@@ -496,57 +496,57 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
 
 
         /// <summary>
-        /// **参数解释** 聚合类型 **取值范围** 目前只有TopN这一种类型，折线图不支持该参数 
+        /// **参数解释**： 聚合类型。 **取值范围**： 目前只有TopN这一种类型，折线图不支持该参数。 
         /// </summary>
         [JsonProperty("filter", NullValueHandling = NullValueHandling.Ignore)]
         public FilterEnum Filter { get; set; }
         /// <summary>
-        /// **参数解释** Top前N个；折线图时为随机展示的时序数据条数 **取值范围** 最小值为1，最大值为2147483647 
+        /// **参数解释**： Top前N个；折线图时为随机展示的时序数据条数。 **取值范围**： 最小值为1，最大值为2147483647。 
         /// </summary>
         [JsonProperty("topN", NullValueHandling = NullValueHandling.Ignore)]
         public int? TopN { get; set; }
 
         /// <summary>
-        /// **参数解释** 排序字段 **取值范围** - asc:正序 - desc:倒序 
+        /// **参数解释**： 排序字段。 **取值范围**： - asc：正序 - desc：倒序 
         /// </summary>
         [JsonProperty("order", NullValueHandling = NullValueHandling.Ignore)]
         public OrderEnum Order { get; set; }
         /// <summary>
-        /// **参数解释** 监控视图的描述信息 **取值范围** 长度为[0,200]个字符 
+        /// **参数解释**： 监控视图的描述信息。 **取值范围**： 长度为0到200个字符。 
         /// </summary>
         [JsonProperty("description", NullValueHandling = NullValueHandling.Ignore)]
         public string Description { get; set; }
 
         /// <summary>
-        /// **参数解释** 是否展示同比（上周同一时间）数据 **取值范围** - true:展示 - false:不展示 
+        /// **参数解释**： 是否展示同比（上周同一时间）数据。 **取值范围**： - true：展示 - false：不展示 
         /// </summary>
         [JsonProperty("last_week_compare_enable", NullValueHandling = NullValueHandling.Ignore)]
         public bool? LastWeekCompareEnable { get; set; }
 
         /// <summary>
-        /// **参数解释** 是否展示环比（昨天同一时间）数据 **取值范围** - true:展示 - false:不展示 
+        /// **参数解释**： 是否展示环比（昨天同一时间）数据。 **取值范围**： - true：展示 - false：不展示 
         /// </summary>
         [JsonProperty("yesterday_compare_enable", NullValueHandling = NullValueHandling.Ignore)]
         public bool? YesterdayCompareEnable { get; set; }
 
         /// <summary>
-        /// **参数解释** 图例位置标记 **取值范围** - hide:表示隐藏图例 - right:表示图例放在监控视图右侧 - bottom:表示图例放在监控视图底部 
+        /// **参数解释**： 图例位置标记。 **取值范围**： - hide：表示隐藏图例 - right：表示图例放在监控视图右侧 - bottom：表示图例放在监控视图底部 
         /// </summary>
         [JsonProperty("legend_location", NullValueHandling = NullValueHandling.Ignore)]
         public LegendLocationEnum LegendLocation { get; set; }
         /// <summary>
-        /// **参数解释** 当前时序数据需要在图例中展示的统计值名称列表 
+        /// **参数解释**： 当前时序数据需要在图例中展示的统计值名称列表。 
         /// </summary>
         [JsonProperty("legend_values", NullValueHandling = NullValueHandling.Ignore)]
         public List<LegendValuesEnum> LegendValues { get; set; }
         /// <summary>
-        /// **参数解释** 监控视图的阈值辅助线配置 
+        /// **参数解释**： 监控视图的阈值辅助线配置。 
         /// </summary>
         [JsonProperty("thresholds", NullValueHandling = NullValueHandling.Ignore)]
         public List<ThresholdInfoResp> Thresholds { get; set; }
 
         /// <summary>
-        /// **参数解释** 同比环比总开关是否生效 **取值范围** - true:生效 - false:不生效 
+        /// **参数解释**： 同比环比总开关是否生效。 **取值范围**： - true：生效 - false：不生效 
         /// </summary>
         [JsonProperty("is_all_compare_enable", NullValueHandling = NullValueHandling.Ignore)]
         public bool? IsAllCompareEnable { get; set; }

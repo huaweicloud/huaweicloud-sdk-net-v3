@@ -23,6 +23,13 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         [JsonProperty("pool_name", NullValueHandling = NullValueHandling.Ignore)]
         public string PoolName { get; set; }
 
+        /// <summary>
+        /// **参数解释**：节点IP地址，用于过滤在该节点上运行的workload。支持多个IP，传递多个参数或用逗号分隔. **约束限制**：指定此参数时，不支持分页（limit/offset会被忽略）。 **取值范围**：不涉及。 **默认取值**：不涉及。
+        /// </summary>
+        [SDKProperty("hostip", IsQuery = true)]
+        [JsonProperty("hostip", NullValueHandling = NullValueHandling.Ignore)]
+        public List<string> Hostip { get; set; }
+
 
 
         /// <summary>
@@ -33,6 +40,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             var sb = new StringBuilder();
             sb.Append("class ShowWorkloadStatisticsRequest {\n");
             sb.Append("  poolName: ").Append(PoolName).Append("\n");
+            sb.Append("  hostip: ").Append(Hostip).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -52,6 +60,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         {
             if (input == null) return false;
             if (this.PoolName != input.PoolName || (this.PoolName != null && !this.PoolName.Equals(input.PoolName))) return false;
+            if (this.Hostip != input.Hostip || (this.Hostip != null && input.Hostip != null && !this.Hostip.SequenceEqual(input.Hostip))) return false;
 
             return true;
         }
@@ -65,6 +74,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             {
                 var hashCode = 41;
                 if (this.PoolName != null) hashCode = hashCode * 59 + this.PoolName.GetHashCode();
+                if (this.Hostip != null) hashCode = hashCode * 59 + this.Hostip.GetHashCode();
                 return hashCode;
             }
         }

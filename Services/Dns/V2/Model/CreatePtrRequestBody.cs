@@ -11,7 +11,7 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Dns.V2.Model
 {
     /// <summary>
-    /// 
+    /// **参数解释：** 创建反向解析记录请求，包含弹性公网IP及反向解析域名等信息。 **约束限制：** 不涉及。
     /// </summary>
     public class CreatePtrRequestBody 
     {
@@ -23,31 +23,31 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
         public PublicIpReq Publicip { get; set; }
 
         /// <summary>
-        /// 反向解析记录对应的域名列表，最大个数不超过10个。
+        /// **参数解释：** 反向解析记录对应的域名列表。 该字段为字符串数组，每个元素为一个反向解析记录的域名。 **约束限制：** 最大个数不超过10个。
         /// </summary>
         [JsonProperty("ptrdnames", NullValueHandling = NullValueHandling.Ignore)]
         public List<string> Ptrdnames { get; set; }
 
         /// <summary>
-        /// 对反向解析记录的描述。
+        /// **参数解释：** 对反向解析记录的描述。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         /// </summary>
         [JsonProperty("description", NullValueHandling = NullValueHandling.Ignore)]
         public string Description { get; set; }
 
         /// <summary>
-        /// 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。取值范围：1～2147483647
+        /// **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 不涉及。
         /// </summary>
         [JsonProperty("ttl", NullValueHandling = NullValueHandling.Ignore)]
         public int? Ttl { get; set; }
 
         /// <summary>
-        /// 资源标签。
+        /// **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 不涉及。
         /// </summary>
         [JsonProperty("tags", NullValueHandling = NullValueHandling.Ignore)]
-        public List<Tag> Tags { get; set; }
+        public List<TagReq> Tags { get; set; }
 
         /// <summary>
-        /// 反向解析关联的企业项目ID，长度不超过36个字符。默认值为0。
+        /// **参数解释：** 反向解析关联的企业项目ID。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带\&quot;-\&quot;连字符的UUID格式，或者是字符串\&quot;0\&quot;。\&quot;0\&quot;表示默认企业项目。 **默认取值：** 0
         /// </summary>
         [JsonProperty("enterprise_project_id", NullValueHandling = NullValueHandling.Ignore)]
         public string EnterpriseProjectId { get; set; }

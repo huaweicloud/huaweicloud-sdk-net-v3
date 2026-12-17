@@ -29,7 +29,7 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
         public Metadata Metadata { get; set; }
 
         /// <summary>
-        /// 弹性公网IP的反向解析记录ID列表信息。
+        /// **参数解释：** 弹性公网IP的反向解析记录列表，该字段为数组，每个元素包含反向解析记录ID、反向解析记录域名、描述及TTL等字段。
         /// </summary>
         [JsonProperty("floatingips", NullValueHandling = NullValueHandling.Ignore)]
         public List<ListPtrRecordsFloatingResp> Floatingips { get; set; }

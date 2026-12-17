@@ -22,6 +22,12 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         [JsonProperty("resources", NullValueHandling = NullValueHandling.Ignore)]
         public NodePoolStatusResources Resources { get; set; }
 
+        /// <summary>
+        /// 
+        /// </summary>
+        [JsonProperty("nodeFragmentation", NullValueHandling = NullValueHandling.Ignore)]
+        public NodeFragmentation NodeFragmentation { get; set; }
+
 
 
         /// <summary>
@@ -32,6 +38,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             var sb = new StringBuilder();
             sb.Append("class NodePoolStatus {\n");
             sb.Append("  resources: ").Append(Resources).Append("\n");
+            sb.Append("  nodeFragmentation: ").Append(NodeFragmentation).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -51,6 +58,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         {
             if (input == null) return false;
             if (this.Resources != input.Resources || (this.Resources != null && !this.Resources.Equals(input.Resources))) return false;
+            if (this.NodeFragmentation != input.NodeFragmentation || (this.NodeFragmentation != null && !this.NodeFragmentation.Equals(input.NodeFragmentation))) return false;
 
             return true;
         }
@@ -64,6 +72,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             {
                 var hashCode = 41;
                 if (this.Resources != null) hashCode = hashCode * 59 + this.Resources.GetHashCode();
+                if (this.NodeFragmentation != null) hashCode = hashCode * 59 + this.NodeFragmentation.GetHashCode();
                 return hashCode;
             }
         }

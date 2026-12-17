@@ -142,6 +142,18 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         [JsonProperty("schedule_strategy", NullValueHandling = NullValueHandling.Ignore)]
         public string ScheduleStrategy { get; set; }
 
+        /// <summary>
+        /// **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。注意：如果当前部署的状态是（运行中、告警、异常），则不允许修改该参数。 **取值范围：** 不涉及。
+        /// </summary>
+        [JsonProperty("async_scheduling", NullValueHandling = NullValueHandling.Ignore)]
+        public bool? AsyncScheduling { get; set; }
+
+        /// <summary>
+        /// **参数解释：** 作业级委托名称。填写后部署时使用该委托进行鉴权与资源访问；为空则回退至操作人个人委托。 **约束限制：** 不填保留原有值。字符长度限制[1, 64]。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        /// </summary>
+        [JsonProperty("agency_name", NullValueHandling = NullValueHandling.Ignore)]
+        public string AgencyName { get; set; }
+
 
 
         /// <summary>
@@ -172,6 +184,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  status: ").Append(Status).Append("\n");
             sb.Append("  deploymentTaskLimit: ").Append(DeploymentTaskLimit).Append("\n");
             sb.Append("  scheduleStrategy: ").Append(ScheduleStrategy).Append("\n");
+            sb.Append("  asyncScheduling: ").Append(AsyncScheduling).Append("\n");
+            sb.Append("  agencyName: ").Append(AgencyName).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -211,6 +225,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.Status != input.Status || (this.Status != null && !this.Status.Equals(input.Status))) return false;
             if (this.DeploymentTaskLimit != input.DeploymentTaskLimit || (this.DeploymentTaskLimit != null && !this.DeploymentTaskLimit.Equals(input.DeploymentTaskLimit))) return false;
             if (this.ScheduleStrategy != input.ScheduleStrategy || (this.ScheduleStrategy != null && !this.ScheduleStrategy.Equals(input.ScheduleStrategy))) return false;
+            if (this.AsyncScheduling != input.AsyncScheduling || (this.AsyncScheduling != null && !this.AsyncScheduling.Equals(input.AsyncScheduling))) return false;
+            if (this.AgencyName != input.AgencyName || (this.AgencyName != null && !this.AgencyName.Equals(input.AgencyName))) return false;
 
             return true;
         }
@@ -244,6 +260,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.Status != null) hashCode = hashCode * 59 + this.Status.GetHashCode();
                 if (this.DeploymentTaskLimit != null) hashCode = hashCode * 59 + this.DeploymentTaskLimit.GetHashCode();
                 if (this.ScheduleStrategy != null) hashCode = hashCode * 59 + this.ScheduleStrategy.GetHashCode();
+                if (this.AsyncScheduling != null) hashCode = hashCode * 59 + this.AsyncScheduling.GetHashCode();
+                if (this.AgencyName != null) hashCode = hashCode * 59 + this.AgencyName.GetHashCode();
                 return hashCode;
             }
         }

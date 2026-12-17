@@ -17,19 +17,19 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
     {
 
         /// <summary>
-        /// 主机名。  当为内网名称服务器时，此值为空。
+        /// **参数解释：** 主机名。当为内网名称服务器时，此值为空。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("hostname", NullValueHandling = NullValueHandling.Ignore)]
         public string Hostname { get; set; }
 
         /// <summary>
-        /// 名称服务器地址。  当为公网名称服务器时，此值为空。
+        /// **参数解释：** 名称服务器地址。当为公网名称服务器时，此值为空。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("address", NullValueHandling = NullValueHandling.Ignore)]
         public string Address { get; set; }
 
         /// <summary>
-        /// 优先级。  示例：  如果priority的值为“1”，表示会第一个采用该域名服务器进行解析。
+        /// **参数解释：** 优先级。示例：如果priority的值为「1」，表示会第一个采用该域名服务器进行解析。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("priority", NullValueHandling = NullValueHandling.Ignore)]
         public int? Priority { get; set; }

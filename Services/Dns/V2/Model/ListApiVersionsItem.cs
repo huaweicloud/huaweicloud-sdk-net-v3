@@ -23,13 +23,13 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
         public string Status { get; set; }
 
         /// <summary>
-        /// **参数解释：** 版本号。 **取值范围：** v2。
+        /// **参数解释：** 版本号。 **取值范围：** - v2：当前API版本号。
         /// </summary>
         [JsonProperty("id", NullValueHandling = NullValueHandling.Ignore)]
         public string Id { get; set; }
 
         /// <summary>
-        /// **参数解释：** 指向当前版本的URL。 **取值范围：** 不涉及。
+        /// **参数解释：** 指向当前版本的URL。 该字段为数组，每个元素包含链接地址及链接关系。
         /// </summary>
         [JsonProperty("links", NullValueHandling = NullValueHandling.Ignore)]
         public List<LinksItem> Links { get; set; }

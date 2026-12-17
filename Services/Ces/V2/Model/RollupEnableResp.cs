@@ -11,7 +11,7 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Ces.V2.Model
 {
     /// <summary>
-    /// **参数解释** 是否开启聚合 **取值范围** - true：表示开启聚合 - false：表示不开启聚合 
+    /// **参数解释**： 是否开启聚合。 **取值范围**： - true：表示开启聚合 - false：表示不开启聚合 
     /// </summary>
     public class RollupEnableResp 
     {

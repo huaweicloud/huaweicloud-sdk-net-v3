@@ -11,7 +11,7 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Dns.V2.Model
 {
     /// <summary>
-    /// 
+    /// **参数解释：** 批量线路创建记录集请求，包含记录集基本信息及多条解析线路信息。 **约束限制：** 不涉及。
     /// </summary>
     public class CreateRSetBatchLinesReq 
     {
@@ -35,7 +35,7 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
         public string Type { get; set; }
 
         /// <summary>
-        /// **参数解释：** 解析线路域名参数。 **约束限制：** 最多支持50个。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        /// **参数解释：** 解析线路域名参数。 该字段为数组，每个元素包含解析线路、TTL、权重及解析记录值。 **约束限制：** 最多支持50个。
         /// </summary>
         [JsonProperty("lines", NullValueHandling = NullValueHandling.Ignore)]
         public List<BatchCreateRecordSetWithLine> Lines { get; set; }

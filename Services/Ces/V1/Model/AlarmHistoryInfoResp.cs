@@ -11,14 +11,14 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Ces.V1.Model
 {
     /// <summary>
-    /// **参数解释**： 告警历史详细信息 
+    /// **参数解释**： 告警历史详细信息。 
     /// </summary>
     public class AlarmHistoryInfoResp 
     {
         /// <summary>
-        /// **参数解释** 通知方式 **取值范围**： 枚举值： - NOTIFICATION_POLICY：通知策略 - NOTIFICATION_GROUP：通知组 - TOPIC_SUBSCRIPTION：主题订阅 
+        /// **参数解释**： 通知方式 **取值范围**： - NOTIFICATION_POLICY：通知策略 - NOTIFICATION_GROUP：联系组 - TOPIC_SUBSCRIPTION：主题订阅 
         /// </summary>
-        /// <value>**参数解释** 通知方式 **取值范围**： 枚举值： - NOTIFICATION_POLICY：通知策略 - NOTIFICATION_GROUP：通知组 - TOPIC_SUBSCRIPTION：主题订阅 </value>
+        /// <value>**参数解释**： 通知方式 **取值范围**： - NOTIFICATION_POLICY：通知策略 - NOTIFICATION_GROUP：联系组 - TOPIC_SUBSCRIPTION：主题订阅 </value>
         [JsonConverter(typeof(EnumClassConverter<NotificationMannerEnum>))]
         public class NotificationMannerEnum
         {
@@ -138,19 +138,19 @@ namespace HuaweiCloud.SDK.Ces.V1.Model
 
 
         /// <summary>
-        /// **参数解释**： 告警规则的ID，如：al1603131199286dzxpqK3Ez。 **取值范围**： 字符串长度为24 
+        /// **参数解释**： 告警规则的ID，如：al260110T163723S8DUtBVrM。 **取值范围**： 字符串长度为24。 
         /// </summary>
         [JsonProperty("alarm_id", NullValueHandling = NullValueHandling.Ignore)]
         public string AlarmId { get; set; }
 
         /// <summary>
-        /// **参数解释**： 告警规则的名称，如：alarm-test01 **取值范围**： 字符串长度在 1 到 128 之间 
+        /// **参数解释**： 告警规则的名称，如：alarm-test01。 **取值范围**： 字符串长度在1到128之间。 
         /// </summary>
         [JsonProperty("alarm_name", NullValueHandling = NullValueHandling.Ignore)]
         public string AlarmName { get; set; }
 
         /// <summary>
-        /// **参数解释**： 告警规则的描述 **取值范围**： 字符串长度在 0 到 256 之间 
+        /// **参数解释**： 告警规则的描述。 **取值范围**： 字符串长度在0到256之间。 
         /// </summary>
         [JsonProperty("alarm_description", NullValueHandling = NullValueHandling.Ignore)]
         public string AlarmDescription { get; set; }
@@ -168,43 +168,43 @@ namespace HuaweiCloud.SDK.Ces.V1.Model
         public ConditionResp Condition { get; set; }
 
         /// <summary>
-        /// **参数解释**： 告警记录的告警级别。 **取值范围**： 枚举值： - 1：紧急 - 2：重要 - 3：次要 - 4：提示 
+        /// **参数解释**： 告警记录的告警级别。 **取值范围**： - 1：紧急 - 2：重要 - 3：次要 - 4：提示 
         /// </summary>
         [JsonProperty("alarm_level", NullValueHandling = NullValueHandling.Ignore)]
         public int? AlarmLevel { get; set; }
 
         /// <summary>
-        /// **参数解释**： 告警规则类型 **取值范围**： 枚举值: - ALL_INSTANCE：全部资源指标告警 - RESOURCE_GROUP：资源分组指标告警 - MULTI_INSTANCE：指定资源指标告警 - EVENT.SYS：系统事件告警 - EVENT.CUSTOM：自定义事件告警 - DNSHealthCheck：健康检查告警 
+        /// **参数解释**： 告警规则类型。 **取值范围**： - ALL_INSTANCE：全部资源指标告警。 - RESOURCE_GROUP：资源分组指标告警。 - MULTI_INSTANCE：指定资源指标告警。 - EVENT.SYS：系统事件告警。 - EVENT.CUSTOM：自定义事件告警。 - DNSHealthCheck：健康检查告警。 
         /// </summary>
         [JsonProperty("alarm_type", NullValueHandling = NullValueHandling.Ignore)]
         public string AlarmType { get; set; }
 
         /// <summary>
-        /// **参数解释**： 告警规则是否被启用 **取值范围**： 值为true或者false - true：开启 - false：关闭 
+        /// **参数解释**： 告警规则是否被启用。 **取值范围**： - true：开启 - false：关闭 
         /// </summary>
         [JsonProperty("alarm_enabled", NullValueHandling = NullValueHandling.Ignore)]
         public bool? AlarmEnabled { get; set; }
 
         /// <summary>
-        /// **参数解释**： 是否发送通知 **取值范围**： 值为true或者false - true：发送通知 - false：不发送通知 
+        /// **参数解释**： 是否发送通知。 **取值范围**： - true：发送通知。 - false：不发送通知。 
         /// </summary>
         [JsonProperty("alarm_action_enabled", NullValueHandling = NullValueHandling.Ignore)]
         public bool? AlarmActionEnabled { get; set; }
 
         /// <summary>
-        /// **参数解释**： 告警触发时，通知组/主题订阅的信息。结构如下：{  \&quot;type\&quot;: \&quot;notification\&quot;, \&quot;notificationList\&quot;: [\&quot;urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\&quot;]  } 
+        /// **参数解释**： 告警触发时，联系组/主题订阅的信息。结构如下：{  \&quot;type\&quot;: \&quot;notification\&quot;, \&quot;notificationList\&quot;: [\&quot;urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\&quot;]  }。 
         /// </summary>
         [JsonProperty("alarm_actions", NullValueHandling = NullValueHandling.Ignore)]
         public List<List<NotificationResp>> AlarmActions { get; set; }
 
         /// <summary>
-        /// **参数解释**： 告警恢复时，通知组/主题订阅的信息。结构如下：{  \&quot;type\&quot;: \&quot;notification\&quot;, \&quot;notificationList\&quot;: [\&quot;urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\&quot;]  } 
+        /// **参数解释**： 告警恢复时，联系组/主题订阅的信息。结构如下：{  \&quot;type\&quot;: \&quot;notification\&quot;, \&quot;notificationList\&quot;: [\&quot;urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\&quot;]  }。 
         /// </summary>
         [JsonProperty("ok_actions", NullValueHandling = NullValueHandling.Ignore)]
         public List<List<NotificationResp>> OkActions { get; set; }
 
         /// <summary>
-        /// **参数解释**： 数据不足时触发告警时，通知组/主题订阅的信息。结构如下：{  \&quot;type\&quot;: \&quot;notification\&quot;, \&quot;notificationList\&quot;: [\&quot;urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\&quot;]  } 
+        /// **参数解释**： 数据不足时触发告警时，联系组/主题订阅的信息。结构如下：{  \&quot;type\&quot;: \&quot;notification\&quot;, \&quot;notificationList\&quot;: [\&quot;urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\&quot;]  }。 
         /// </summary>
         [JsonProperty("insufficientdata_actions", NullValueHandling = NullValueHandling.Ignore)]
         public List<List<NotificationResp>> InsufficientdataActions { get; set; }
@@ -228,7 +228,7 @@ namespace HuaweiCloud.SDK.Ces.V1.Model
         public long? TriggerTime { get; set; }
 
         /// <summary>
-        /// **参数解释**： 告警规则的状态 **取值范围**： 枚举值： - ok：正常 - alarm：告警 - insufficient_data：数据不足 - invalid：已失效 
+        /// **参数解释**： 告警规则的状态 **取值范围**： - ok：正常 - alarm：告警 - insufficient_data：数据不足 - invalid：已失效 
         /// </summary>
         [JsonProperty("alarm_status", NullValueHandling = NullValueHandling.Ignore)]
         public string AlarmStatus { get; set; }
@@ -246,7 +246,7 @@ namespace HuaweiCloud.SDK.Ces.V1.Model
         public AdditionalInfoResp AdditionalInfo { get; set; }
 
         /// <summary>
-        /// **参数解释** 通知方式 **取值范围**： 枚举值： - NOTIFICATION_POLICY：通知策略 - NOTIFICATION_GROUP：通知组 - TOPIC_SUBSCRIPTION：主题订阅 
+        /// **参数解释**： 通知方式 **取值范围**： - NOTIFICATION_POLICY：通知策略 - NOTIFICATION_GROUP：联系组 - TOPIC_SUBSCRIPTION：主题订阅 
         /// </summary>
         [JsonProperty("notification_manner", NullValueHandling = NullValueHandling.Ignore)]
         public NotificationMannerEnum NotificationManner { get; set; }

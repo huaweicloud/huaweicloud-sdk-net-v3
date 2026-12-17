@@ -16,27 +16,27 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
     public class InferFlavor 
     {
         /// <summary>
-        /// **参数解释：** 架构类型。 **取值范围：** - X86_64 - arm64
+        /// **参数解释：** 架构类型。 **取值范围：** - x86_64 - aarch64
         /// </summary>
-        /// <value>**参数解释：** 架构类型。 **取值范围：** - X86_64 - arm64</value>
+        /// <value>**参数解释：** 架构类型。 **取值范围：** - x86_64 - aarch64</value>
         [JsonConverter(typeof(EnumClassConverter<ArchEnum>))]
         public class ArchEnum
         {
             /// <summary>
-            /// Enum ARM64 for value: arm64
+            /// Enum X86_64 for value: x86_64
             /// </summary>
-            public static readonly ArchEnum ARM64 = new ArchEnum("arm64");
+            public static readonly ArchEnum X86_64 = new ArchEnum("x86_64");
 
             /// <summary>
-            /// Enum X86_64 for value: X86_64
+            /// Enum AARCH64 for value: aarch64
             /// </summary>
-            public static readonly ArchEnum X86_64 = new ArchEnum("X86_64");
+            public static readonly ArchEnum AARCH64 = new ArchEnum("aarch64");
 
             private static readonly Dictionary<string, ArchEnum> StaticFields =
             new Dictionary<string, ArchEnum>()
             {
-                { "arm64", ARM64 },
-                { "X86_64", X86_64 },
+                { "x86_64", X86_64 },
+                { "aarch64", AARCH64 },
             };
 
             private string _value;
@@ -501,7 +501,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
 
 
         /// <summary>
-        /// **参数解释：** 架构类型。 **取值范围：** - X86_64 - arm64
+        /// **参数解释：** 架构类型。 **取值范围：** - x86_64 - aarch64
         /// </summary>
         [JsonProperty("arch", NullValueHandling = NullValueHandling.Ignore)]
         public ArchEnum Arch { get; set; }

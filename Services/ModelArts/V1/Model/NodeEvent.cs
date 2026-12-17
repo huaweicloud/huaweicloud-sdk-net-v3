@@ -47,6 +47,12 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public string InstanceType { get; set; }
 
         /// <summary>
+        /// **参数解释**：节点私有IP。 **取值范围**：不涉及。
+        /// </summary>
+        [JsonProperty("privateIp", NullValueHandling = NullValueHandling.Ignore)]
+        public string PrivateIp { get; set; }
+
+        /// <summary>
         /// **参数解释**：底层实例Id。 **取值范围**：不涉及。
         /// </summary>
         [JsonProperty("underLyingInstanceId", NullValueHandling = NullValueHandling.Ignore)]
@@ -114,6 +120,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  nodeName: ").Append(NodeName).Append("\n");
             sb.Append("  instanceId: ").Append(InstanceId).Append("\n");
             sb.Append("  instanceType: ").Append(InstanceType).Append("\n");
+            sb.Append("  privateIp: ").Append(PrivateIp).Append("\n");
             sb.Append("  underLyingInstanceId: ").Append(UnderLyingInstanceId).Append("\n");
             sb.Append("  flavorSupportRedeploy: ").Append(FlavorSupportRedeploy).Append("\n");
             sb.Append("  poolName: ").Append(PoolName).Append("\n");
@@ -146,6 +153,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.NodeName != input.NodeName || (this.NodeName != null && !this.NodeName.Equals(input.NodeName))) return false;
             if (this.InstanceId != input.InstanceId || (this.InstanceId != null && !this.InstanceId.Equals(input.InstanceId))) return false;
             if (this.InstanceType != input.InstanceType || (this.InstanceType != null && !this.InstanceType.Equals(input.InstanceType))) return false;
+            if (this.PrivateIp != input.PrivateIp || (this.PrivateIp != null && !this.PrivateIp.Equals(input.PrivateIp))) return false;
             if (this.UnderLyingInstanceId != input.UnderLyingInstanceId || (this.UnderLyingInstanceId != null && !this.UnderLyingInstanceId.Equals(input.UnderLyingInstanceId))) return false;
             if (this.FlavorSupportRedeploy != input.FlavorSupportRedeploy || (this.FlavorSupportRedeploy != null && !this.FlavorSupportRedeploy.Equals(input.FlavorSupportRedeploy))) return false;
             if (this.PoolName != input.PoolName || (this.PoolName != null && !this.PoolName.Equals(input.PoolName))) return false;
@@ -172,6 +180,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.NodeName != null) hashCode = hashCode * 59 + this.NodeName.GetHashCode();
                 if (this.InstanceId != null) hashCode = hashCode * 59 + this.InstanceId.GetHashCode();
                 if (this.InstanceType != null) hashCode = hashCode * 59 + this.InstanceType.GetHashCode();
+                if (this.PrivateIp != null) hashCode = hashCode * 59 + this.PrivateIp.GetHashCode();
                 if (this.UnderLyingInstanceId != null) hashCode = hashCode * 59 + this.UnderLyingInstanceId.GetHashCode();
                 if (this.FlavorSupportRedeploy != null) hashCode = hashCode * 59 + this.FlavorSupportRedeploy.GetHashCode();
                 if (this.PoolName != null) hashCode = hashCode * 59 + this.PoolName.GetHashCode();

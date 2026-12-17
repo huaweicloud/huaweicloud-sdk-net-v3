@@ -17,13 +17,13 @@ namespace HuaweiCloud.SDK.Aad.V2.Model
     {
 
         /// <summary>
-        /// 防护动作
+        /// 用户标识字段，其值固定为referer。
         /// </summary>
         [JsonProperty("category", NullValueHandling = NullValueHandling.Ignore)]
         public string Category { get; set; }
 
         /// <summary>
-        /// 字段内容
+        /// 用户标识字段内容。
         /// </summary>
         [JsonProperty("contents", NullValueHandling = NullValueHandling.Ignore)]
         public List<string> Contents { get; set; }

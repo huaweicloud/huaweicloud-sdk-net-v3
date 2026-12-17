@@ -106,6 +106,18 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         [JsonProperty("os", NullValueHandling = NullValueHandling.Ignore)]
         public Os Os { get; set; }
 
+        /// <summary>
+        /// 
+        /// </summary>
+        [JsonProperty("autoRecovery", NullValueHandling = NullValueHandling.Ignore)]
+        public IdleAutoRecovery AutoRecovery { get; set; }
+
+        /// <summary>
+        /// **参数解释**：资源规格对应芯片的版本（如 a5-e），取自 ResourceFlavor 的 XPU.Variant。 **约束限制**：仅用于接口返回展示，不落 CR；创建/更新节点池请求中传入会被忽略。 **取值范围**：不涉及。 **默认取值**：不涉及。
+        /// </summary>
+        [JsonProperty("variant", NullValueHandling = NullValueHandling.Ignore)]
+        public string Variant { get; set; }
+
 
 
         /// <summary>
@@ -130,6 +142,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  dataVolumes: ").Append(DataVolumes).Append("\n");
             sb.Append("  volumeGroupConfigs: ").Append(VolumeGroupConfigs).Append("\n");
             sb.Append("  os: ").Append(Os).Append("\n");
+            sb.Append("  autoRecovery: ").Append(AutoRecovery).Append("\n");
+            sb.Append("  variant: ").Append(Variant).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -163,6 +177,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.DataVolumes != input.DataVolumes || (this.DataVolumes != null && input.DataVolumes != null && !this.DataVolumes.SequenceEqual(input.DataVolumes))) return false;
             if (this.VolumeGroupConfigs != input.VolumeGroupConfigs || (this.VolumeGroupConfigs != null && input.VolumeGroupConfigs != null && !this.VolumeGroupConfigs.SequenceEqual(input.VolumeGroupConfigs))) return false;
             if (this.Os != input.Os || (this.Os != null && !this.Os.Equals(input.Os))) return false;
+            if (this.AutoRecovery != input.AutoRecovery || (this.AutoRecovery != null && !this.AutoRecovery.Equals(input.AutoRecovery))) return false;
+            if (this.Variant != input.Variant || (this.Variant != null && !this.Variant.Equals(input.Variant))) return false;
 
             return true;
         }
@@ -190,6 +206,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.DataVolumes != null) hashCode = hashCode * 59 + this.DataVolumes.GetHashCode();
                 if (this.VolumeGroupConfigs != null) hashCode = hashCode * 59 + this.VolumeGroupConfigs.GetHashCode();
                 if (this.Os != null) hashCode = hashCode * 59 + this.Os.GetHashCode();
+                if (this.AutoRecovery != null) hashCode = hashCode * 59 + this.AutoRecovery.GetHashCode();
+                if (this.Variant != null) hashCode = hashCode * 59 + this.Variant.GetHashCode();
                 return hashCode;
             }
         }

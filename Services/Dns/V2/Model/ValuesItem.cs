@@ -11,13 +11,13 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Dns.V2.Model
 {
     /// <summary>
-    /// **参数解释：** 版本对象。 **取值范围：** 不涉及。
+    /// **参数解释：** 版本对象。
     /// </summary>
     public class ValuesItem 
     {
 
         /// <summary>
-        /// **参数解释：** 所有版本列表。 **取值范围：** 不涉及。
+        /// **参数解释：** 所有版本列表。 该字段为数组，每个元素为一个API版本信息，包含版本号、版本状态及指向该版本的URL链接等。
         /// </summary>
         [JsonProperty("values", NullValueHandling = NullValueHandling.Ignore)]
         public List<ListApiVersionsItem> Values { get; set; }

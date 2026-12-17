@@ -82,6 +82,12 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         [JsonProperty("os.modelarts.pool/scheduler.queue.strategy.config", NullValueHandling = NullValueHandling.Ignore)]
         public string OsModelartsPoolSchedulerQueueStrategyConfig { get; set; }
 
+        /// <summary>
+        /// **参数解释**：包周期资源池购买策略。 **约束限制**：包周期包多年，当前只支持零预付。 **取值范围**：ZERO_PAY **默认取值**：不涉及。
+        /// </summary>
+        [JsonProperty("os.modelarts/fee.install.mode", NullValueHandling = NullValueHandling.Ignore)]
+        public string OsModelartsFeeInstallMode { get; set; }
+
 
 
         /// <summary>
@@ -102,6 +108,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  osModelartsOrderId: ").Append(OsModelartsOrderId).Append("\n");
             sb.Append("  osModelartsPoolSchedulerQueueStrategy: ").Append(OsModelartsPoolSchedulerQueueStrategy).Append("\n");
             sb.Append("  osModelartsPoolSchedulerQueueStrategyConfig: ").Append(OsModelartsPoolSchedulerQueueStrategyConfig).Append("\n");
+            sb.Append("  osModelartsFeeInstallMode: ").Append(OsModelartsFeeInstallMode).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -131,6 +138,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.OsModelartsOrderId != input.OsModelartsOrderId || (this.OsModelartsOrderId != null && !this.OsModelartsOrderId.Equals(input.OsModelartsOrderId))) return false;
             if (this.OsModelartsPoolSchedulerQueueStrategy != input.OsModelartsPoolSchedulerQueueStrategy || (this.OsModelartsPoolSchedulerQueueStrategy != null && !this.OsModelartsPoolSchedulerQueueStrategy.Equals(input.OsModelartsPoolSchedulerQueueStrategy))) return false;
             if (this.OsModelartsPoolSchedulerQueueStrategyConfig != input.OsModelartsPoolSchedulerQueueStrategyConfig || (this.OsModelartsPoolSchedulerQueueStrategyConfig != null && !this.OsModelartsPoolSchedulerQueueStrategyConfig.Equals(input.OsModelartsPoolSchedulerQueueStrategyConfig))) return false;
+            if (this.OsModelartsFeeInstallMode != input.OsModelartsFeeInstallMode || (this.OsModelartsFeeInstallMode != null && !this.OsModelartsFeeInstallMode.Equals(input.OsModelartsFeeInstallMode))) return false;
 
             return true;
         }
@@ -154,6 +162,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.OsModelartsOrderId != null) hashCode = hashCode * 59 + this.OsModelartsOrderId.GetHashCode();
                 if (this.OsModelartsPoolSchedulerQueueStrategy != null) hashCode = hashCode * 59 + this.OsModelartsPoolSchedulerQueueStrategy.GetHashCode();
                 if (this.OsModelartsPoolSchedulerQueueStrategyConfig != null) hashCode = hashCode * 59 + this.OsModelartsPoolSchedulerQueueStrategyConfig.GetHashCode();
+                if (this.OsModelartsFeeInstallMode != null) hashCode = hashCode * 59 + this.OsModelartsFeeInstallMode.GetHashCode();
                 return hashCode;
             }
         }

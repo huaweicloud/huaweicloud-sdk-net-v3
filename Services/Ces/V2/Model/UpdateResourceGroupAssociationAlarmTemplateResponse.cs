@@ -17,13 +17,13 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
     {
 
         /// <summary>
-        /// **参数解释** 资源分组ID。 **取值范围** 以\&quot;rg\&quot;开头，后面跟着22个字母或数字 
+        /// **参数解释**： 资源分组ID。 **取值范围**： 以\&quot;rg\&quot;开头，后面跟着22个字母或数字 
         /// </summary>
         [JsonProperty("group_id", NullValueHandling = NullValueHandling.Ignore)]
         public string GroupId { get; set; }
 
         /// <summary>
-        /// 关联的告警模板的ID列表
+        /// **参数解释**： 关联的告警模板ID列表 
         /// </summary>
         [JsonProperty("template_ids", NullValueHandling = NullValueHandling.Ignore)]
         public List<string> TemplateIds { get; set; }

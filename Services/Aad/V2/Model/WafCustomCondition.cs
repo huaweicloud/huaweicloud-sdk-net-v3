@@ -35,7 +35,7 @@ namespace HuaweiCloud.SDK.Aad.V2.Model
         public string LogicOperation { get; set; }
 
         /// <summary>
-        /// 条件列表逻辑匹配内容。 - 当匹配逻辑为exist或not_exist时，contents必须为空，其他情况下contents必填且长度不超过2048 - 当匹配逻辑包含\&quot;len\&quot;时，contents必须为0~65535的整数；当匹配逻辑包含\&quot;num\&quot;时，contents必须为0~512的整数 - 当category为method时, contents必须是1-64位大写字母
+        /// 条件列表逻辑匹配内容。 - 当匹配逻辑为exist或not_exist时，contents必须为空，其他情况下contents必填且长度不超过2048。 - 当匹配逻辑包含\&quot;len\&quot;时，contents必须为0~65535的整数；当匹配逻辑包含\&quot;num\&quot;时，contents必须为0~512的整数。 - 当category为method时，contents必须是1-64位大写字母。
         /// </summary>
         [JsonProperty("contents", NullValueHandling = NullValueHandling.Ignore)]
         public List<string> Contents { get; set; }

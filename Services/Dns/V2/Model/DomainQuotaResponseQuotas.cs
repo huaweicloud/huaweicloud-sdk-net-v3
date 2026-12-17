@@ -23,19 +23,19 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
         public string QuotaKey { get; set; }
 
         /// <summary>
-        /// 资源配额的最大值。
+        /// **参数解释：** 资源配额的最大值。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("quota_limit", NullValueHandling = NullValueHandling.Ignore)]
         public int? QuotaLimit { get; set; }
 
         /// <summary>
-        /// 配额已使用数量。
+        /// **参数解释：** 配额已使用数量。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("used", NullValueHandling = NullValueHandling.Ignore)]
         public int? Used { get; set; }
 
         /// <summary>
-        /// 配额统计单位，取固定值“count”。
+        /// **参数解释：** 配额统计单位，取固定值“count”。 **取值范围：** - count：配额统计单位。
         /// </summary>
         [JsonProperty("unit", NullValueHandling = NullValueHandling.Ignore)]
         public string Unit { get; set; }

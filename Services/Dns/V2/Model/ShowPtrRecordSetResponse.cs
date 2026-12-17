@@ -17,31 +17,31 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
     {
 
         /// <summary>
-        /// 反向解析记录的ID，格式形如{region}:{floatingip_id}。
+        /// **参数解释：** 反向解析记录的ID。 **取值范围：** 格式形如{region}:{floatingip_id}。
         /// </summary>
         [JsonProperty("id", NullValueHandling = NullValueHandling.Ignore)]
         public string Id { get; set; }
 
         /// <summary>
-        /// 反向解析记录对应的域名。
+        /// **参数解释：** 反向解析记录对应的域名。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("ptrdname", NullValueHandling = NullValueHandling.Ignore)]
         public string Ptrdname { get; set; }
 
         /// <summary>
-        /// 对反向解析记录的描述。
+        /// **参数解释：** 对反向解析记录的描述。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("description", NullValueHandling = NullValueHandling.Ignore)]
         public string Description { get; set; }
 
         /// <summary>
-        /// 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
+        /// **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
         /// </summary>
         [JsonProperty("ttl", NullValueHandling = NullValueHandling.Ignore)]
         public int? Ttl { get; set; }
 
         /// <summary>
-        /// 弹性公网IP的IP地址。
+        /// **参数解释：** 弹性公网IP的IP地址。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("address", NullValueHandling = NullValueHandling.Ignore)]
         public string Address { get; set; }
@@ -65,7 +65,7 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
         public PageLink Links { get; set; }
 
         /// <summary>
-        /// 反向解析关联的企业项目ID，长度不超过36个字符。
+        /// **参数解释：** 反向解析关联的企业项目ID。 **取值范围：** 最大长度36字节，带\&quot;-\&quot;连字符的UUID格式，或者是字符串\&quot;0\&quot;。\&quot;0\&quot;表示默认企业项目。
         /// </summary>
         [JsonProperty("enterprise_project_id", NullValueHandling = NullValueHandling.Ignore)]
         public string EnterpriseProjectId { get; set; }

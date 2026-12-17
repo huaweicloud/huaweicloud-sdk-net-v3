@@ -16,27 +16,27 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
     public class NotebookFlavor 
     {
         /// <summary>
-        /// **参数解释**：架构类型。 **取值范围**：枚举类型，取值如下： - x86_64 - aarch64
+        /// **参数解释**：架构类型。 **取值范围**：枚举类型，取值如下： - X86_64 - AARCH64
         /// </summary>
-        /// <value>**参数解释**：架构类型。 **取值范围**：枚举类型，取值如下： - x86_64 - aarch64</value>
+        /// <value>**参数解释**：架构类型。 **取值范围**：枚举类型，取值如下： - X86_64 - AARCH64</value>
         [JsonConverter(typeof(EnumClassConverter<ArchEnum>))]
         public class ArchEnum
         {
             /// <summary>
-            /// Enum X86_64 for value: x86_64
+            /// Enum AARCH64 for value: AARCH64
             /// </summary>
-            public static readonly ArchEnum X86_64 = new ArchEnum("x86_64");
+            public static readonly ArchEnum AARCH64 = new ArchEnum("AARCH64");
 
             /// <summary>
-            /// Enum AARCH64 for value: aarch64
+            /// Enum X86_64 for value: X86_64
             /// </summary>
-            public static readonly ArchEnum AARCH64 = new ArchEnum("aarch64");
+            public static readonly ArchEnum X86_64 = new ArchEnum("X86_64");
 
             private static readonly Dictionary<string, ArchEnum> StaticFields =
             new Dictionary<string, ArchEnum>()
             {
-                { "x86_64", X86_64 },
-                { "aarch64", AARCH64 },
+                { "AARCH64", AARCH64 },
+                { "X86_64", X86_64 },
             };
 
             private string _value;
@@ -252,9 +252,9 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         }
 
         /// <summary>
-        /// **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - DEFAULT：CodeLab免费规格实例，每个用户最多只能创建一个。 - NOTEBOOK：计费规格实例。
+        /// **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - NOTEBOOK：计费规格实例。
         /// </summary>
-        /// <value>**参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - DEFAULT：CodeLab免费规格实例，每个用户最多只能创建一个。 - NOTEBOOK：计费规格实例。</value>
+        /// <value>**参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - NOTEBOOK：计费规格实例。</value>
         [JsonConverter(typeof(EnumClassConverter<FeatureEnum>))]
         public class FeatureEnum
         {
@@ -501,7 +501,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
 
 
         /// <summary>
-        /// **参数解释**：架构类型。 **取值范围**：枚举类型，取值如下： - x86_64 - aarch64
+        /// **参数解释**：架构类型。 **取值范围**：枚举类型，取值如下： - X86_64 - AARCH64
         /// </summary>
         [JsonProperty("arch", NullValueHandling = NullValueHandling.Ignore)]
         public ArchEnum Arch { get; set; }
@@ -529,7 +529,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public string Description { get; set; }
 
         /// <summary>
-        /// **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - DEFAULT：CodeLab免费规格实例，每个用户最多只能创建一个。 - NOTEBOOK：计费规格实例。
+        /// **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - NOTEBOOK：计费规格实例。
         /// </summary>
         [JsonProperty("feature", NullValueHandling = NullValueHandling.Ignore)]
         public FeatureEnum Feature { get; set; }

@@ -23,13 +23,13 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
         public string ResourceGroupId { get; set; }
 
         /// <summary>
-        /// **参数解释**： 资源分组名称，监控范围为资源分组时，存在该值。 **取值范围**： 长度为[1,128]个字符。 
+        /// **参数解释**： 资源分组名称，监控范围为资源分组时，存在该值。 **取值范围**： 长度为1到128个字符。 
         /// </summary>
         [JsonProperty("resource_group_name", NullValueHandling = NullValueHandling.Ignore)]
         public string ResourceGroupName { get; set; }
 
         /// <summary>
-        /// **参数解释**： 维度信息。 
+        /// **参数解释**： 维度信息列表。 
         /// </summary>
         [JsonProperty("dimensions", NullValueHandling = NullValueHandling.Ignore)]
         public List<MetricDimensionResp> Dimensions { get; set; }

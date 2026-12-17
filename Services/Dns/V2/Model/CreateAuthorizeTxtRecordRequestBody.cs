@@ -11,7 +11,7 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Dns.V2.Model
 {
     /// <summary>
-    /// 
+    /// **参数解释：** 创建公网子域名授权请求，包含待授权的域名。 **约束限制：** 不涉及。
     /// </summary>
     public class CreateAuthorizeTxtRecordRequestBody 
     {

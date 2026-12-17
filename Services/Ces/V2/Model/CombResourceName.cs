@@ -16,9 +16,9 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
     public class CombResourceName 
     {
         /// <summary>
-        /// **参数解释** 实例操作符，含义是真实资源的名称与资源名称条件值的运算关系。 **约束限制** 不涉及 **取值范围** - include: 表示包含 - prefix: 表示前缀 - suffix: 表示后缀 - notInclude: 表示不包含 - equal: 表示相等 **默认取值** 不涉及 
+        /// **参数解释**： 实例操作符，含义是真实资源的名称与资源名称条件值的运算关系。 **约束限制**： 不涉及。 **取值范围**： - include：表示包含。 - prefix：表示前缀。 - suffix：表示后缀。 - notInclude：表示不包含。 - equal：表示相等。 **默认取值**： 不涉及。 
         /// </summary>
-        /// <value>**参数解释** 实例操作符，含义是真实资源的名称与资源名称条件值的运算关系。 **约束限制** 不涉及 **取值范围** - include: 表示包含 - prefix: 表示前缀 - suffix: 表示后缀 - notInclude: 表示不包含 - equal: 表示相等 **默认取值** 不涉及 </value>
+        /// <value>**参数解释**： 实例操作符，含义是真实资源的名称与资源名称条件值的运算关系。 **约束限制**： 不涉及。 **取值范围**： - include：表示包含。 - prefix：表示前缀。 - suffix：表示后缀。 - notInclude：表示不包含。 - equal：表示相等。 **默认取值**： 不涉及。 </value>
         [JsonConverter(typeof(EnumClassConverter<OperatorEnum>))]
         public class OperatorEnum
         {
@@ -150,18 +150,18 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
 
 
         /// <summary>
-        /// **参数解释** 资源名称条件值 **约束限制** 不涉及 **取值范围** 长度[1,128]个字符 **默认取值** 不涉及 
+        /// **参数解释**： 资源名称条件值。 **约束限制**： 不涉及。 **取值范围**： 长度1到128个字符。 **默认取值**： 不涉及。 
         /// </summary>
         [JsonProperty("resource_name", NullValueHandling = NullValueHandling.Ignore)]
         public string ResourceName { get; set; }
 
         /// <summary>
-        /// **参数解释** 实例操作符，含义是真实资源的名称与资源名称条件值的运算关系。 **约束限制** 不涉及 **取值范围** - include: 表示包含 - prefix: 表示前缀 - suffix: 表示后缀 - notInclude: 表示不包含 - equal: 表示相等 **默认取值** 不涉及 
+        /// **参数解释**： 实例操作符，含义是真实资源的名称与资源名称条件值的运算关系。 **约束限制**： 不涉及。 **取值范围**： - include：表示包含。 - prefix：表示前缀。 - suffix：表示后缀。 - notInclude：表示不包含。 - equal：表示相等。 **默认取值**： 不涉及。 
         /// </summary>
         [JsonProperty("operator", NullValueHandling = NullValueHandling.Ignore)]
         public OperatorEnum Operator { get; set; }
         /// <summary>
-        /// **参数解释** 资源名称忽略大小写 **约束限制** 不涉及 **取值范围** - true: 名称忽略大小写 - false: 名称不忽略大小写 **默认取值** false 
+        /// **参数解释**： 资源名称忽略大小写。 **约束限制**： 不涉及。 **取值范围**： - true: 名称忽略大小写。 - false: 名称不忽略大小写。 **默认取值**： false 
         /// </summary>
         [JsonProperty("resource_name_is_ignore_case", NullValueHandling = NullValueHandling.Ignore)]
         public bool? ResourceNameIsIgnoreCase { get; set; }

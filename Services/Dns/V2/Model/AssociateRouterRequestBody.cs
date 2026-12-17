@@ -11,7 +11,7 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Dns.V2.Model
 {
     /// <summary>
-    /// 
+    /// **参数解释：** 关联Router请求，包含待关联的VPC（Router）信息。 **约束限制：** 不涉及。
     /// </summary>
     public class AssociateRouterRequestBody 
     {
@@ -20,7 +20,7 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
         /// 
         /// </summary>
         [JsonProperty("router", NullValueHandling = NullValueHandling.Ignore)]
-        public Router Router { get; set; }
+        public RouterReq Router { get; set; }
 
 
 

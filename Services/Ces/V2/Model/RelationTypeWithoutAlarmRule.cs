@@ -1,0 +1,48 @@
+using System;
+using System.Collections.Generic;
+using System.Text;
+using System.Linq;
+using System.Runtime.Serialization;
+
+using Newtonsoft.Json;
+using Newtonsoft.Json.Converters;
+using HuaweiCloud.SDK.Core;
+
+namespace HuaweiCloud.SDK.Ces.V2.Model
+{
+    /// <summary>
+    /// **参数解释**： 屏蔽告警通知的实现方式。 **约束限制**： 不涉及。 **取值范围**： - RESOURCE：通过资源屏蔽告警通知。 - RESOURCE_POLICY_NOTIFICATION：通过告警策略屏蔽告警通知。 - RESOURCE_POLICY_ALARM：（**已废弃**，不推荐使用）通过屏蔽告警计算来屏蔽告警通知。 - EVENT.SYS: 通过事件来屏蔽告警 **默认取值**： 不涉及。 
+    /// </summary>
+    /// <value>**参数解释**： 屏蔽告警通知的实现方式。 **约束限制**： 不涉及。 **取值范围**： - RESOURCE：通过资源屏蔽告警通知。 - RESOURCE_POLICY_NOTIFICATION：通过告警策略屏蔽告警通知。 - RESOURCE_POLICY_ALARM：（**已废弃**，不推荐使用）通过屏蔽告警计算来屏蔽告警通知。 - EVENT.SYS: 通过事件来屏蔽告警 **默认取值**： 不涉及。 </value>
+    
+    [JsonConverter(typeof(StringEnumConverter))]
+    
+    public enum RelationTypeWithoutAlarmRule
+    {
+        /// <summary>
+        /// Enum RESOURCE for value: RESOURCE
+        /// </summary>
+        [EnumMember(Value = "RESOURCE")]
+        RESOURCE = 1,
+
+        /// <summary>
+        /// Enum RESOURCE_POLICY_NOTIFICATION for value: RESOURCE_POLICY_NOTIFICATION
+        /// </summary>
+        [EnumMember(Value = "RESOURCE_POLICY_NOTIFICATION")]
+        RESOURCE_POLICY_NOTIFICATION = 2,
+
+        /// <summary>
+        /// Enum RESOURCE_POLICY_ALARM for value: RESOURCE_POLICY_ALARM
+        /// </summary>
+        [EnumMember(Value = "RESOURCE_POLICY_ALARM")]
+        RESOURCE_POLICY_ALARM = 3,
+
+        /// <summary>
+        /// Enum EVENT_SYS for value: EVENT.SYS
+        /// </summary>
+        [EnumMember(Value = "EVENT.SYS")]
+        EVENT_SYS = 4
+
+    }
+
+}

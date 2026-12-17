@@ -88,6 +88,12 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         [JsonProperty("public_network_config", NullValueHandling = NullValueHandling.Ignore)]
         public PublicNetworkConfig PublicNetworkConfig { get; set; }
 
+        /// <summary>
+        /// 
+        /// </summary>
+        [JsonProperty("volume", NullValueHandling = NullValueHandling.Ignore)]
+        public VolumeUpdateRequest Volume { get; set; }
+
 
 
         /// <summary>
@@ -109,6 +115,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  dewSecretName: ").Append(DewSecretName).Append("\n");
             sb.Append("  dataVolumes: ").Append(DataVolumes).Append("\n");
             sb.Append("  publicNetworkConfig: ").Append(PublicNetworkConfig).Append("\n");
+            sb.Append("  volume: ").Append(Volume).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -139,6 +146,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.DewSecretName != input.DewSecretName || (this.DewSecretName != null && !this.DewSecretName.Equals(input.DewSecretName))) return false;
             if (this.DataVolumes != input.DataVolumes || (this.DataVolumes != null && input.DataVolumes != null && !this.DataVolumes.SequenceEqual(input.DataVolumes))) return false;
             if (this.PublicNetworkConfig != input.PublicNetworkConfig || (this.PublicNetworkConfig != null && !this.PublicNetworkConfig.Equals(input.PublicNetworkConfig))) return false;
+            if (this.Volume != input.Volume || (this.Volume != null && !this.Volume.Equals(input.Volume))) return false;
 
             return true;
         }
@@ -163,6 +171,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.DewSecretName != null) hashCode = hashCode * 59 + this.DewSecretName.GetHashCode();
                 if (this.DataVolumes != null) hashCode = hashCode * 59 + this.DataVolumes.GetHashCode();
                 if (this.PublicNetworkConfig != null) hashCode = hashCode * 59 + this.PublicNetworkConfig.GetHashCode();
+                if (this.Volume != null) hashCode = hashCode * 59 + this.Volume.GetHashCode();
                 return hashCode;
             }
         }

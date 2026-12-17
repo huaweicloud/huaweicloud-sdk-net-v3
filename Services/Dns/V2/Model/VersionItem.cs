@@ -17,7 +17,7 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
     {
 
         /// <summary>
-        /// **参数解释：** 版本号。 **取值范围：** v2。
+        /// **参数解释：** 版本号。 **取值范围：** - v2：当前API版本号。
         /// </summary>
         [JsonProperty("id", NullValueHandling = NullValueHandling.Ignore)]
         public string Id { get; set; }
@@ -29,25 +29,25 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
         public string Status { get; set; }
 
         /// <summary>
-        /// **参数解释：** API的URL地址。 **取值范围：** 不涉及。
+        /// **参数解释：** API的URL地址。 该字段为数组，每个元素包含链接地址及链接关系。
         /// </summary>
         [JsonProperty("links", NullValueHandling = NullValueHandling.Ignore)]
         public List<LinksItem> Links { get; set; }
 
         /// <summary>
-        /// **参数解释：** 版本发布时间。 **取值范围：** 不涉及。
+        /// **参数解释：** 版本发布时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss&#39;Z&#39;，例如：2018-09-18T00:00:00Z。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("updated", NullValueHandling = NullValueHandling.Ignore)]
         public string Updated { get; set; }
 
         /// <summary>
-        /// **参数解释：** 支持的最大微版本号。 **取值范围：** 若该版本API不支持微版本，则为空。
+        /// **参数解释：** 支持的最大微版本号。若该版本API不支持微版本，则为空。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("version", NullValueHandling = NullValueHandling.Ignore)]
         public string Version { get; set; }
 
         /// <summary>
-        /// **参数解释：** 支持的最小微版本号。 **取值范围：** 若该版本API不支持微版本，则为空。
+        /// **参数解释：** 支持的最小微版本号。若该版本API不支持微版本，则为空。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("min_version", NullValueHandling = NullValueHandling.Ignore)]
         public string MinVersion { get; set; }

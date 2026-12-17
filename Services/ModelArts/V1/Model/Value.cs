@@ -34,6 +34,12 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         [JsonProperty("tnt004", NullValueHandling = NullValueHandling.Ignore)]
         public string Tnt004 { get; set; }
 
+        /// <summary>
+        /// NPU/GPU卡的数量。
+        /// </summary>
+        [JsonProperty("card", NullValueHandling = NullValueHandling.Ignore)]
+        public string Card { get; set; }
+
 
 
         /// <summary>
@@ -46,6 +52,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  cpu: ").Append(Cpu).Append("\n");
             sb.Append("  memory: ").Append(Memory).Append("\n");
             sb.Append("  tnt004: ").Append(Tnt004).Append("\n");
+            sb.Append("  card: ").Append(Card).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -67,6 +74,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.Cpu != input.Cpu || (this.Cpu != null && !this.Cpu.Equals(input.Cpu))) return false;
             if (this.Memory != input.Memory || (this.Memory != null && !this.Memory.Equals(input.Memory))) return false;
             if (this.Tnt004 != input.Tnt004 || (this.Tnt004 != null && !this.Tnt004.Equals(input.Tnt004))) return false;
+            if (this.Card != input.Card || (this.Card != null && !this.Card.Equals(input.Card))) return false;
 
             return true;
         }
@@ -82,6 +90,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.Cpu != null) hashCode = hashCode * 59 + this.Cpu.GetHashCode();
                 if (this.Memory != null) hashCode = hashCode * 59 + this.Memory.GetHashCode();
                 if (this.Tnt004 != null) hashCode = hashCode * 59 + this.Tnt004.GetHashCode();
+                if (this.Card != null) hashCode = hashCode * 59 + this.Card.GetHashCode();
                 return hashCode;
             }
         }

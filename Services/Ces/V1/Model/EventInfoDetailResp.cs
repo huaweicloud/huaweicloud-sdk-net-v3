@@ -17,13 +17,13 @@ namespace HuaweiCloud.SDK.Ces.V1.Model
     {
 
         /// <summary>
-        /// **参数解释**： 事件名称。 **取值范围**： 必须以字母开头，只能包含0-9/a-z/A-Z/_，长度为[1,64]个字符。 
+        /// **参数解释**： 事件名称。 **取值范围**： 必须以字母开头，只能包含0-9/a-z/A-Z/_，长度为1~64个字符。 
         /// </summary>
         [JsonProperty("event_name", NullValueHandling = NullValueHandling.Ignore)]
         public string EventName { get; set; }
 
         /// <summary>
-        /// **参数解释**： 事件来源。 **取值范围**： 格式为service.item。service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_，长度为[3,32]个字符。 
+        /// **参数解释**： 事件来源。 **取值范围**： 格式为service.item，如SYS.ECS（弹性云服务器）。service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_，长度为3~32个字符。 
         /// </summary>
         [JsonProperty("event_source", NullValueHandling = NullValueHandling.Ignore)]
         public string EventSource { get; set; }
@@ -41,7 +41,7 @@ namespace HuaweiCloud.SDK.Ces.V1.Model
         public ShowEventItemDetailResp Detail { get; set; }
 
         /// <summary>
-        /// **参数解释**： 事件ID。 **取值范围**： 不涉及。 
+        /// **参数解释**： 事件ID。 **取值范围**： 不涉及 
         /// </summary>
         [JsonProperty("event_id", NullValueHandling = NullValueHandling.Ignore)]
         public string EventId { get; set; }

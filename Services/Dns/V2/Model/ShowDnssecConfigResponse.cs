@@ -17,79 +17,79 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
     {
 
         /// <summary>
-        /// **参数解释：** 域名。 **取值范围：** 不涉及。
+        /// **参数解释：** 域名。DNSSEC配置所属的公网域名。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("zone_name", NullValueHandling = NullValueHandling.Ignore)]
         public string ZoneName { get; set; }
 
         /// <summary>
-        /// **参数解释：** 密钥标签。 **取值范围：** 不涉及。
+        /// **参数解释：** 密钥标签。用于标识DNSSEC签名所使用的密钥。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("key_tag", NullValueHandling = NullValueHandling.Ignore)]
         public int? KeyTag { get; set; }
 
         /// <summary>
-        /// **参数解释：** 旗标。 **取值范围：** 不涉及。
+        /// **参数解释：** 旗标。DNSKEY记录的标志位，用于标识密钥的用途和属性。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("flag", NullValueHandling = NullValueHandling.Ignore)]
         public int? Flag { get; set; }
 
         /// <summary>
-        /// **参数解释：** 摘要算法。 **取值范围：** 不涉及。
+        /// **参数解释：** 摘要算法。用于计算DS记录中公钥的摘要。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("digest_algorithm", NullValueHandling = NullValueHandling.Ignore)]
         public string DigestAlgorithm { get; set; }
 
         /// <summary>
-        /// **参数解释：** 摘要算法类型。 **取值范围：** 不涉及。
+        /// **参数解释：** 摘要算法类型。用于标识DS记录中计算摘要所用的算法。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("digest_type", NullValueHandling = NullValueHandling.Ignore)]
         public int? DigestType { get; set; }
 
         /// <summary>
-        /// **参数解释：** 摘要。 **取值范围：** 不涉及。
+        /// **参数解释：** 摘要。根据摘要算法对公钥计算得到的摘要数据。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("digest", NullValueHandling = NullValueHandling.Ignore)]
         public string Digest { get; set; }
 
         /// <summary>
-        /// **参数解释：** 签名算法。 **取值范围：** 不涉及。
+        /// **参数解释：** 签名算法。用于标识生成DNSSEC签名所用的算法（如ECDSAP256SHA256）。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("signature", NullValueHandling = NullValueHandling.Ignore)]
         public string Signature { get; set; }
 
         /// <summary>
-        /// **参数解释：** 签名算法类型。 **取值范围：** 不涉及。
+        /// **参数解释：** 签名算法类型。用于标识生成签名所用的算法的编号（如13对应ECDSAP256SHA256）。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("signature_type", NullValueHandling = NullValueHandling.Ignore)]
         public int? SignatureType { get; set; }
 
         /// <summary>
-        /// **参数解释：** 公有密钥。 **取值范围：** 不涉及。
+        /// **参数解释：** 公有密钥。密钥签名密钥(KSK)的公钥，用于签名其他密钥并参与信任链构建。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("ksk_public_key", NullValueHandling = NullValueHandling.Ignore)]
         public string KskPublicKey { get; set; }
 
         /// <summary>
-        /// **参数解释：** DS记录。 **取值范围：** 不涉及。
+        /// **参数解释：** DS记录。DS(Delegation Signer)记录，用于在父域与子域之间传递信任链。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("ds_record", NullValueHandling = NullValueHandling.Ignore)]
         public string DsRecord { get; set; }
 
         /// <summary>
-        /// **参数解释：** 创建时间。 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        /// **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("created_at", NullValueHandling = NullValueHandling.Ignore)]
         public string CreatedAt { get; set; }
 
         /// <summary>
-        /// **参数解释：** 更新时间。 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        /// **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("updated_at", NullValueHandling = NullValueHandling.Ignore)]
         public string UpdatedAt { get; set; }
 
         /// <summary>
-        /// **参数解释：** 状态。 **取值范围：** - ENABLE：启用 - DISABLE：关闭
+        /// **参数解释：** DNSSEC配置状态。 **取值范围：** - ENABLE：启用 - DISABLE：关闭
         /// </summary>
         [JsonProperty("status", NullValueHandling = NullValueHandling.Ignore)]
         public string Status { get; set; }

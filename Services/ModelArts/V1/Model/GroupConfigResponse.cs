@@ -29,7 +29,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public string Name { get; set; }
 
         /// <summary>
-        /// **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。 **取值范围：** 不涉及。
+        /// **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。为空时表示使用公共池部署。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         /// </summary>
         [JsonProperty("pool_id", NullValueHandling = NullValueHandling.Ignore)]
         public string PoolId { get; set; }
@@ -95,7 +95,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public string Framework { get; set; }
 
         /// <summary>
-        /// **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
+        /// **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
         /// </summary>
         [JsonProperty("version", NullValueHandling = NullValueHandling.Ignore)]
         public string Version { get; set; }
@@ -134,7 +134,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         /// **参数解释：** 镜像流量权重。 **取值范围：** 50。
         /// </summary>
         [JsonProperty("mirror_traffic_weight", NullValueHandling = NullValueHandling.Ignore)]
-        public string MirrorTrafficWeight { get; set; }
+        public int? MirrorTrafficWeight { get; set; }
 
         /// <summary>
         /// **参数解释：** 服务版本数量。 **取值范围：** 不涉及。
@@ -176,7 +176,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         /// 
         /// </summary>
         [JsonProperty("advanced_config", NullValueHandling = NullValueHandling.Ignore)]
-        public AdvancedConfig AdvancedConfig { get; set; }
+        public AdvancedConfigResponse AdvancedConfig { get; set; }
 
         /// <summary>
         /// **参数解释：** 部署描述。
@@ -188,13 +188,19 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         /// 参数解释： 创建时间，根据创建时的当前时间自动生成。 取值范围： 毫秒级时间戳，13位数字，如1609459200000。
         /// </summary>
         [JsonProperty("create_at", NullValueHandling = NullValueHandling.Ignore)]
-        public string CreateAt { get; set; }
+        public long? CreateAt { get; set; }
 
         /// <summary>
         /// **参数解释：** 调度策略。 **取值范围：** - HIGH_AVAILABILITY：高可用调度 - HIGH_UTILIZATION：紧凑调度 - HIGH_PERFORMANCE：高性能调度
         /// </summary>
         [JsonProperty("schedule_strategy", NullValueHandling = NullValueHandling.Ignore)]
         public string ScheduleStrategy { get; set; }
+
+        /// <summary>
+        /// **参数解释：** 作业级委托名称。为空表示未配置作业级委托，运行时使用操作人个人委托。 **取值范围：** 不涉及。
+        /// </summary>
+        [JsonProperty("agency_name", NullValueHandling = NullValueHandling.Ignore)]
+        public string AgencyName { get; set; }
 
 
 
@@ -235,6 +241,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  description: ").Append(Description).Append("\n");
             sb.Append("  createAt: ").Append(CreateAt).Append("\n");
             sb.Append("  scheduleStrategy: ").Append(ScheduleStrategy).Append("\n");
+            sb.Append("  agencyName: ").Append(AgencyName).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -283,6 +290,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.Description != input.Description || (this.Description != null && !this.Description.Equals(input.Description))) return false;
             if (this.CreateAt != input.CreateAt || (this.CreateAt != null && !this.CreateAt.Equals(input.CreateAt))) return false;
             if (this.ScheduleStrategy != input.ScheduleStrategy || (this.ScheduleStrategy != null && !this.ScheduleStrategy.Equals(input.ScheduleStrategy))) return false;
+            if (this.AgencyName != input.AgencyName || (this.AgencyName != null && !this.AgencyName.Equals(input.AgencyName))) return false;
 
             return true;
         }
@@ -325,6 +333,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.Description != null) hashCode = hashCode * 59 + this.Description.GetHashCode();
                 if (this.CreateAt != null) hashCode = hashCode * 59 + this.CreateAt.GetHashCode();
                 if (this.ScheduleStrategy != null) hashCode = hashCode * 59 + this.ScheduleStrategy.GetHashCode();
+                if (this.AgencyName != null) hashCode = hashCode * 59 + this.AgencyName.GetHashCode();
                 return hashCode;
             }
         }

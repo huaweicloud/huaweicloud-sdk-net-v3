@@ -17,13 +17,13 @@ namespace HuaweiCloud.SDK.Ces.V1.Model
     {
 
         /// <summary>
-        /// **参数解释**： 配额类型。 **取值范围**： 枚举值说明：   - alarm：告警规则 
+        /// **参数解释**： 配额类型。 **取值范围**：  alarm：告警规则 
         /// </summary>
         [JsonProperty("type", NullValueHandling = NullValueHandling.Ignore)]
         public string Type { get; set; }
 
         /// <summary>
-        /// **参数解释**： 已使用配额数。 **取值范围**： 不涉及。 
+        /// **参数解释**： 已使用配额数。 **取值范围**： 不涉及 
         /// </summary>
         [JsonProperty("used", NullValueHandling = NullValueHandling.Ignore)]
         public long? Used { get; set; }
@@ -35,19 +35,19 @@ namespace HuaweiCloud.SDK.Ces.V1.Model
         public string Unit { get; set; }
 
         /// <summary>
-        /// **参数解释**： 配额总数。 **取值范围**： 不涉及。 
+        /// **参数解释**： 配额总数。 **取值范围**： 不涉及 
         /// </summary>
         [JsonProperty("quota", NullValueHandling = NullValueHandling.Ignore)]
         public long? Quota { get; set; }
 
         /// <summary>
-        /// **参数解释**： 最小值。 **取值范围**： 不涉及。 
+        /// **参数解释**： 配额允许的最小值。 **取值范围**： 不涉及 
         /// </summary>
         [JsonProperty("min", NullValueHandling = NullValueHandling.Ignore)]
         public long? Min { get; set; }
 
         /// <summary>
-        /// **参数解释**： 最大值。 **取值范围**： 不涉及。 
+        /// **参数解释**： 配额允许的最大值。 **取值范围**： 不涉及 
         /// </summary>
         [JsonProperty("max", NullValueHandling = NullValueHandling.Ignore)]
         public long? Max { get; set; }

@@ -16,9 +16,9 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
     public class OneResourceGroupResp 
     {
         /// <summary>
-        /// **参数解释** 资源分组添加资源方式。 **取值范围** - EPS: 表示匹配企业项目 - TAG: 表示匹配标签 - Manual: 表示手动添加 - COMB: 表示组合匹配 - NAME: 表示匹配实例名称
+        /// **参数解释**： 资源分组添加资源方式。 **取值范围**： - EPS：表示匹配企业项目 - TAG：表示匹配标签 - Manual：表示手动添加 - COMB：表示组合匹配 - NAME：表示匹配实例名称
         /// </summary>
-        /// <value>**参数解释** 资源分组添加资源方式。 **取值范围** - EPS: 表示匹配企业项目 - TAG: 表示匹配标签 - Manual: 表示手动添加 - COMB: 表示组合匹配 - NAME: 表示匹配实例名称</value>
+        /// <value>**参数解释**： 资源分组添加资源方式。 **取值范围**： - EPS：表示匹配企业项目 - TAG：表示匹配标签 - Manual：表示手动添加 - COMB：表示组合匹配 - NAME：表示匹配实例名称</value>
         [JsonConverter(typeof(EnumClassConverter<TypeEnum>))]
         public class TypeEnum
         {
@@ -149,9 +149,9 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
         }
 
         /// <summary>
-        /// **参数解释** 资源分组指标告警状态。 **取值范围** - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+        /// **参数解释**： 资源分组指标告警状态。 **取值范围**： - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
         /// </summary>
-        /// <value>**参数解释** 资源分组指标告警状态。 **取值范围** - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则</value>
+        /// <value>**参数解释**： 资源分组指标告警状态。 **取值范围**： - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则</value>
         [JsonConverter(typeof(EnumClassConverter<StatusEnum>))]
         public class StatusEnum
         {
@@ -270,9 +270,9 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
         }
 
         /// <summary>
-        /// **参数解释** 资源分组事件告警状态。 **取值范围** - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+        /// **参数解释**： 资源分组事件告警状态。 **取值范围**： - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
         /// </summary>
-        /// <value>**参数解释** 资源分组事件告警状态。 **取值范围** - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则</value>
+        /// <value>**参数解释**： 资源分组事件告警状态。 **取值范围**： - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则</value>
         [JsonConverter(typeof(EnumClassConverter<EventStatusEnum>))]
         public class EventStatusEnum
         {
@@ -391,9 +391,9 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
         }
 
         /// <summary>
-        /// **参数解释** 资源层级，资源生效范围。 **取值范围** - product: 云产品 - dimension: 子维度
+        /// **参数解释**： 资源层级，资源生效范围。 **取值范围**： - product: 云产品 - dimension: 子维度
         /// </summary>
-        /// <value>**参数解释** 资源层级，资源生效范围。 **取值范围** - product: 云产品 - dimension: 子维度</value>
+        /// <value>**参数解释**： 资源层级，资源生效范围。 **取值范围**： - product: 云产品 - dimension: 子维度</value>
         [JsonConverter(typeof(EnumClassConverter<ResourceLevelEnum>))]
         public class ResourceLevelEnum
         {
@@ -507,47 +507,47 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
 
 
         /// <summary>
-        /// **参数解释** 资源分组的名称。 **取值范围** 只能为字母、数字、汉字、-或_，长度为[1,128]个字符。
+        /// **参数解释**： 资源分组的名称。 **取值范围**： 只能为字母、数字、汉字、-或_，长度为1到128个字符。
         /// </summary>
         [JsonProperty("group_name", NullValueHandling = NullValueHandling.Ignore)]
         public string GroupName { get; set; }
 
         /// <summary>
-        /// **参数解释** 资源分组ID。 **取值范围** 以rg开头，后跟22位由字母或数字组成的字符串。
+        /// **参数解释**： 资源分组ID。 **取值范围**： 以rg开头，后跟22位由字母或数字组成的字符串。
         /// </summary>
         [JsonProperty("group_id", NullValueHandling = NullValueHandling.Ignore)]
         public string GroupId { get; set; }
 
         /// <summary>
-        /// **参数解释** 资源分组的创建时间，UNIX时间戳，单位毫秒；如：1603819753000。
+        /// **参数解释**： 资源分组的创建时间。ISO 8601格式，例如：2006-01-02T15:04:05.000Z。 **取值范围**： 长度固定为24。
         /// </summary>
         [JsonProperty("create_time", NullValueHandling = NullValueHandling.Ignore)]
         public DateTime? CreateTime { get; set; }
 
         /// <summary>
-        /// **参数解释** 资源分组的修改时间，UNIX时间戳，单位毫秒；如：1603819753000。
+        /// **参数解释**： 资源分组的修改时间。ISO 8601格式，例如：2006-01-02T15:04:05.000Z。 **取值范围**： 长度固定为24。
         /// </summary>
         [JsonProperty("update_time", NullValueHandling = NullValueHandling.Ignore)]
         public DateTime? UpdateTime { get; set; }
 
         /// <summary>
-        /// **参数解释** 资源分组归属企业项目ID。 **取值范围** 只能包含小写字母、数字或-，长度为36个字符。或者为0，代表默认企业项目ID。
+        /// **参数解释**： 资源分组归属企业项目ID。 **取值范围**： 只能包含小写字母、数字或-，长度为36个字符。或者为0，代表默认企业项目ID。
         /// </summary>
         [JsonProperty("enterprise_project_id", NullValueHandling = NullValueHandling.Ignore)]
         public string EnterpriseProjectId { get; set; }
 
         /// <summary>
-        /// **参数解释** 资源分组添加资源方式。 **取值范围** - EPS: 表示匹配企业项目 - TAG: 表示匹配标签 - Manual: 表示手动添加 - COMB: 表示组合匹配 - NAME: 表示匹配实例名称
+        /// **参数解释**： 资源分组添加资源方式。 **取值范围**： - EPS：表示匹配企业项目 - TAG：表示匹配标签 - Manual：表示手动添加 - COMB：表示组合匹配 - NAME：表示匹配实例名称
         /// </summary>
         [JsonProperty("type", NullValueHandling = NullValueHandling.Ignore)]
         public TypeEnum Type { get; set; }
         /// <summary>
-        /// **参数解释** 资源分组指标告警状态。 **取值范围** - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+        /// **参数解释**： 资源分组指标告警状态。 **取值范围**： - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
         /// </summary>
         [JsonProperty("status", NullValueHandling = NullValueHandling.Ignore)]
         public StatusEnum Status { get; set; }
         /// <summary>
-        /// **参数解释** 资源分组事件告警状态。 **取值范围** - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+        /// **参数解释**： 资源分组事件告警状态。 **取值范围**： - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
         /// </summary>
         [JsonProperty("event_status", NullValueHandling = NullValueHandling.Ignore)]
         public EventStatusEnum EventStatus { get; set; }
@@ -558,19 +558,19 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
         public OneResourceGroupRespResourceStatistics ResourceStatistics { get; set; }
 
         /// <summary>
-        /// **参数解释** 当资源匹配规则为匹配企业项目时，指定的企业项目列表。
+        /// **参数解释**： 当资源匹配规则为匹配企业项目时，指定的企业项目列表。
         /// </summary>
         [JsonProperty("related_ep_ids", NullValueHandling = NullValueHandling.Ignore)]
         public List<string> RelatedEpIds { get; set; }
 
         /// <summary>
-        /// **参数解释** 关联的告警模板列表。
+        /// **参数解释**： 关联的告警模板列表。
         /// </summary>
         [JsonProperty("association_alarm_templates", NullValueHandling = NullValueHandling.Ignore)]
         public List<AssociationAlarmTemplate> AssociationAlarmTemplates { get; set; }
 
         /// <summary>
-        /// **参数解释** 资源层级，资源生效范围。 **取值范围** - product: 云产品 - dimension: 子维度
+        /// **参数解释**： 资源层级，资源生效范围。 **取值范围**： - product: 云产品 - dimension: 子维度
         /// </summary>
         [JsonProperty("resource_level", NullValueHandling = NullValueHandling.Ignore)]
         public ResourceLevelEnum ResourceLevel { get; set; }

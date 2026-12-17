@@ -11,19 +11,19 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Dns.V2.Model
 {
     /// <summary>
-    /// 
+    /// **参数解释：** 修改解析器转发规则请求，包含待修改的规则名称、转发域名及IP地址等信息。 **约束限制：** 不涉及。
     /// </summary>
     public class UpdateResolverRuleRequestBody 
     {
 
         /// <summary>
-        /// 规则名称。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
+        /// **参数解释：** 规则名称。 **约束限制：** 不涉及。 **取值范围：** 1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
         /// </summary>
         [JsonProperty("name", NullValueHandling = NullValueHandling.Ignore)]
         public string Name { get; set; }
 
         /// <summary>
-        /// 规则的目标IP地址。
+        /// **参数解释：** 规则的目标IP地址。 该字段为数组，每个元素包含IP地址。 **约束限制：** 不涉及。
         /// </summary>
         [JsonProperty("ipaddresses", NullValueHandling = NullValueHandling.Ignore)]
         public List<IpInfo> Ipaddresses { get; set; }

@@ -66,7 +66,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public int? Offset { get; set; }
 
         /// <summary>
-        /// **参数解释：** 工作空间ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        /// **参数解释：** 工作空间ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** \&quot;0\&quot;。
         /// </summary>
         [SDKProperty("workspace_id", IsQuery = true)]
         [JsonProperty("workspace_id", NullValueHandling = NullValueHandling.Ignore)]

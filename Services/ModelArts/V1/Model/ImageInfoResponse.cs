@@ -23,7 +23,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public string Id { get; set; }
 
         /// <summary>
-        /// **参数解释：** 镜像类别，标识镜像来源。 **取值范围：** - SWR：软件仓库服务。
+        /// **参数解释：** 镜像类别，标识镜像来源。 **约束限制：** 不涉及。 **取值范围：** - SWR：软件仓库服务。 - [IMAGE：[通用镜像]。](tag:hws,hws_hk) - SWR_PRO：企业镜像服务。 **默认取值：** 不涉及。
         /// </summary>
         [JsonProperty("source", NullValueHandling = NullValueHandling.Ignore)]
         public string Source { get; set; }
@@ -40,6 +40,12 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         [JsonProperty("category", NullValueHandling = NullValueHandling.Ignore)]
         public string Category { get; set; }
 
+        /// <summary>
+        /// **参数解释：** 预热镜像名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        /// </summary>
+        [JsonProperty("os_warm_up_name", NullValueHandling = NullValueHandling.Ignore)]
+        public string OsWarmUpName { get; set; }
+
 
 
         /// <summary>
@@ -53,6 +59,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  source: ").Append(Source).Append("\n");
             sb.Append("  swrPath: ").Append(SwrPath).Append("\n");
             sb.Append("  category: ").Append(Category).Append("\n");
+            sb.Append("  osWarmUpName: ").Append(OsWarmUpName).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -75,6 +82,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.Source != input.Source || (this.Source != null && !this.Source.Equals(input.Source))) return false;
             if (this.SwrPath != input.SwrPath || (this.SwrPath != null && !this.SwrPath.Equals(input.SwrPath))) return false;
             if (this.Category != input.Category || (this.Category != null && !this.Category.Equals(input.Category))) return false;
+            if (this.OsWarmUpName != input.OsWarmUpName || (this.OsWarmUpName != null && !this.OsWarmUpName.Equals(input.OsWarmUpName))) return false;
 
             return true;
         }
@@ -91,6 +99,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.Source != null) hashCode = hashCode * 59 + this.Source.GetHashCode();
                 if (this.SwrPath != null) hashCode = hashCode * 59 + this.SwrPath.GetHashCode();
                 if (this.Category != null) hashCode = hashCode * 59 + this.Category.GetHashCode();
+                if (this.OsWarmUpName != null) hashCode = hashCode * 59 + this.OsWarmUpName.GetHashCode();
                 return hashCode;
             }
         }

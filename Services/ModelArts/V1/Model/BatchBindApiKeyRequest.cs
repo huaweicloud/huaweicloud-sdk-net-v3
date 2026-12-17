@@ -20,7 +20,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         /// **参数解释：** 请求批量绑定的api-key的id数组。 **约束限制：** 请求批量绑定api-key的id个数不超过10个。
         /// </summary>
         [JsonProperty("key_ids", NullValueHandling = NullValueHandling.Ignore)]
-        public List<BatchBindApiKeyRequestKeyIds> KeyIds { get; set; }
+        public List<string> KeyIds { get; set; }
 
 
 

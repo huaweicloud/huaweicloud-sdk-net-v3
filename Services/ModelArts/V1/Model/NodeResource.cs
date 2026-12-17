@@ -46,6 +46,18 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         [JsonProperty("huawei.com/ascend-snt9", NullValueHandling = NullValueHandling.Ignore)]
         public string HuaweiComAscendSnt9 { get; set; }
 
+        /// <summary>
+        /// **参数解释**：昇腾1980节点的NPU资源量，包括ascend-1980。 **取值范围**：不涉及。
+        /// </summary>
+        [JsonProperty("huawei.com/ascend-1980", NullValueHandling = NullValueHandling.Ignore)]
+        public string HuaweiComAscend1980 { get; set; }
+
+        /// <summary>
+        /// **参数解释**：节点上加速卡的物理卡数量。 **取值范围**：不涉及。
+        /// </summary>
+        [JsonProperty("card", NullValueHandling = NullValueHandling.Ignore)]
+        public string Card { get; set; }
+
 
 
         /// <summary>
@@ -60,6 +72,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  nvidiaComGpu: ").Append(NvidiaComGpu).Append("\n");
             sb.Append("  huaweiComAscendSnt3: ").Append(HuaweiComAscendSnt3).Append("\n");
             sb.Append("  huaweiComAscendSnt9: ").Append(HuaweiComAscendSnt9).Append("\n");
+            sb.Append("  huaweiComAscend1980: ").Append(HuaweiComAscend1980).Append("\n");
+            sb.Append("  card: ").Append(Card).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -83,6 +97,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.NvidiaComGpu != input.NvidiaComGpu || (this.NvidiaComGpu != null && !this.NvidiaComGpu.Equals(input.NvidiaComGpu))) return false;
             if (this.HuaweiComAscendSnt3 != input.HuaweiComAscendSnt3 || (this.HuaweiComAscendSnt3 != null && !this.HuaweiComAscendSnt3.Equals(input.HuaweiComAscendSnt3))) return false;
             if (this.HuaweiComAscendSnt9 != input.HuaweiComAscendSnt9 || (this.HuaweiComAscendSnt9 != null && !this.HuaweiComAscendSnt9.Equals(input.HuaweiComAscendSnt9))) return false;
+            if (this.HuaweiComAscend1980 != input.HuaweiComAscend1980 || (this.HuaweiComAscend1980 != null && !this.HuaweiComAscend1980.Equals(input.HuaweiComAscend1980))) return false;
+            if (this.Card != input.Card || (this.Card != null && !this.Card.Equals(input.Card))) return false;
 
             return true;
         }
@@ -100,6 +116,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.NvidiaComGpu != null) hashCode = hashCode * 59 + this.NvidiaComGpu.GetHashCode();
                 if (this.HuaweiComAscendSnt3 != null) hashCode = hashCode * 59 + this.HuaweiComAscendSnt3.GetHashCode();
                 if (this.HuaweiComAscendSnt9 != null) hashCode = hashCode * 59 + this.HuaweiComAscendSnt9.GetHashCode();
+                if (this.HuaweiComAscend1980 != null) hashCode = hashCode * 59 + this.HuaweiComAscend1980.GetHashCode();
+                if (this.Card != null) hashCode = hashCode * 59 + this.Card.GetHashCode();
                 return hashCode;
             }
         }

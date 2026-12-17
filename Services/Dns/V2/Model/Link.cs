@@ -11,13 +11,13 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Dns.V2.Model
 {
     /// <summary>
-    /// 指向当前资源的链接。
+    /// **参数解释：** 指向当前资源的链接。 **取值范围：** 不涉及。
     /// </summary>
     public class Link 
     {
 
         /// <summary>
-        /// 当前资源的链接。
+        /// **参数解释：** 当前资源的链接。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("self", NullValueHandling = NullValueHandling.Ignore)]
         public string Self { get; set; }

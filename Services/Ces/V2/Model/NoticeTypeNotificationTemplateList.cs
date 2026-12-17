@@ -16,9 +16,9 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
     public class NoticeTypeNotificationTemplateList 
     {
         /// <summary>
-        /// 通知类型, sms(短信)/email/http(s)/smn/welink/dingding(钉钉)/wechat(微信)/feishu(飞书)/wecomgroup(微信企业版)
+        /// **参数解释**： 通知类型 **约束限制**： 不涉及。 **取值范围**： - sms:短信 - email: 邮件 - http(s)：http或者https - smn：SMN - welink：Welink - dingding：钉钉 - wechat：企业微信 - feishu：飞书: **默认取值**： 不涉及 
         /// </summary>
-        /// <value>通知类型, sms(短信)/email/http(s)/smn/welink/dingding(钉钉)/wechat(微信)/feishu(飞书)/wecomgroup(微信企业版)</value>
+        /// <value>**参数解释**： 通知类型 **约束限制**： 不涉及。 **取值范围**： - sms:短信 - email: 邮件 - http(s)：http或者https - smn：SMN - welink：Welink - dingding：钉钉 - wechat：企业微信 - feishu：飞书: **默认取值**： 不涉及 </value>
         [JsonConverter(typeof(EnumClassConverter<NoticeTypeEnum>))]
         public class NoticeTypeEnum
         {
@@ -174,18 +174,18 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
 
 
         /// <summary>
-        /// 通知类型, sms(短信)/email/http(s)/smn/welink/dingding(钉钉)/wechat(微信)/feishu(飞书)/wecomgroup(微信企业版)
+        /// **参数解释**： 通知类型 **约束限制**： 不涉及。 **取值范围**： - sms:短信 - email: 邮件 - http(s)：http或者https - smn：SMN - welink：Welink - dingding：钉钉 - wechat：企业微信 - feishu：飞书: **默认取值**： 不涉及 
         /// </summary>
         [JsonProperty("notice_type", NullValueHandling = NullValueHandling.Ignore)]
         public NoticeTypeEnum NoticeType { get; set; }
         /// <summary>
-        /// **参数解释**： 通知模板id **约束限制**： 不涉及。 **取值范围**： 长度为[3,64]个字符。 **默认取值**： 不涉及 
+        /// **参数解释**： 通知模板ID。 **约束限制**： 不涉及。 **取值范围**： 长度为3到64个字符。 **默认取值**： 不涉及 
         /// </summary>
         [JsonProperty("alarm_notification_template_id", NullValueHandling = NullValueHandling.Ignore)]
         public string AlarmNotificationTemplateId { get; set; }
 
         /// <summary>
-        /// **参数解释**： 通知模板名 **约束限制**： 不涉及。 **取值范围**： 长度为[1,200]个字符。 **默认取值**： 不涉及 
+        /// **参数解释**： 通知模板名 **约束限制**： 不涉及。 **取值范围**： 长度为1到200个字符。 **默认取值**： 不涉及 
         /// </summary>
         [JsonProperty("alarm_notification_template_name", NullValueHandling = NullValueHandling.Ignore)]
         public string AlarmNotificationTemplateName { get; set; }

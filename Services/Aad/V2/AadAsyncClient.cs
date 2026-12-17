@@ -16,6 +16,30 @@ namespace HuaweiCloud.SDK.Aad.V2
 
         
         /// <summary>
+        /// 添加频率控制规则
+        ///
+        /// 添加频率控制规则。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<AddFrequencyControlRuleResponse> AddFrequencyControlRuleAsync(AddFrequencyControlRuleRequest addFrequencyControlRuleRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/aad/policies/waf/frequency-control-rule", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", addFrequencyControlRuleRequest);
+            var response = await DoHttpRequestAsync("POST", request);
+            return JsonUtils.DeSerialize<AddFrequencyControlRuleResponse>(response);
+        }
+
+        public AsyncInvoker<AddFrequencyControlRuleResponse> AddFrequencyControlRuleAsyncInvoker(AddFrequencyControlRuleRequest addFrequencyControlRuleRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/aad/policies/waf/frequency-control-rule", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", addFrequencyControlRuleRequest);
+            return new AsyncInvoker<AddFrequencyControlRuleResponse>(this, "POST", request, JsonUtils.DeSerialize<AddFrequencyControlRuleResponse>);
+        }
+        
+        /// <summary>
         /// 防护策略web-cc黑白名单-创建黑白名单规则
         ///
         /// 防护策略web-cc黑白名单-创建黑白名单规则
@@ -37,6 +61,102 @@ namespace HuaweiCloud.SDK.Aad.V2
             var urlPath = HttpUtils.AddUrlPath("/v2/aad/policies/waf/blackwhite-list", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", addWafWhiteIpRuleRequest);
             return new AsyncInvoker<AddWafWhiteIpRuleResponse>(this, "POST", request, JsonUtils.DeSerializeNull<AddWafWhiteIpRuleResponse>);
+        }
+        
+        /// <summary>
+        /// 批量删除高级告警通知配置
+        ///
+        /// 批量删除高级告警通知配置。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<BatchDeleteAdvancedAlarmConfigResponse> BatchDeleteAdvancedAlarmConfigAsync(BatchDeleteAdvancedAlarmConfigRequest batchDeleteAdvancedAlarmConfigRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v3/aad/alarms/batch-delete", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", batchDeleteAdvancedAlarmConfigRequest);
+            var response = await DoHttpRequestAsync("POST", request);
+            return JsonUtils.DeSerialize<BatchDeleteAdvancedAlarmConfigResponse>(response);
+        }
+
+        public AsyncInvoker<BatchDeleteAdvancedAlarmConfigResponse> BatchDeleteAdvancedAlarmConfigAsyncInvoker(BatchDeleteAdvancedAlarmConfigRequest batchDeleteAdvancedAlarmConfigRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v3/aad/alarms/batch-delete", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", batchDeleteAdvancedAlarmConfigRequest);
+            return new AsyncInvoker<BatchDeleteAdvancedAlarmConfigResponse>(this, "POST", request, JsonUtils.DeSerialize<BatchDeleteAdvancedAlarmConfigResponse>);
+        }
+        
+        /// <summary>
+        /// 批量删除高级高警配置
+        ///
+        /// 批量删除高级高警配置。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<BatchDeleteCnadAdvancedAlarmConfigResponse> BatchDeleteCnadAdvancedAlarmConfigAsync(BatchDeleteCnadAdvancedAlarmConfigRequest batchDeleteCnadAdvancedAlarmConfigRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/cnad/alarms/batch-delete", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", batchDeleteCnadAdvancedAlarmConfigRequest);
+            var response = await DoHttpRequestAsync("POST", request);
+            return JsonUtils.DeSerialize<BatchDeleteCnadAdvancedAlarmConfigResponse>(response);
+        }
+
+        public AsyncInvoker<BatchDeleteCnadAdvancedAlarmConfigResponse> BatchDeleteCnadAdvancedAlarmConfigAsyncInvoker(BatchDeleteCnadAdvancedAlarmConfigRequest batchDeleteCnadAdvancedAlarmConfigRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/cnad/alarms/batch-delete", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", batchDeleteCnadAdvancedAlarmConfigRequest);
+            return new AsyncInvoker<BatchDeleteCnadAdvancedAlarmConfigResponse>(this, "POST", request, JsonUtils.DeSerialize<BatchDeleteCnadAdvancedAlarmConfigResponse>);
+        }
+        
+        /// <summary>
+        /// 创建高级告警通知配置
+        ///
+        /// 创建高级告警通知配置。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<CreateAdvancedAlarmConfigResponse> CreateAdvancedAlarmConfigAsync(CreateAdvancedAlarmConfigRequest createAdvancedAlarmConfigRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v3/aad/alarms", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", createAdvancedAlarmConfigRequest);
+            var response = await DoHttpRequestAsync("POST", request);
+            return JsonUtils.DeSerialize<CreateAdvancedAlarmConfigResponse>(response);
+        }
+
+        public AsyncInvoker<CreateAdvancedAlarmConfigResponse> CreateAdvancedAlarmConfigAsyncInvoker(CreateAdvancedAlarmConfigRequest createAdvancedAlarmConfigRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v3/aad/alarms", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", createAdvancedAlarmConfigRequest);
+            return new AsyncInvoker<CreateAdvancedAlarmConfigResponse>(this, "POST", request, JsonUtils.DeSerialize<CreateAdvancedAlarmConfigResponse>);
+        }
+        
+        /// <summary>
+        /// 设置高级告警配置
+        ///
+        /// 设置告警配置。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<CreateCnadAdvancedAlarmConfigResponse> CreateCnadAdvancedAlarmConfigAsync(CreateCnadAdvancedAlarmConfigRequest createCnadAdvancedAlarmConfigRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/cnad/alarm-config", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", createCnadAdvancedAlarmConfigRequest);
+            var response = await DoHttpRequestAsync("POST", request);
+            return JsonUtils.DeSerialize<CreateCnadAdvancedAlarmConfigResponse>(response);
+        }
+
+        public AsyncInvoker<CreateCnadAdvancedAlarmConfigResponse> CreateCnadAdvancedAlarmConfigAsyncInvoker(CreateCnadAdvancedAlarmConfigRequest createCnadAdvancedAlarmConfigRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/cnad/alarm-config", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", createCnadAdvancedAlarmConfigRequest);
+            return new AsyncInvoker<CreateCnadAdvancedAlarmConfigResponse>(this, "POST", request, JsonUtils.DeSerialize<CreateCnadAdvancedAlarmConfigResponse>);
         }
         
         /// <summary>
@@ -64,6 +184,30 @@ namespace HuaweiCloud.SDK.Aad.V2
         }
         
         /// <summary>
+        /// 创建实例
+        ///
+        /// 创建实例
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<CreateInstanceResponse> CreateInstanceAsync(CreateInstanceRequest createInstanceRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/aad/instance", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", createInstanceRequest);
+            var response = await DoHttpRequestAsync("POST", request);
+            return JsonUtils.DeSerialize<CreateInstanceResponse>(response);
+        }
+
+        public AsyncInvoker<CreateInstanceResponse> CreateInstanceAsyncInvoker(CreateInstanceRequest createInstanceRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/aad/instance", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", createInstanceRequest);
+            return new AsyncInvoker<CreateInstanceResponse>(this, "POST", request, JsonUtils.DeSerialize<CreateInstanceResponse>);
+        }
+        
+        /// <summary>
         /// 删除防护域名
         ///
         /// 删除防护域名
@@ -85,6 +229,32 @@ namespace HuaweiCloud.SDK.Aad.V2
             var urlPath = HttpUtils.AddUrlPath("/v2/aad/domains", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", deleteDomainRequest);
             return new AsyncInvoker<DeleteDomainResponse>(this, "DELETE", request, JsonUtils.DeSerialize<DeleteDomainResponse>);
+        }
+        
+        /// <summary>
+        /// 删除频率控制规则
+        ///
+        /// 删除频率控制规则。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<DeleteFrequencyControlRuleResponse> DeleteFrequencyControlRuleAsync(DeleteFrequencyControlRuleRequest deleteFrequencyControlRuleRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(deleteFrequencyControlRuleRequest.PolicyId, out var valueOfPolicyId)) urlParam.Add("policy_id", valueOfPolicyId);
+            var urlPath = HttpUtils.AddUrlPath("/v2/aad/policies/{policy_id}/waf/frequency-control-rule", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", deleteFrequencyControlRuleRequest);
+            var response = await DoHttpRequestAsync("DELETE", request);
+            return JsonUtils.DeSerialize<DeleteFrequencyControlRuleResponse>(response);
+        }
+
+        public AsyncInvoker<DeleteFrequencyControlRuleResponse> DeleteFrequencyControlRuleAsyncInvoker(DeleteFrequencyControlRuleRequest deleteFrequencyControlRuleRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(deleteFrequencyControlRuleRequest.PolicyId, out var valueOfPolicyId)) urlParam.Add("policy_id", valueOfPolicyId);
+            var urlPath = HttpUtils.AddUrlPath("/v2/aad/policies/{policy_id}/waf/frequency-control-rule", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", deleteFrequencyControlRuleRequest);
+            return new AsyncInvoker<DeleteFrequencyControlRuleResponse>(this, "DELETE", request, JsonUtils.DeSerialize<DeleteFrequencyControlRuleResponse>);
         }
         
         /// <summary>
@@ -480,6 +650,30 @@ namespace HuaweiCloud.SDK.Aad.V2
         }
         
         /// <summary>
+        /// 查询高级告警通知配置
+        ///
+        /// 查询高级告警通知配置。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<ShowAdvancedAlarmConfigResponse> ShowAdvancedAlarmConfigAsync(ShowAdvancedAlarmConfigRequest showAdvancedAlarmConfigRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v3/aad/alarms", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", showAdvancedAlarmConfigRequest);
+            var response = await DoHttpRequestAsync("GET", request);
+            return JsonUtils.DeSerialize<ShowAdvancedAlarmConfigResponse>(response);
+        }
+
+        public AsyncInvoker<ShowAdvancedAlarmConfigResponse> ShowAdvancedAlarmConfigAsyncInvoker(ShowAdvancedAlarmConfigRequest showAdvancedAlarmConfigRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v3/aad/alarms", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", showAdvancedAlarmConfigRequest);
+            return new AsyncInvoker<ShowAdvancedAlarmConfigResponse>(this, "GET", request, JsonUtils.DeSerialize<ShowAdvancedAlarmConfigResponse>);
+        }
+        
+        /// <summary>
         /// 查询告警设置
         ///
         /// 查询告警设置
@@ -706,6 +900,58 @@ namespace HuaweiCloud.SDK.Aad.V2
         }
         
         /// <summary>
+        /// 更新高级告警通知配置
+        ///
+        /// 更新高级告警通知配置。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<UpdateAdvancedAlarmConfigResponse> UpdateAdvancedAlarmConfigAsync(UpdateAdvancedAlarmConfigRequest updateAdvancedAlarmConfigRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(updateAdvancedAlarmConfigRequest.AlarmId, out var valueOfAlarmId)) urlParam.Add("alarm_id", valueOfAlarmId);
+            var urlPath = HttpUtils.AddUrlPath("/v3/aad/alarms/{alarm_id}", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", updateAdvancedAlarmConfigRequest);
+            var response = await DoHttpRequestAsync("PUT", request);
+            return JsonUtils.DeSerialize<UpdateAdvancedAlarmConfigResponse>(response);
+        }
+
+        public AsyncInvoker<UpdateAdvancedAlarmConfigResponse> UpdateAdvancedAlarmConfigAsyncInvoker(UpdateAdvancedAlarmConfigRequest updateAdvancedAlarmConfigRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(updateAdvancedAlarmConfigRequest.AlarmId, out var valueOfAlarmId)) urlParam.Add("alarm_id", valueOfAlarmId);
+            var urlPath = HttpUtils.AddUrlPath("/v3/aad/alarms/{alarm_id}", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", updateAdvancedAlarmConfigRequest);
+            return new AsyncInvoker<UpdateAdvancedAlarmConfigResponse>(this, "PUT", request, JsonUtils.DeSerialize<UpdateAdvancedAlarmConfigResponse>);
+        }
+        
+        /// <summary>
+        /// 更新高级告警配置
+        ///
+        /// 更新高级告警配置。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<UpdateCnadAdvancedAlarmConfigResponse> UpdateCnadAdvancedAlarmConfigAsync(UpdateCnadAdvancedAlarmConfigRequest updateCnadAdvancedAlarmConfigRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(updateCnadAdvancedAlarmConfigRequest.AlarmId, out var valueOfAlarmId)) urlParam.Add("alarm_id", valueOfAlarmId);
+            var urlPath = HttpUtils.AddUrlPath("/v2/cnad/alarms/{alarm_id}", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", updateCnadAdvancedAlarmConfigRequest);
+            var response = await DoHttpRequestAsync("PUT", request);
+            return JsonUtils.DeSerialize<UpdateCnadAdvancedAlarmConfigResponse>(response);
+        }
+
+        public AsyncInvoker<UpdateCnadAdvancedAlarmConfigResponse> UpdateCnadAdvancedAlarmConfigAsyncInvoker(UpdateCnadAdvancedAlarmConfigRequest updateCnadAdvancedAlarmConfigRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(updateCnadAdvancedAlarmConfigRequest.AlarmId, out var valueOfAlarmId)) urlParam.Add("alarm_id", valueOfAlarmId);
+            var urlPath = HttpUtils.AddUrlPath("/v2/cnad/alarms/{alarm_id}", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", updateCnadAdvancedAlarmConfigRequest);
+            return new AsyncInvoker<UpdateCnadAdvancedAlarmConfigResponse>(this, "PUT", request, JsonUtils.DeSerialize<UpdateCnadAdvancedAlarmConfigResponse>);
+        }
+        
+        /// <summary>
         /// 修改域名配置
         ///
         /// 修改域名配置
@@ -759,6 +1005,58 @@ namespace HuaweiCloud.SDK.Aad.V2
             var urlPath = HttpUtils.AddUrlPath("/v2/aad/forward-rules/{instance_id}/{ip}/{rule_id}", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", updateForwardRuleRequest);
             return new AsyncInvoker<UpdateForwardRuleResponse>(this, "PUT", request, JsonUtils.DeSerialize<UpdateForwardRuleResponse>);
+        }
+        
+        /// <summary>
+        /// 修改频率控制规则
+        ///
+        /// 修改频率控制规则。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<UpdateFrequencyControlRuleResponse> UpdateFrequencyControlRuleAsync(UpdateFrequencyControlRuleRequest updateFrequencyControlRuleRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(updateFrequencyControlRuleRequest.PolicyId, out var valueOfPolicyId)) urlParam.Add("policy_id", valueOfPolicyId);
+            var urlPath = HttpUtils.AddUrlPath("/v2/aad/policies/{policy_id}/waf/frequency-control-rule", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", updateFrequencyControlRuleRequest);
+            var response = await DoHttpRequestAsync("PUT", request);
+            return JsonUtils.DeSerialize<UpdateFrequencyControlRuleResponse>(response);
+        }
+
+        public AsyncInvoker<UpdateFrequencyControlRuleResponse> UpdateFrequencyControlRuleAsyncInvoker(UpdateFrequencyControlRuleRequest updateFrequencyControlRuleRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(updateFrequencyControlRuleRequest.PolicyId, out var valueOfPolicyId)) urlParam.Add("policy_id", valueOfPolicyId);
+            var urlPath = HttpUtils.AddUrlPath("/v2/aad/policies/{policy_id}/waf/frequency-control-rule", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", updateFrequencyControlRuleRequest);
+            return new AsyncInvoker<UpdateFrequencyControlRuleResponse>(this, "PUT", request, JsonUtils.DeSerialize<UpdateFrequencyControlRuleResponse>);
+        }
+        
+        /// <summary>
+        /// 修改实例名称
+        ///
+        /// 修改实例名称
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<UpdateInstanceNameResponse> UpdateInstanceNameAsync(UpdateInstanceNameRequest updateInstanceNameRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(updateInstanceNameRequest.InstanceId, out var valueOfInstanceId)) urlParam.Add("instance_id", valueOfInstanceId);
+            var urlPath = HttpUtils.AddUrlPath("/v2/aad/instances/{instance_id}/name", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", updateInstanceNameRequest);
+            var response = await DoHttpRequestAsync("PUT", request);
+            return JsonUtils.DeSerialize<UpdateInstanceNameResponse>(response);
+        }
+
+        public AsyncInvoker<UpdateInstanceNameResponse> UpdateInstanceNameAsyncInvoker(UpdateInstanceNameRequest updateInstanceNameRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(updateInstanceNameRequest.InstanceId, out var valueOfInstanceId)) urlParam.Add("instance_id", valueOfInstanceId);
+            var urlPath = HttpUtils.AddUrlPath("/v2/aad/instances/{instance_id}/name", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", updateInstanceNameRequest);
+            return new AsyncInvoker<UpdateInstanceNameResponse>(this, "PUT", request, JsonUtils.DeSerialize<UpdateInstanceNameResponse>);
         }
         
         /// <summary>

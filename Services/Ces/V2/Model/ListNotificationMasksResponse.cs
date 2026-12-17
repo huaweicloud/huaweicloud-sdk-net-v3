@@ -23,7 +23,7 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
         public List<ListNotificationMaskRespNotificationMasks> NotificationMasks { get; set; }
 
         /// <summary>
-        /// **参数解释**： 通知屏蔽列表总数 **取值范围**： [0,99999] 
+        /// **参数解释**： 通知屏蔽列表总数。 **取值范围**： 取0到99999之间的整数。 
         /// </summary>
         [JsonProperty("count", NullValueHandling = NullValueHandling.Ignore)]
         public int? Count { get; set; }

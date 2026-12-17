@@ -16,9 +16,9 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
     public class AgentDimension 
     {
         /// <summary>
-        /// **参数解释**： 维度名称。 **取值范围**： 枚举类型，mount_point:挂载点，disk:磁盘，proc:进程，gpu:显卡，raid:RAID控制器。 
+        /// **参数解释**： 维度名称。 **取值范围**： - mount_point:挂载点 - disk:磁盘 - proc:进程 - gpu:显卡 - raid:RAID控制器 
         /// </summary>
-        /// <value>**参数解释**： 维度名称。 **取值范围**： 枚举类型，mount_point:挂载点，disk:磁盘，proc:进程，gpu:显卡，raid:RAID控制器。 </value>
+        /// <value>**参数解释**： 维度名称。 **取值范围**： - mount_point:挂载点 - disk:磁盘 - proc:进程 - gpu:显卡 - raid:RAID控制器 </value>
         [JsonConverter(typeof(EnumClassConverter<NameEnum>))]
         public class NameEnum
         {
@@ -150,7 +150,7 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
 
 
         /// <summary>
-        /// **参数解释**： 维度名称。 **取值范围**： 枚举类型，mount_point:挂载点，disk:磁盘，proc:进程，gpu:显卡，raid:RAID控制器。 
+        /// **参数解释**： 维度名称。 **取值范围**： - mount_point:挂载点 - disk:磁盘 - proc:进程 - gpu:显卡 - raid:RAID控制器 
         /// </summary>
         [JsonProperty("name", NullValueHandling = NullValueHandling.Ignore)]
         public NameEnum Name { get; set; }
@@ -161,7 +161,7 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
         public string Value { get; set; }
 
         /// <summary>
-        /// **参数解释**： 实际维度信息。 **取值范围** 字符串长度在 1 到 1024 之间。 
+        /// **参数解释**： 实际维度信息。 **取值范围**： 字符串长度在 1 到 1024 之间。 
         /// </summary>
         [JsonProperty("origin_value", NullValueHandling = NullValueHandling.Ignore)]
         public string OriginValue { get; set; }

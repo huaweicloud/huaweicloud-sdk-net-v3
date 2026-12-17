@@ -38,6 +38,13 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public string Type { get; set; }
 
         /// <summary>
+        /// **参数解释**：根据用户创建者查询资源池作业列表。支持多个用户名，传递多个用户名参数或用逗号分隔. **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
+        /// </summary>
+        [SDKProperty("userName", IsQuery = true)]
+        [JsonProperty("userName", NullValueHandling = NullValueHandling.Ignore)]
+        public string UserName { get; set; }
+
+        /// <summary>
         /// **参数解释**：根据作业状态查询资源池作业列表。 **约束限制**：不涉及。 **取值范围**：可选值如下： - Queue：排队中的作业。 - Pending：等待中的作业。 - Abnormal：异常的作业。 - Terminating：中止中的作业。 - Creating：创建中的作业。 - Running：运行中的作业。 - Completed：已完成的作业。 - Terminated：已终止的作业。 - Failed：运行失败的作业。 **默认取值**：不涉及。
         /// </summary>
         [SDKProperty("status", IsQuery = true)]
@@ -66,7 +73,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public string Offset { get; set; }
 
         /// <summary>
-        /// **参数解释**：分页单次查询返回的资源数量。 **约束限制**：不涉及。 **取值范围**：0 - 500。 **默认取值**：500。
+        /// **参数解释**：单页查询最大数量，值为空或者0时默认为500，最大值为500。 **约束限制**：不涉及。 **取值范围**：0 - 500。 **默认取值**：500。
         /// </summary>
         [SDKProperty("limit", IsQuery = true)]
         [JsonProperty("limit", NullValueHandling = NullValueHandling.Ignore)]
@@ -84,6 +91,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  poolName: ").Append(PoolName).Append("\n");
             sb.Append("  hostip: ").Append(Hostip).Append("\n");
             sb.Append("  type: ").Append(Type).Append("\n");
+            sb.Append("  userName: ").Append(UserName).Append("\n");
             sb.Append("  status: ").Append(Status).Append("\n");
             sb.Append("  sort: ").Append(Sort).Append("\n");
             sb.Append("  ascend: ").Append(Ascend).Append("\n");
@@ -110,6 +118,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.PoolName != input.PoolName || (this.PoolName != null && !this.PoolName.Equals(input.PoolName))) return false;
             if (this.Hostip != input.Hostip || (this.Hostip != null && input.Hostip != null && !this.Hostip.SequenceEqual(input.Hostip))) return false;
             if (this.Type != input.Type || (this.Type != null && !this.Type.Equals(input.Type))) return false;
+            if (this.UserName != input.UserName || (this.UserName != null && !this.UserName.Equals(input.UserName))) return false;
             if (this.Status != input.Status || (this.Status != null && !this.Status.Equals(input.Status))) return false;
             if (this.Sort != input.Sort || (this.Sort != null && !this.Sort.Equals(input.Sort))) return false;
             if (this.Ascend != input.Ascend || (this.Ascend != null && !this.Ascend.Equals(input.Ascend))) return false;
@@ -130,6 +139,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.PoolName != null) hashCode = hashCode * 59 + this.PoolName.GetHashCode();
                 if (this.Hostip != null) hashCode = hashCode * 59 + this.Hostip.GetHashCode();
                 if (this.Type != null) hashCode = hashCode * 59 + this.Type.GetHashCode();
+                if (this.UserName != null) hashCode = hashCode * 59 + this.UserName.GetHashCode();
                 if (this.Status != null) hashCode = hashCode * 59 + this.Status.GetHashCode();
                 if (this.Sort != null) hashCode = hashCode * 59 + this.Sort.GetHashCode();
                 if (this.Ascend != null) hashCode = hashCode * 59 + this.Ascend.GetHashCode();

@@ -16,9 +16,9 @@ namespace HuaweiCloud.SDK.Ces.V1.Model
     public class ListAlarmHistoriesRequest 
     {
         /// <summary>
-        /// **参数解释**： 告警状态。 **约束限制**： 不涉及 **取值范围**： 枚举值： - ok：正常 - alarm：告警 - insufficient_data：数据不足 - invalid：已失效 **默认取值**： 不涉及 
+        /// **参数解释**： 告警状态。 **约束限制**： 不涉及 **取值范围**： 枚举值 - ok：正常 - alarm：告警 - insufficient_data：数据不足 - invalid：已失效 **默认取值**： 不涉及 
         /// </summary>
-        /// <value>**参数解释**： 告警状态。 **约束限制**： 不涉及 **取值范围**： 枚举值： - ok：正常 - alarm：告警 - insufficient_data：数据不足 - invalid：已失效 **默认取值**： 不涉及 </value>
+        /// <value>**参数解释**： 告警状态。 **约束限制**： 不涉及 **取值范围**： 枚举值 - ok：正常 - alarm：告警 - insufficient_data：数据不足 - invalid：已失效 **默认取值**： 不涉及 </value>
         [JsonConverter(typeof(EnumClassConverter<AlarmStatusEnum>))]
         public class AlarmStatusEnum
         {
@@ -143,9 +143,9 @@ namespace HuaweiCloud.SDK.Ces.V1.Model
         }
 
         /// <summary>
-        /// **参数解释**： 告警历史的告警级别，值为1,2,3,4 **约束限制**： 不涉及 **取值范围**： 枚举值： - 1：紧急 - 2：重要 - 3：次要 - 4：提示 **默认取值**： 不涉及 
+        /// **参数解释**： 告警历史的告警级别，值为1,2,3,4。 **约束限制**： 不涉及 **取值范围**： 枚举值 - 1：紧急 - 2：重要 - 3：次要 - 4：提示 **默认取值**： 不涉及 
         /// </summary>
-        /// <value>**参数解释**： 告警历史的告警级别，值为1,2,3,4 **约束限制**： 不涉及 **取值范围**： 枚举值： - 1：紧急 - 2：重要 - 3：次要 - 4：提示 **默认取值**： 不涉及 </value>
+        /// <value>**参数解释**： 告警历史的告警级别，值为1,2,3,4。 **约束限制**： 不涉及 **取值范围**： 枚举值 - 1：紧急 - 2：重要 - 3：次要 - 4：提示 **默认取值**： 不涉及 </value>
         [JsonConverter(typeof(EnumClassConverter<AlarmLevelEnum>))]
         public class AlarmLevelEnum
         {
@@ -271,68 +271,68 @@ namespace HuaweiCloud.SDK.Ces.V1.Model
 
 
         /// <summary>
-        /// **参数解释**： 当前资源所在分组信息 **约束限制**： 不涉及。 **取值范围**： 以rg开头，后跟22位由字母或数字组成的字符串，字符长度为24 **默认取值**： 不涉及 
+        /// **参数解释**： 当前资源所在分组信息。 **约束限制**： 不涉及 **取值范围**： 以rg开头，后跟22位由字母或数字组成的字符串，字符长度为24。 **默认取值**： 不涉及 
         /// </summary>
         [SDKProperty("group_id", IsQuery = true)]
         [JsonProperty("group_id", NullValueHandling = NullValueHandling.Ignore)]
         public string GroupId { get; set; }
 
         /// <summary>
-        /// **参数解释**： 告警规则ID **约束限制**： 不涉及 **取值范围**： 以al开头，后跟22位由字母或数字组成的字符串，字符长度为24 **默认取值**： 不涉及 
+        /// **参数解释**： 告警规则ID，通过[[查询告警规则列表（推荐）](https://support.huaweicloud.com/api-ces/ListAlarmRules.html)](tag:hc)[[查询告警规则列表（推荐）](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListAlarmRules.html)](tag:hk)[[查询告警规则列表（推荐）](https://support.huaweicloud.com/eu/api-ces/ListAlarmRules.html)](tag:hws_eu)[[查询告警规则列表（推荐）](ListAlarmRules.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取告警规则ID。 **约束限制**： 不涉及 **取值范围**： 以al开头，后跟22位由字母或数字组成的字符串，字符长度为24。 **默认取值**： 不涉及 
         /// </summary>
         [SDKProperty("alarm_id", IsQuery = true)]
         [JsonProperty("alarm_id", NullValueHandling = NullValueHandling.Ignore)]
         public string AlarmId { get; set; }
 
         /// <summary>
-        /// **参数解释**： 告警规则名称 **约束限制**： 不涉及 **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度[1, 128]个字符 **默认取值**： 不涉及 
+        /// **参数解释**： 告警规则名称。 **约束限制**： 不涉及 **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度为1~128个字符。 **默认取值**： 不涉及 
         /// </summary>
         [SDKProperty("alarm_name", IsQuery = true)]
         [JsonProperty("alarm_name", NullValueHandling = NullValueHandling.Ignore)]
         public string AlarmName { get; set; }
 
         /// <summary>
-        /// **参数解释**： 告警状态。 **约束限制**： 不涉及 **取值范围**： 枚举值： - ok：正常 - alarm：告警 - insufficient_data：数据不足 - invalid：已失效 **默认取值**： 不涉及 
+        /// **参数解释**： 告警状态。 **约束限制**： 不涉及 **取值范围**： 枚举值 - ok：正常 - alarm：告警 - insufficient_data：数据不足 - invalid：已失效 **默认取值**： 不涉及 
         /// </summary>
         [SDKProperty("alarm_status", IsQuery = true)]
         [JsonProperty("alarm_status", NullValueHandling = NullValueHandling.Ignore)]
         public AlarmStatusEnum AlarmStatus { get; set; }
         /// <summary>
-        /// **参数解释**： 告警历史的告警级别，值为1,2,3,4 **约束限制**： 不涉及 **取值范围**： 枚举值： - 1：紧急 - 2：重要 - 3：次要 - 4：提示 **默认取值**： 不涉及 
+        /// **参数解释**： 告警历史的告警级别，值为1,2,3,4。 **约束限制**： 不涉及 **取值范围**： 枚举值 - 1：紧急 - 2：重要 - 3：次要 - 4：提示 **默认取值**： 不涉及 
         /// </summary>
         [SDKProperty("alarm_level", IsQuery = true)]
         [JsonProperty("alarm_level", NullValueHandling = NullValueHandling.Ignore)]
         public AlarmLevelEnum AlarmLevel { get; set; }
         /// <summary>
-        /// **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **约束限制**： 不涉及 **取值范围**： 格式为service.item；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在 3 到 32个字符之间 **默认取值**： 不涉及 
+        /// **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **约束限制**： 不涉及 **取值范围**： 格式为service.item，如SYS.ECS（弹性云服务器）；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在3到32个字符之间。 **默认取值**： 不涉及 
         /// </summary>
         [SDKProperty("namespace", IsQuery = true)]
         [JsonProperty("namespace", NullValueHandling = NullValueHandling.Ignore)]
         public string Namespace { get; set; }
 
         /// <summary>
-        /// **参数解释**： 通过时间筛选traces的起始时间(包括传入时间)，为timestamp **约束限制**： 不涉及 **取值范围**： 长度为[1,13]个字符 **默认取值**： 不涉及 
+        /// **参数解释**： 通过时间筛选traces的起始时间(包括传入时间)，为timestamp。 **约束限制**： 不涉及 **取值范围**： 长度为1~13个字符。 **默认取值**： 不涉及 
         /// </summary>
         [SDKProperty("from", IsQuery = true)]
         [JsonProperty("from", NullValueHandling = NullValueHandling.Ignore)]
         public string From { get; set; }
 
         /// <summary>
-        /// **参数解释**： 通过时间筛选traces的终止时间(包括传入时间)，为timestamp **约束限制**： 不涉及 **取值范围**： 长度为[1,13]个字符 **默认取值**： 不涉及 
+        /// **参数解释**： 通过时间筛选traces的终止时间(包括传入时间)，为timestamp。 **约束限制**： 不涉及 **取值范围**： 长度为1~13个字符。 **默认取值**： 不涉及 
         /// </summary>
         [SDKProperty("to", IsQuery = true)]
         [JsonProperty("to", NullValueHandling = NullValueHandling.Ignore)]
         public string To { get; set; }
 
         /// <summary>
-        /// **参数解释**： 分页查询时查询的起始位置，表示从第几条数据开始 **约束限制**： 不涉及。 **取值范围**： 大于等于0的整数 **默认取值**： 0 
+        /// **参数解释**： 分页查询时查询的起始位置，表示从第几条数据开始。 **约束限制**： 不涉及 **取值范围**： 大于等于0的整数。 **默认取值**： 0 
         /// </summary>
         [SDKProperty("start", IsQuery = true)]
         [JsonProperty("start", NullValueHandling = NullValueHandling.Ignore)]
         public string Start { get; set; }
 
         /// <summary>
-        /// **参数解释**： 本次查询的最大条目数 **约束限制**： 不涉及。 **取值范围**： 取值范围[1,100] **默认取值**： 100 
+        /// **参数解释**： 本次查询的最大条目数。 **约束限制**： 不涉及 **取值范围**： 取值范围1~100。 **默认取值**： 100 
         /// </summary>
         [SDKProperty("limit", IsQuery = true)]
         [JsonProperty("limit", NullValueHandling = NullValueHandling.Ignore)]

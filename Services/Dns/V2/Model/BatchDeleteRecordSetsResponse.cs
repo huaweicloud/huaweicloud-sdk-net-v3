@@ -17,7 +17,13 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
     {
 
         /// <summary>
-        /// **参数解释：** 记录集列表信息。 **取值范围：** 不涉及。
+        /// 
+        /// </summary>
+        [JsonProperty("links", NullValueHandling = NullValueHandling.Ignore)]
+        public Link Links { get; set; }
+
+        /// <summary>
+        /// **参数解释：** 记录集列表信息。 该字段为数组，每个元素包含记录集ID、名称、类型、TTL及解析记录值列表等字段。
         /// </summary>
         [JsonProperty("recordsets", NullValueHandling = NullValueHandling.Ignore)]
         public List<RecordsetData> Recordsets { get; set; }
@@ -37,6 +43,7 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
         {
             var sb = new StringBuilder();
             sb.Append("class BatchDeleteRecordSetsResponse {\n");
+            sb.Append("  links: ").Append(Links).Append("\n");
             sb.Append("  recordsets: ").Append(Recordsets).Append("\n");
             sb.Append("  metadata: ").Append(Metadata).Append("\n");
             sb.Append("}\n");
@@ -57,6 +64,7 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
         public bool Equals(BatchDeleteRecordSetsResponse input)
         {
             if (input == null) return false;
+            if (this.Links != input.Links || (this.Links != null && !this.Links.Equals(input.Links))) return false;
             if (this.Recordsets != input.Recordsets || (this.Recordsets != null && input.Recordsets != null && !this.Recordsets.SequenceEqual(input.Recordsets))) return false;
             if (this.Metadata != input.Metadata || (this.Metadata != null && !this.Metadata.Equals(input.Metadata))) return false;
 
@@ -71,6 +79,7 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
             unchecked // Overflow is fine, just wrap
             {
                 var hashCode = 41;
+                if (this.Links != null) hashCode = hashCode * 59 + this.Links.GetHashCode();
                 if (this.Recordsets != null) hashCode = hashCode * 59 + this.Recordsets.GetHashCode();
                 if (this.Metadata != null) hashCode = hashCode * 59 + this.Metadata.GetHashCode();
                 return hashCode;

@@ -40,6 +40,12 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         [JsonProperty("items", NullValueHandling = NullValueHandling.Ignore)]
         public List<EventModel> Items { get; set; }
 
+        /// <summary>
+        /// **参数解释**：总事件条数。 **取值范围**：不涉及。
+        /// </summary>
+        [JsonProperty("total", NullValueHandling = NullValueHandling.Ignore)]
+        public int? Total { get; set; }
+
 
 
         /// <summary>
@@ -53,6 +59,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  kind: ").Append(Kind).Append("\n");
             sb.Append("  metadata: ").Append(Metadata).Append("\n");
             sb.Append("  items: ").Append(Items).Append("\n");
+            sb.Append("  total: ").Append(Total).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -75,6 +82,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.Kind != input.Kind || (this.Kind != null && !this.Kind.Equals(input.Kind))) return false;
             if (this.Metadata != input.Metadata || (this.Metadata != null && !this.Metadata.Equals(input.Metadata))) return false;
             if (this.Items != input.Items || (this.Items != null && input.Items != null && !this.Items.SequenceEqual(input.Items))) return false;
+            if (this.Total != input.Total || (this.Total != null && !this.Total.Equals(input.Total))) return false;
 
             return true;
         }
@@ -91,6 +99,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.Kind != null) hashCode = hashCode * 59 + this.Kind.GetHashCode();
                 if (this.Metadata != null) hashCode = hashCode * 59 + this.Metadata.GetHashCode();
                 if (this.Items != null) hashCode = hashCode * 59 + this.Items.GetHashCode();
+                if (this.Total != null) hashCode = hashCode * 59 + this.Total.GetHashCode();
                 return hashCode;
             }
         }

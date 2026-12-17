@@ -24,7 +24,7 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
         public string ResourceType { get; set; }
 
         /// <summary>
-        /// 资源ID。
+        /// **参数解释：** 资源ID。 获取方式：通过查询对应资源类型的列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         /// </summary>
         [SDKProperty("resource_id", IsPath = true)]
         [JsonProperty("resource_id", NullValueHandling = NullValueHandling.Ignore)]

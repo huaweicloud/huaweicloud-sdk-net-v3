@@ -11,7 +11,7 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Dns.V2.Model
 {
     /// <summary>
-    /// 
+    /// **参数解释：** 解析器访问日志关联或解关联VPC请求，包含待关联或解关联的VPC信息。 **约束限制：** 不涉及。
     /// </summary>
     public class AssociateResolverQueryLogConfigRequestBody 
     {

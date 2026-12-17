@@ -47,7 +47,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public string DeployType { get; set; }
 
         /// <summary>
-        /// **参数解释：** 服务当前状态。 **取值范围：** - DEPLOYING：部署中 。 - FAILED：失败 。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中 。 - STOPPING：停止中 。 - CONCERNING：告警 。 - UPGRADING：升级中 。 - ERROR：异常 。 - INIT：待部署。
+        /// **参数解释：** 服务当前状态。 **取值范围：** - INIT：待部署。 - CREATING：创建中 。 - QUEUE：排队中 。 - DEPLOYING：部署中 。 - FAILED：失败 。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中 。 - STOPPING：停止中 。 - CONCERNING：告警 。 - UPGRADING：升级中 。 - ERROR：异常 。
         /// </summary>
         [JsonProperty("status", NullValueHandling = NullValueHandling.Ignore)]
         public string Status { get; set; }
@@ -98,13 +98,13 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         /// **参数解释：** 创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字，如1609459200000。
         /// </summary>
         [JsonProperty("create_at", NullValueHandling = NullValueHandling.Ignore)]
-        public string CreateAt { get; set; }
+        public long? CreateAt { get; set; }
 
         /// <summary>
         /// **参数解释：** 更新时间，根据更新时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字，如1609459200000。
         /// </summary>
         [JsonProperty("update_at", NullValueHandling = NullValueHandling.Ignore)]
-        public string UpdateAt { get; set; }
+        public long? UpdateAt { get; set; }
 
         /// <summary>
         /// **参数解释：** 模型类型。 **取值范围：** - TEXT_GENERATION：文本生成 - IMAGE_UNDERSTANDING：图像理解 - VIDEO_GENERATION：视频生成 - IMAGE_GENERATION：图像生成 - RERANK：重排序 - VECTOR_MODEL：向量模型 - EMBEDDING：Embedding嵌入

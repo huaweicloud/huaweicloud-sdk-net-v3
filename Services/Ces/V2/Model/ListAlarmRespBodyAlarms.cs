@@ -16,9 +16,9 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
     public class ListAlarmRespBodyAlarms 
     {
         /// <summary>
-        /// **参数解释**： 资源层级。 **取值范围**: 枚举值。 - product：云产品。 - dimension：子维度。 
+        /// **参数解释**： 资源层级。 **取值范围**： - product：云产品。 - dimension：子维度。 
         /// </summary>
-        /// <value>**参数解释**： 资源层级。 **取值范围**: 枚举值。 - product：云产品。 - dimension：子维度。 </value>
+        /// <value>**参数解释**： 资源层级。 **取值范围**： - product：云产品。 - dimension：子维度。 </value>
         [JsonConverter(typeof(EnumClassConverter<ResourceLevelEnum>))]
         public class ResourceLevelEnum
         {
@@ -132,25 +132,25 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
 
 
         /// <summary>
-        /// **参数解释**： 告警规则id。如 al16558829757444BVVxr999 **取值范围**： 以al开头，后跟22个数字或字母。长度为24个字符。 
+        /// **参数解释**： 告警规则id。如 al260110T163723S8DUtBVrM **取值范围**： 以al开头，只能由大写字母、小写字母、数字组成，长度为24个字符。 
         /// </summary>
         [JsonProperty("alarm_id", NullValueHandling = NullValueHandling.Ignore)]
         public string AlarmId { get; set; }
 
         /// <summary>
-        /// **参数解释**： 告警规则名称。     **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度[1，128]个字符。 
+        /// **参数解释**： 告警规则名称。     **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度1到128个字符。 
         /// </summary>
         [JsonProperty("name", NullValueHandling = NullValueHandling.Ignore)]
         public string Name { get; set; }
 
         /// <summary>
-        /// **参数解释**： 告警描述。     **取值范围**： 长度为[0,256]个字符。 
+        /// **参数解释**： 告警规则描述信息。     **取值范围**： 长度为0到256个字符。 
         /// </summary>
         [JsonProperty("description", NullValueHandling = NullValueHandling.Ignore)]
         public string Description { get; set; }
 
         /// <summary>
-        /// **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。    **取值范围**： 格式为service.item；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度为[0,32]个字符。 
+        /// **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。    **取值范围**： 格式为service.item，如SYS.ECS（弹性云服务器）；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度为0到32个字符。 
         /// </summary>
         [JsonProperty("namespace", NullValueHandling = NullValueHandling.Ignore)]
         public string Namespace { get; set; }
@@ -174,10 +174,28 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
         public AlarmTypeResp? Type { get; set; }
 
         /// <summary>
+        /// 
+        /// </summary>
+        [JsonProperty("rule_type", NullValueHandling = NullValueHandling.Ignore)]
+        public RuleTypeResp? RuleType { get; set; }
+
+        /// <summary>
         /// **参数解释**： 是否开启告警规则。 **取值范围**： 布尔值。 - true:开启。 - false:关闭。 
         /// </summary>
         [JsonProperty("enabled", NullValueHandling = NullValueHandling.Ignore)]
         public bool? Enabled { get; set; }
+
+        /// <summary>
+        /// **参数解释**： 指标无数据上报时无数据处理方法，是否忽略数据不足状态的告警（废弃字段，请使用新参数no_data_processing_mode）。 **取值范围**： - true：忽略，不产生无数据告警。 - false：不忽略，产生无数据告警。 
+        /// </summary>
+        [JsonProperty("ignore_insufficient_data", NullValueHandling = NullValueHandling.Ignore)]
+        public bool? IgnoreInsufficientData { get; set; }
+
+        /// <summary>
+        /// 
+        /// </summary>
+        [JsonProperty("no_data_processing_mode", NullValueHandling = NullValueHandling.Ignore)]
+        public NoDataProcessingMode? NoDataProcessingMode { get; set; }
 
         /// <summary>
         /// **参数解释**： 是否开启告警通知。     **取值范围**： 布尔值。 - true:开启。 - false:关闭。 
@@ -186,63 +204,75 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
         public bool? NotificationEnabled { get; set; }
 
         /// <summary>
-        /// **参数解释**： 触发告警时，通知组/主题订阅的信息。 
+        /// **参数解释**： 触发告警时，联系组/主题订阅的信息。 
         /// </summary>
         [JsonProperty("alarm_notifications", NullValueHandling = NullValueHandling.Ignore)]
         public List<NotificationResp> AlarmNotifications { get; set; }
 
         /// <summary>
-        /// **参数解释**： 告警恢复时，通知组/主题订阅的信息。 
+        /// **参数解释**： 告警恢复时，联系组/主题订阅的信息。 
         /// </summary>
         [JsonProperty("ok_notifications", NullValueHandling = NullValueHandling.Ignore)]
         public List<NotificationResp> OkNotifications { get; set; }
 
         /// <summary>
-        /// **参数解释**： 告警通知开启时间。如 00:00    **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。 
+        /// **参数解释**： 告警通知开启时间，如：00:00。 **取值范围**： 只能包含数字、“:”，长度为1到64个字符。 
         /// </summary>
         [JsonProperty("notification_begin_time", NullValueHandling = NullValueHandling.Ignore)]
         public string NotificationBeginTime { get; set; }
 
         /// <summary>
-        /// **参数解释**： 告警通知关闭时间。如 08:00   **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。 
+        /// **参数解释**： 告警通知关闭时间。如 08:00   **取值范围**： 只能包含数字、“:”，长度为1到64个字符。 
         /// </summary>
         [JsonProperty("notification_end_time", NullValueHandling = NullValueHandling.Ignore)]
         public string NotificationEndTime { get; set; }
 
         /// <summary>
-        /// **参数解释**： 时区，形如：\&quot;GMT-08:00\&quot;、\&quot;GMT+08:00\&quot;、\&quot;GMT+0:00\&quot;。    **取值范围**： 长度为[1,16]个字符。 
+        /// **参数解释**： 时区，形如：\&quot;GMT-08:00\&quot;、\&quot;GMT+08:00\&quot;、\&quot;GMT+0:00\&quot;。    **取值范围**： 长度为1到16个字符。 
         /// </summary>
         [JsonProperty("effective_timezone", NullValueHandling = NullValueHandling.Ignore)]
         public string EffectiveTimezone { get; set; }
 
         /// <summary>
-        /// **参数解释**： 企业项目ID。     **取值范围**： 只能包含小写字母、数字、“-”。0 代表默认企业项目ID 
+        /// **参数解释**： 企业项目ID。如何查询企业项目ID，请参考[[获取企业项目ID](https://support.huaweicloud.com/api-ces/ces_03_0061.html)](tag:hc)[[获取企业项目ID](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0061.html)](tag:hk)[[获取企业项目ID](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0061.html)](tag:hws_eu)[[获取企业项目ID](ces_03_0061.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。     **取值范围**： 只能包含小写字母、数字、“-”。0 代表默认企业项目ID。 
         /// </summary>
         [JsonProperty("enterprise_project_id", NullValueHandling = NullValueHandling.Ignore)]
         public string EnterpriseProjectId { get; set; }
 
         /// <summary>
-        /// **参数解释**： 告警规则关联告警模板ID     **取值范围**： 以at开头，只包含字母、数字，长度为[2,64]个字符。 
+        /// **参数解释**： 告警规则关联告警模板ID     **取值范围**： 以at开头，只包含字母、数字，长度为2到64个字符。 
         /// </summary>
         [JsonProperty("alarm_template_id", NullValueHandling = NullValueHandling.Ignore)]
         public string AlarmTemplateId { get; set; }
 
         /// <summary>
-        /// **参数解释**： 当资源层级为云产品时的云产品名称，一般由\&quot;服务命名空间,服务首层维度名称\&quot;组成，如\&quot;SYS.ECS,instance_id\&quot;。 **取值范围**: 长度为[0,128]个字符。 
+        /// **参数解释**： 一般由\&quot;服务命名空间,服务首层维度名称\&quot;组成，如\&quot;SYS.ECS,instance_id\&quot;。 **取值范围**： 长度为0到128个字符。 
         /// </summary>
         [JsonProperty("product_name", NullValueHandling = NullValueHandling.Ignore)]
         public string ProductName { get; set; }
 
         /// <summary>
-        /// **参数解释**： 资源层级。 **取值范围**: 枚举值。 - product：云产品。 - dimension：子维度。 
+        /// **参数解释**： 资源层级。 **取值范围**： - product：云产品。 - dimension：子维度。 
         /// </summary>
         [JsonProperty("resource_level", NullValueHandling = NullValueHandling.Ignore)]
         public ResourceLevelEnum ResourceLevel { get; set; }
         /// <summary>
-        /// **参数解释**： 租户标签列表 **取值范围**: 最多支持20个标签。 
+        /// **参数解释**： 租户标签列表 **取值范围**： 最多支持20个标签。 
         /// </summary>
         [JsonProperty("tags", NullValueHandling = NullValueHandling.Ignore)]
         public List<ResourceTagResp> Tags { get; set; }
+
+        /// <summary>
+        /// 
+        /// </summary>
+        [JsonProperty("composite_operator", NullValueHandling = NullValueHandling.Ignore)]
+        public CompositeOperator? CompositeOperator { get; set; }
+
+        /// <summary>
+        /// **参数解释**： 排除资源列表。 **取值范围**: 默认支持100个资源，可通过[[配额申请](https://support.huaweicloud.com/usermanual-ces/zh-cn_topic_0154940152.html)](tag:hc)[[配额申请](https://support.huaweicloud.com/intl/zh-cn/usermanual-ces/zh-cn_topic_0154940152.html)](tag:hk)[[配额申请](https://support.huaweicloud.com/eu/usermanual-ces/en-us_topic_0154940152.html)](tag:hws_eu)[《云监控服务用户指南》中“配额管理”章节](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)增加配额。 
+        /// </summary>
+        [JsonProperty("masked_resources", NullValueHandling = NullValueHandling.Ignore)]
+        public List<OpenMaskedResourceResp> MaskedResources { get; set; }
 
 
 
@@ -260,7 +290,10 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
             sb.Append("  policies: ").Append(Policies).Append("\n");
             sb.Append("  resources: ").Append(Resources).Append("\n");
             sb.Append("  type: ").Append(Type).Append("\n");
+            sb.Append("  ruleType: ").Append(RuleType).Append("\n");
             sb.Append("  enabled: ").Append(Enabled).Append("\n");
+            sb.Append("  ignoreInsufficientData: ").Append(IgnoreInsufficientData).Append("\n");
+            sb.Append("  noDataProcessingMode: ").Append(NoDataProcessingMode).Append("\n");
             sb.Append("  notificationEnabled: ").Append(NotificationEnabled).Append("\n");
             sb.Append("  alarmNotifications: ").Append(AlarmNotifications).Append("\n");
             sb.Append("  okNotifications: ").Append(OkNotifications).Append("\n");
@@ -272,6 +305,8 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
             sb.Append("  productName: ").Append(ProductName).Append("\n");
             sb.Append("  resourceLevel: ").Append(ResourceLevel).Append("\n");
             sb.Append("  tags: ").Append(Tags).Append("\n");
+            sb.Append("  compositeOperator: ").Append(CompositeOperator).Append("\n");
+            sb.Append("  maskedResources: ").Append(MaskedResources).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -297,7 +332,10 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
             if (this.Policies != input.Policies || (this.Policies != null && input.Policies != null && !this.Policies.SequenceEqual(input.Policies))) return false;
             if (this.Resources != input.Resources || (this.Resources != null && input.Resources != null && !this.Resources.SequenceEqual(input.Resources))) return false;
             if (this.Type != input.Type || (this.Type != null && !this.Type.Equals(input.Type))) return false;
+            if (this.RuleType != input.RuleType || (this.RuleType != null && !this.RuleType.Equals(input.RuleType))) return false;
             if (this.Enabled != input.Enabled || (this.Enabled != null && !this.Enabled.Equals(input.Enabled))) return false;
+            if (this.IgnoreInsufficientData != input.IgnoreInsufficientData || (this.IgnoreInsufficientData != null && !this.IgnoreInsufficientData.Equals(input.IgnoreInsufficientData))) return false;
+            if (this.NoDataProcessingMode != input.NoDataProcessingMode || (this.NoDataProcessingMode != null && !this.NoDataProcessingMode.Equals(input.NoDataProcessingMode))) return false;
             if (this.NotificationEnabled != input.NotificationEnabled || (this.NotificationEnabled != null && !this.NotificationEnabled.Equals(input.NotificationEnabled))) return false;
             if (this.AlarmNotifications != input.AlarmNotifications || (this.AlarmNotifications != null && input.AlarmNotifications != null && !this.AlarmNotifications.SequenceEqual(input.AlarmNotifications))) return false;
             if (this.OkNotifications != input.OkNotifications || (this.OkNotifications != null && input.OkNotifications != null && !this.OkNotifications.SequenceEqual(input.OkNotifications))) return false;
@@ -309,6 +347,8 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
             if (this.ProductName != input.ProductName || (this.ProductName != null && !this.ProductName.Equals(input.ProductName))) return false;
             if (this.ResourceLevel != input.ResourceLevel) return false;
             if (this.Tags != input.Tags || (this.Tags != null && input.Tags != null && !this.Tags.SequenceEqual(input.Tags))) return false;
+            if (this.CompositeOperator != input.CompositeOperator || (this.CompositeOperator != null && !this.CompositeOperator.Equals(input.CompositeOperator))) return false;
+            if (this.MaskedResources != input.MaskedResources || (this.MaskedResources != null && input.MaskedResources != null && !this.MaskedResources.SequenceEqual(input.MaskedResources))) return false;
 
             return true;
         }
@@ -328,7 +368,10 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
                 if (this.Policies != null) hashCode = hashCode * 59 + this.Policies.GetHashCode();
                 if (this.Resources != null) hashCode = hashCode * 59 + this.Resources.GetHashCode();
                 if (this.Type != null) hashCode = hashCode * 59 + this.Type.GetHashCode();
+                if (this.RuleType != null) hashCode = hashCode * 59 + this.RuleType.GetHashCode();
                 if (this.Enabled != null) hashCode = hashCode * 59 + this.Enabled.GetHashCode();
+                if (this.IgnoreInsufficientData != null) hashCode = hashCode * 59 + this.IgnoreInsufficientData.GetHashCode();
+                if (this.NoDataProcessingMode != null) hashCode = hashCode * 59 + this.NoDataProcessingMode.GetHashCode();
                 if (this.NotificationEnabled != null) hashCode = hashCode * 59 + this.NotificationEnabled.GetHashCode();
                 if (this.AlarmNotifications != null) hashCode = hashCode * 59 + this.AlarmNotifications.GetHashCode();
                 if (this.OkNotifications != null) hashCode = hashCode * 59 + this.OkNotifications.GetHashCode();
@@ -340,6 +383,8 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
                 if (this.ProductName != null) hashCode = hashCode * 59 + this.ProductName.GetHashCode();
                 hashCode = hashCode * 59 + this.ResourceLevel.GetHashCode();
                 if (this.Tags != null) hashCode = hashCode * 59 + this.Tags.GetHashCode();
+                if (this.CompositeOperator != null) hashCode = hashCode * 59 + this.CompositeOperator.GetHashCode();
+                if (this.MaskedResources != null) hashCode = hashCode * 59 + this.MaskedResources.GetHashCode();
                 return hashCode;
             }
         }

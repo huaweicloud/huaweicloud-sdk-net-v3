@@ -148,6 +148,12 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         /// </summary>
         [JsonProperty("scope", NullValueHandling = NullValueHandling.Ignore)]
         public ScopeEnum Scope { get; set; }
+        /// <summary>
+        /// **参数解释：** 工作空间ID。[获取方法请参见[查询工作空间列表](ListWorkspace.xml)。](tag:hc)未创建工作空间时默认值为\&quot;0\&quot;，存在创建并使用的工作空间，以实际取值为准。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** \&quot;0\&quot;。
+        /// </summary>
+        [JsonProperty("workspace_id", NullValueHandling = NullValueHandling.Ignore)]
+        public string WorkspaceId { get; set; }
+
 
 
         /// <summary>
@@ -160,6 +166,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  name: ").Append(Name).Append("\n");
             sb.Append("  description: ").Append(Description).Append("\n");
             sb.Append("  scope: ").Append(Scope).Append("\n");
+            sb.Append("  workspaceId: ").Append(WorkspaceId).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -181,6 +188,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.Name != input.Name || (this.Name != null && !this.Name.Equals(input.Name))) return false;
             if (this.Description != input.Description || (this.Description != null && !this.Description.Equals(input.Description))) return false;
             if (this.Scope != input.Scope) return false;
+            if (this.WorkspaceId != input.WorkspaceId || (this.WorkspaceId != null && !this.WorkspaceId.Equals(input.WorkspaceId))) return false;
 
             return true;
         }
@@ -196,6 +204,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.Name != null) hashCode = hashCode * 59 + this.Name.GetHashCode();
                 if (this.Description != null) hashCode = hashCode * 59 + this.Description.GetHashCode();
                 hashCode = hashCode * 59 + this.Scope.GetHashCode();
+                if (this.WorkspaceId != null) hashCode = hashCode * 59 + this.WorkspaceId.GetHashCode();
                 return hashCode;
             }
         }

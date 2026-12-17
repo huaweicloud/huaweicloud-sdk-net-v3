@@ -17,7 +17,7 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
     {
 
         /// <summary>
-        /// 返回查询到的解析量资源实例。
+        /// **参数解释：** 返回查询到的解析量资源实例。 该字段为数组，每个元素包含公网域名ID、公网记录集ID及VPC ID等。
         /// </summary>
         [JsonProperty("instances", NullValueHandling = NullValueHandling.Ignore)]
         public List<ResolutionInstances> Instances { get; set; }

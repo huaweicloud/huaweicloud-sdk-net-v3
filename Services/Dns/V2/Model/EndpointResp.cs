@@ -17,19 +17,19 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
     {
 
         /// <summary>
-        /// 终端节点的ID，UUID形式的一个资源标识。
+        /// **参数解释：** 终端节点的ID。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("id", NullValueHandling = NullValueHandling.Ignore)]
         public string Id { get; set; }
 
         /// <summary>
-        /// 终端节点的名称。
+        /// **参数解释：** 终端节点的名称。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("name", NullValueHandling = NullValueHandling.Ignore)]
         public string Name { get; set; }
 
         /// <summary>
-        /// 终端节点方向。 取值： inbound，表示入站终端节点。 outbound，表示出站终端节点。
+        /// **参数解释：** 终端节点方向。 **取值范围：** - inbound：表示入站终端节点。 - outbound：表示出站终端节点。
         /// </summary>
         [JsonProperty("direction", NullValueHandling = NullValueHandling.Ignore)]
         public string Direction { get; set; }
@@ -41,31 +41,31 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
         public string Status { get; set; }
 
         /// <summary>
-        /// 终端节点所属的VPC ID。
+        /// **参数解释：** 终端节点所属的VPC ID。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("vpc_id", NullValueHandling = NullValueHandling.Ignore)]
         public string VpcId { get; set; }
 
         /// <summary>
-        /// 该终端节点下的IP地址数量。
+        /// **参数解释：** 该终端节点下的IP地址数量。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("ipaddress_count", NullValueHandling = NullValueHandling.Ignore)]
         public int? IpaddressCount { get; set; }
 
         /// <summary>
-        /// 该终端节点下的转发规则数量。 仅创建出站终端节点时返回该参数。
+        /// **参数解释：** 该终端节点下的转发规则数量。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("resolver_rule_count", NullValueHandling = NullValueHandling.Ignore)]
         public int? ResolverRuleCount { get; set; }
 
         /// <summary>
-        /// 创建时间。 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS。
+        /// **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("create_time", NullValueHandling = NullValueHandling.Ignore)]
         public string CreateTime { get; set; }
 
         /// <summary>
-        /// 更新时间。 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS。
+        /// **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("update_time", NullValueHandling = NullValueHandling.Ignore)]
         public string UpdateTime { get; set; }

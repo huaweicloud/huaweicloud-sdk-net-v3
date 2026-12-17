@@ -11,7 +11,7 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Rds.V3.Model
 {
     /// <summary>
-    /// sqlserverTDE开关信息
+    /// TDE开关信息
     /// </summary>
     public class UpdateTdeStatusRequestBody 
     {

@@ -11,7 +11,7 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Dns.V2.Model
 {
     /// <summary>
-    /// 
+    /// **参数解释：** 修改域名状态请求，包含待设置的域名状态。 **约束限制：** 不涉及。
     /// </summary>
     public class UpdateZoneStatusRequestBody 
     {

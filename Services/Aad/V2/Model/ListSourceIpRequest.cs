@@ -16,7 +16,57 @@ namespace HuaweiCloud.SDK.Aad.V2.Model
     public class ListSourceIpRequest 
     {
 
+        /// <summary>
+        /// 防护区域，0-大陆，1-海外
+        /// </summary>
+        [SDKProperty("overseas_type", IsQuery = true)]
+        [JsonProperty("overseas_type", NullValueHandling = NullValueHandling.Ignore)]
+        public int? OverseasType { get; set; }
 
 
+
+        /// <summary>
+        /// Get the string
+        /// </summary>
+        public override string ToString()
+        {
+            var sb = new StringBuilder();
+            sb.Append("class ListSourceIpRequest {\n");
+            sb.Append("  overseasType: ").Append(OverseasType).Append("\n");
+            sb.Append("}\n");
+            return sb.ToString();
+        }
+
+        /// <summary>
+        /// Returns true if objects are equal
+        /// </summary>
+        public override bool Equals(object input)
+        {
+            return this.Equals(input as ListSourceIpRequest);
+        }
+
+        /// <summary>
+        /// Returns true if objects are equal
+        /// </summary>
+        public bool Equals(ListSourceIpRequest input)
+        {
+            if (input == null) return false;
+            if (this.OverseasType != input.OverseasType || (this.OverseasType != null && !this.OverseasType.Equals(input.OverseasType))) return false;
+
+            return true;
+        }
+
+        /// <summary>
+        /// Get hash code
+        /// </summary>
+        public override int GetHashCode()
+        {
+            unchecked // Overflow is fine, just wrap
+            {
+                var hashCode = 41;
+                if (this.OverseasType != null) hashCode = hashCode * 59 + this.OverseasType.GetHashCode();
+                return hashCode;
+            }
+        }
     }
 }

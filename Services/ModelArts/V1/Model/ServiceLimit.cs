@@ -29,7 +29,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public int? RequestSizeLimit { get; set; }
 
         /// <summary>
-        /// **参数解释：** 超时时间。 **约束限制：** 不涉及。 **取值范围：** 1到7200秒。 **默认取值：** 不涉及。
+        /// **参数解释：** 超时时间。 **约束限制：** 不涉及。 **取值范围：** 1到1200秒。 **默认取值：** 30秒。
         /// </summary>
         [JsonProperty("request_timeout", NullValueHandling = NullValueHandling.Ignore)]
         public int? RequestTimeout { get; set; }

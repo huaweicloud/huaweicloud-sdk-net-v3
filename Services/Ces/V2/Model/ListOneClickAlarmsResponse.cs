@@ -17,7 +17,7 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
     {
 
         /// <summary>
-        /// 一键告警列表
+        /// **参数解释**： 一键告警列表。 **约束限制**： 一键告警对象数量为1到1000。 
         /// </summary>
         [JsonProperty("one_click_alarms", NullValueHandling = NullValueHandling.Ignore)]
         public List<ListOneClickAlarmsRespOneClickAlarms> OneClickAlarms { get; set; }

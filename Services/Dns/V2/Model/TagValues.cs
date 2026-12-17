@@ -17,13 +17,13 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
     {
 
         /// <summary>
-        /// 键。最大长度128个unicode字符。 key不能为空。(搜索时不对此参数做校验)
+        /// **参数解释：** 标签键，用于资源标签的分类管理。 **取值范围：** - 长度不超过128个字符。 - 取值可以包含任意语种字母、数字、空格，以及_ . : &#x3D; + - @特殊字符。
         /// </summary>
         [JsonProperty("key", NullValueHandling = NullValueHandling.Ignore)]
         public string Key { get; set; }
 
         /// <summary>
-        /// 值列表。每个值最大长度255个unicode字符。&amp;ast;为系统保留字符。如果里面的value是以&amp;ast;开头时，表示按照&amp;ast;后面的值全模糊匹配。如果values缺失，则表示匹配任意值。value之间为或的关系。
+        /// **参数解释：** 标签值列表。 该字段为字符串数组，每个元素为一个标签值，与对应的标签键配合使用用于资源筛选。标签值长度不超过255个字符，取值可以包含任意语种字母、数字、空格，以及_ . : / &#x3D; + - @特殊字符。
         /// </summary>
         [JsonProperty("values", NullValueHandling = NullValueHandling.Ignore)]
         public List<string> Values { get; set; }

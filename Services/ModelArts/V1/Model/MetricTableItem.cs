@@ -40,6 +40,18 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         [JsonProperty("workload", NullValueHandling = NullValueHandling.Ignore)]
         public WorkloadInfo Workload { get; set; }
 
+        /// <summary>
+        /// 
+        /// </summary>
+        [JsonProperty("remainingAvailable", NullValueHandling = NullValueHandling.Ignore)]
+        public RemainingAvailable RemainingAvailable { get; set; }
+
+        /// <summary>
+        /// 
+        /// </summary>
+        [JsonProperty("parentRemainingAvailable", NullValueHandling = NullValueHandling.Ignore)]
+        public ParentRemainingAvailable ParentRemainingAvailable { get; set; }
+
 
 
         /// <summary>
@@ -53,6 +65,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  capacity: ").Append(Capacity).Append("\n");
             sb.Append("  available: ").Append(Available).Append("\n");
             sb.Append("  workload: ").Append(Workload).Append("\n");
+            sb.Append("  remainingAvailable: ").Append(RemainingAvailable).Append("\n");
+            sb.Append("  parentRemainingAvailable: ").Append(ParentRemainingAvailable).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -75,6 +89,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.Capacity != input.Capacity || (this.Capacity != null && !this.Capacity.Equals(input.Capacity))) return false;
             if (this.Available != input.Available || (this.Available != null && !this.Available.Equals(input.Available))) return false;
             if (this.Workload != input.Workload || (this.Workload != null && !this.Workload.Equals(input.Workload))) return false;
+            if (this.RemainingAvailable != input.RemainingAvailable || (this.RemainingAvailable != null && !this.RemainingAvailable.Equals(input.RemainingAvailable))) return false;
+            if (this.ParentRemainingAvailable != input.ParentRemainingAvailable || (this.ParentRemainingAvailable != null && !this.ParentRemainingAvailable.Equals(input.ParentRemainingAvailable))) return false;
 
             return true;
         }
@@ -91,6 +107,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.Capacity != null) hashCode = hashCode * 59 + this.Capacity.GetHashCode();
                 if (this.Available != null) hashCode = hashCode * 59 + this.Available.GetHashCode();
                 if (this.Workload != null) hashCode = hashCode * 59 + this.Workload.GetHashCode();
+                if (this.RemainingAvailable != null) hashCode = hashCode * 59 + this.RemainingAvailable.GetHashCode();
+                if (this.ParentRemainingAvailable != null) hashCode = hashCode * 59 + this.ParentRemainingAvailable.GetHashCode();
                 return hashCode;
             }
         }

@@ -17,13 +17,13 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
     {
 
         /// <summary>
-        /// **参数解释：** 授权请求ID。 **取值范围：** 不涉及。
+        /// **参数解释：** 授权请求ID，用于验证公网子域名授权。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("id", NullValueHandling = NullValueHandling.Ignore)]
         public string Id { get; set; }
 
         /// <summary>
-        /// **参数解释：** 待创建的子域名。 **取值范围：** 不涉及。
+        /// **参数解释：** 待创建的子域名。查询场景下返回已创建授权对应的公网域名，需为已存在的公网域名。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("zone_name", NullValueHandling = NullValueHandling.Ignore)]
         public string ZoneName { get; set; }
@@ -35,7 +35,7 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
         public RecordInfo Record { get; set; }
 
         /// <summary>
-        /// **参数解释：** 授权状态。 **取值范围：** - CREATED：已创建 - VERIFIED：已验证
+        /// **参数解释：** 授权状态。授权请求创建后为CREATED状态，完成域名验证后变为VERIFIED状态。 **取值范围：** - CREATED：已创建 - VERIFIED：已验证
         /// </summary>
         [JsonProperty("status", NullValueHandling = NullValueHandling.Ignore)]
         public string Status { get; set; }
@@ -47,13 +47,13 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
         public string SecondLevelZoneName { get; set; }
 
         /// <summary>
-        /// **参数解释：** 创建时间。 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        /// **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("created_at", NullValueHandling = NullValueHandling.Ignore)]
         public string CreatedAt { get; set; }
 
         /// <summary>
-        /// **参数解释：** 更新时间。 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        /// **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("updated_at", NullValueHandling = NullValueHandling.Ignore)]
         public string UpdatedAt { get; set; }

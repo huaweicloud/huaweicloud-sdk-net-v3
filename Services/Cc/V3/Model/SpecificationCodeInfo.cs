@@ -36,8 +36,8 @@ namespace HuaweiCloud.SDK.Cc.V3.Model
         /// <summary>
         /// 最小带宽。
         /// </summary>
-        [JsonProperty("mim_bandwidth", NullValueHandling = NullValueHandling.Ignore)]
-        public long? MimBandwidth { get; set; }
+        [JsonProperty("min_bandwidth", NullValueHandling = NullValueHandling.Ignore)]
+        public long? MinBandwidth { get; set; }
 
 
 
@@ -51,7 +51,7 @@ namespace HuaweiCloud.SDK.Cc.V3.Model
             sb.Append("  specCode: ").Append(SpecCode).Append("\n");
             sb.Append("  billingMode: ").Append(BillingMode).Append("\n");
             sb.Append("  maxBandwidth: ").Append(MaxBandwidth).Append("\n");
-            sb.Append("  mimBandwidth: ").Append(MimBandwidth).Append("\n");
+            sb.Append("  minBandwidth: ").Append(MinBandwidth).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -73,7 +73,7 @@ namespace HuaweiCloud.SDK.Cc.V3.Model
             if (this.SpecCode != input.SpecCode || (this.SpecCode != null && !this.SpecCode.Equals(input.SpecCode))) return false;
             if (this.BillingMode != input.BillingMode) return false;
             if (this.MaxBandwidth != input.MaxBandwidth || (this.MaxBandwidth != null && !this.MaxBandwidth.Equals(input.MaxBandwidth))) return false;
-            if (this.MimBandwidth != input.MimBandwidth || (this.MimBandwidth != null && !this.MimBandwidth.Equals(input.MimBandwidth))) return false;
+            if (this.MinBandwidth != input.MinBandwidth || (this.MinBandwidth != null && !this.MinBandwidth.Equals(input.MinBandwidth))) return false;
 
             return true;
         }
@@ -89,7 +89,7 @@ namespace HuaweiCloud.SDK.Cc.V3.Model
                 if (this.SpecCode != null) hashCode = hashCode * 59 + this.SpecCode.GetHashCode();
                 hashCode = hashCode * 59 + this.BillingMode.GetHashCode();
                 if (this.MaxBandwidth != null) hashCode = hashCode * 59 + this.MaxBandwidth.GetHashCode();
-                if (this.MimBandwidth != null) hashCode = hashCode * 59 + this.MimBandwidth.GetHashCode();
+                if (this.MinBandwidth != null) hashCode = hashCode * 59 + this.MinBandwidth.GetHashCode();
                 return hashCode;
             }
         }

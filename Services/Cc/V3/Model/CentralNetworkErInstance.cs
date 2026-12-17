@@ -52,6 +52,11 @@ namespace HuaweiCloud.SDK.Cc.V3.Model
         [JsonProperty("site_code", NullValueHandling = NullValueHandling.Ignore)]
         public string SiteCode { get; set; }
 
+        /// <summary>
+        /// 
+        /// </summary>
+        [JsonProperty("state", NullValueHandling = NullValueHandling.Ignore)]
+        public CentralNetworkErInstanceStateEnum State { get; set; }
 
 
         /// <summary>
@@ -67,6 +72,7 @@ namespace HuaweiCloud.SDK.Cc.V3.Model
             sb.Append("  regionId: ").Append(RegionId).Append("\n");
             sb.Append("  asn: ").Append(Asn).Append("\n");
             sb.Append("  siteCode: ").Append(SiteCode).Append("\n");
+            sb.Append("  state: ").Append(State).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -91,6 +97,7 @@ namespace HuaweiCloud.SDK.Cc.V3.Model
             if (this.RegionId != input.RegionId || (this.RegionId != null && !this.RegionId.Equals(input.RegionId))) return false;
             if (this.Asn != input.Asn || (this.Asn != null && !this.Asn.Equals(input.Asn))) return false;
             if (this.SiteCode != input.SiteCode || (this.SiteCode != null && !this.SiteCode.Equals(input.SiteCode))) return false;
+            if (this.State != input.State) return false;
 
             return true;
         }
@@ -109,6 +116,7 @@ namespace HuaweiCloud.SDK.Cc.V3.Model
                 if (this.RegionId != null) hashCode = hashCode * 59 + this.RegionId.GetHashCode();
                 if (this.Asn != null) hashCode = hashCode * 59 + this.Asn.GetHashCode();
                 if (this.SiteCode != null) hashCode = hashCode * 59 + this.SiteCode.GetHashCode();
+                hashCode = hashCode * 59 + this.State.GetHashCode();
                 return hashCode;
             }
         }

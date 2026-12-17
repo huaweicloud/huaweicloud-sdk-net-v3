@@ -22,6 +22,12 @@ namespace HuaweiCloud.SDK.Rds.V3.Model
         [JsonProperty("default_backup_method", NullValueHandling = NullValueHandling.Ignore)]
         public string DefaultBackupMethod { get; set; }
 
+        /// <summary>
+        /// 是否启用备机备份 - true：启用备机备份。 - false：不启用备机备份。
+        /// </summary>
+        [JsonProperty("enable_standby_backup", NullValueHandling = NullValueHandling.Ignore)]
+        public bool? EnableStandbyBackup { get; set; }
+
 
 
         /// <summary>
@@ -32,6 +38,7 @@ namespace HuaweiCloud.SDK.Rds.V3.Model
             var sb = new StringBuilder();
             sb.Append("class SetConfigurationRequestBody {\n");
             sb.Append("  defaultBackupMethod: ").Append(DefaultBackupMethod).Append("\n");
+            sb.Append("  enableStandbyBackup: ").Append(EnableStandbyBackup).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -51,6 +58,7 @@ namespace HuaweiCloud.SDK.Rds.V3.Model
         {
             if (input == null) return false;
             if (this.DefaultBackupMethod != input.DefaultBackupMethod || (this.DefaultBackupMethod != null && !this.DefaultBackupMethod.Equals(input.DefaultBackupMethod))) return false;
+            if (this.EnableStandbyBackup != input.EnableStandbyBackup || (this.EnableStandbyBackup != null && !this.EnableStandbyBackup.Equals(input.EnableStandbyBackup))) return false;
 
             return true;
         }
@@ -64,6 +72,7 @@ namespace HuaweiCloud.SDK.Rds.V3.Model
             {
                 var hashCode = 41;
                 if (this.DefaultBackupMethod != null) hashCode = hashCode * 59 + this.DefaultBackupMethod.GetHashCode();
+                if (this.EnableStandbyBackup != null) hashCode = hashCode * 59 + this.EnableStandbyBackup.GetHashCode();
                 return hashCode;
             }
         }

@@ -17,13 +17,13 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
     {
 
         /// <summary>
-        /// **参数解释**： 资源维度名称。 **取值范围**： 以字母开头，长度为[1,32]个字符。 
+        /// **参数解释**： 资源维度名称。 **取值范围**： 以字母开头，长度为1到32个字符。 
         /// </summary>
         [JsonProperty("name", NullValueHandling = NullValueHandling.Ignore)]
         public string Name { get; set; }
 
         /// <summary>
-        /// **参数解释**： 资源维度值。 **取值范围**： 长度为[0,256]个字符。 
+        /// **参数解释**： 资源维度值。为空时代表全部资源。 **取值范围**： 长度为0到256个字符。 
         /// </summary>
         [JsonProperty("value", NullValueHandling = NullValueHandling.Ignore)]
         public string Value { get; set; }

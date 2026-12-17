@@ -314,6 +314,30 @@ namespace HuaweiCloud.SDK.Rds.V3
         }
         
         /// <summary>
+        /// 批量小版本升级
+        ///
+        /// 批量升级实例的小版本。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<BatchUpgradeInstancesResponse> BatchUpgradeInstancesAsync(BatchUpgradeInstancesRequest batchUpgradeInstancesRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/instances/batch-upgrade", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", batchUpgradeInstancesRequest);
+            var response = await DoHttpRequestAsync("POST", request);
+            return JsonUtils.DeSerialize<BatchUpgradeInstancesResponse>(response);
+        }
+
+        public AsyncInvoker<BatchUpgradeInstancesResponse> BatchUpgradeInstancesAsyncInvoker(BatchUpgradeInstancesRequest batchUpgradeInstancesRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/instances/batch-upgrade", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", batchUpgradeInstancesRequest);
+            return new AsyncInvoker<BatchUpgradeInstancesResponse>(this, "POST", request, JsonUtils.DeSerialize<BatchUpgradeInstancesResponse>);
+        }
+        
+        /// <summary>
         /// 切换实例备份方式（PostgreSQL）
         ///
         /// 备份管理通用配置接口，目前支持切换备份方式
@@ -4827,9 +4851,9 @@ namespace HuaweiCloud.SDK.Rds.V3
         }
         
         /// <summary>
-        /// 根据实例id查询sqlserver TDE状态
+        /// 根据实例id查询TDE状态
         ///
-        /// 根据实例id查询sqlserver TDE状态
+        /// 根据实例id查询TDE状态
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -5655,9 +5679,9 @@ namespace HuaweiCloud.SDK.Rds.V3
         }
         
         /// <summary>
-        /// sqlserverTDE开关
+        /// TDE开关
         ///
-        /// sqlserverTDE开关。
+        /// TDE开关。
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>

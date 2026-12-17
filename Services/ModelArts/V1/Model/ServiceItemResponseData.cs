@@ -35,7 +35,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public string Status { get; set; }
 
         /// <summary>
-        /// **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。
+        /// **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。
         /// </summary>
         [JsonProperty("version", NullValueHandling = NullValueHandling.Ignore)]
         public string Version { get; set; }
@@ -118,6 +118,30 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         [JsonProperty("frozen_infos", NullValueHandling = NullValueHandling.Ignore)]
         public List<FrozenInfo> FrozenInfos { get; set; }
 
+        /// <summary>
+        /// **参数解释：** 部署总数 **取值范围：** 不涉及。
+        /// </summary>
+        [JsonProperty("deployment_count", NullValueHandling = NullValueHandling.Ignore)]
+        public int? DeploymentCount { get; set; }
+
+        /// <summary>
+        /// 
+        /// </summary>
+        [JsonProperty("resources", NullValueHandling = NullValueHandling.Ignore)]
+        public ResourceSummary Resources { get; set; }
+
+        /// <summary>
+        /// **参数解释：** 资源用量明细。
+        /// </summary>
+        [JsonProperty("resource_details", NullValueHandling = NullValueHandling.Ignore)]
+        public List<ResourceUsageDetail> ResourceDetails { get; set; }
+
+        /// <summary>
+        /// **参数解释：** 按部署状态统计数量。
+        /// </summary>
+        [JsonProperty("deployment_status_count", NullValueHandling = NullValueHandling.Ignore)]
+        public List<DeploymentStatusCount> DeploymentStatusCount { get; set; }
+
 
 
         /// <summary>
@@ -144,6 +168,10 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  tags: ").Append(Tags).Append("\n");
             sb.Append("  schedule: ").Append(Schedule).Append("\n");
             sb.Append("  frozenInfos: ").Append(FrozenInfos).Append("\n");
+            sb.Append("  deploymentCount: ").Append(DeploymentCount).Append("\n");
+            sb.Append("  resources: ").Append(Resources).Append("\n");
+            sb.Append("  resourceDetails: ").Append(ResourceDetails).Append("\n");
+            sb.Append("  deploymentStatusCount: ").Append(DeploymentStatusCount).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -179,6 +207,10 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.Tags != input.Tags || (this.Tags != null && input.Tags != null && !this.Tags.SequenceEqual(input.Tags))) return false;
             if (this.Schedule != input.Schedule || (this.Schedule != null && input.Schedule != null && !this.Schedule.SequenceEqual(input.Schedule))) return false;
             if (this.FrozenInfos != input.FrozenInfos || (this.FrozenInfos != null && input.FrozenInfos != null && !this.FrozenInfos.SequenceEqual(input.FrozenInfos))) return false;
+            if (this.DeploymentCount != input.DeploymentCount || (this.DeploymentCount != null && !this.DeploymentCount.Equals(input.DeploymentCount))) return false;
+            if (this.Resources != input.Resources || (this.Resources != null && !this.Resources.Equals(input.Resources))) return false;
+            if (this.ResourceDetails != input.ResourceDetails || (this.ResourceDetails != null && input.ResourceDetails != null && !this.ResourceDetails.SequenceEqual(input.ResourceDetails))) return false;
+            if (this.DeploymentStatusCount != input.DeploymentStatusCount || (this.DeploymentStatusCount != null && input.DeploymentStatusCount != null && !this.DeploymentStatusCount.SequenceEqual(input.DeploymentStatusCount))) return false;
 
             return true;
         }
@@ -208,6 +240,10 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.Tags != null) hashCode = hashCode * 59 + this.Tags.GetHashCode();
                 if (this.Schedule != null) hashCode = hashCode * 59 + this.Schedule.GetHashCode();
                 if (this.FrozenInfos != null) hashCode = hashCode * 59 + this.FrozenInfos.GetHashCode();
+                if (this.DeploymentCount != null) hashCode = hashCode * 59 + this.DeploymentCount.GetHashCode();
+                if (this.Resources != null) hashCode = hashCode * 59 + this.Resources.GetHashCode();
+                if (this.ResourceDetails != null) hashCode = hashCode * 59 + this.ResourceDetails.GetHashCode();
+                if (this.DeploymentStatusCount != null) hashCode = hashCode * 59 + this.DeploymentStatusCount.GetHashCode();
                 return hashCode;
             }
         }

@@ -11,14 +11,14 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Ces.V2.Model
 {
     /// <summary>
-    /// **参数解释** 监控视图的阈值辅助线配置 
+    /// **参数解释**： 监控视图的阈值辅助线配置。 
     /// </summary>
     public class ThresholdInfoResp 
     {
         /// <summary>
-        /// **参数解释** 监控视图辅助线的颜色        **取值范围** - \&quot;#B50E65\&quot;:紫色 - \&quot;#F23030\&quot;:红色 - \&quot;#FF8800\&quot;:橙色 - \&quot;#F2E70C\&quot;:黄色 
+        /// **参数解释**： 监控视图辅助线的颜色。 **取值范围**： - #B50E65：紫色 - #F23030：红色 - #FF8800：橙色 - #F2E70C：黄色 
         /// </summary>
-        /// <value>**参数解释** 监控视图辅助线的颜色        **取值范围** - \&quot;#B50E65\&quot;:紫色 - \&quot;#F23030\&quot;:红色 - \&quot;#FF8800\&quot;:橙色 - \&quot;#F2E70C\&quot;:黄色 </value>
+        /// <value>**参数解释**： 监控视图辅助线的颜色。 **取值范围**： - #B50E65：紫色 - #F23030：红色 - #FF8800：橙色 - #F2E70C：黄色 </value>
         [JsonConverter(typeof(EnumClassConverter<ThresholdColorEnum>))]
         public class ThresholdColorEnum
         {
@@ -144,13 +144,13 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
 
 
         /// <summary>
-        /// **参数解释** 监控视图辅助线的阈值 **取值范围** 最小值为0，最大值为2147483647 
+        /// **参数解释**： 监控视图辅助线的阈值。 **取值范围**： 最小值为0，最大值为2147483647。 
         /// </summary>
         [JsonProperty("threshold", NullValueHandling = NullValueHandling.Ignore)]
         public decimal? Threshold { get; set; }
 
         /// <summary>
-        /// **参数解释** 监控视图辅助线的颜色        **取值范围** - \&quot;#B50E65\&quot;:紫色 - \&quot;#F23030\&quot;:红色 - \&quot;#FF8800\&quot;:橙色 - \&quot;#F2E70C\&quot;:黄色 
+        /// **参数解释**： 监控视图辅助线的颜色。 **取值范围**： - #B50E65：紫色 - #F23030：红色 - #FF8800：橙色 - #F2E70C：黄色 
         /// </summary>
         [JsonProperty("threshold_color", NullValueHandling = NullValueHandling.Ignore)]
         public ThresholdColorEnum ThresholdColor { get; set; }

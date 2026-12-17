@@ -17,25 +17,25 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
     {
 
         /// <summary>
-        /// 资源ID
+        /// **参数解释：** 资源ID。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("resource_id", NullValueHandling = NullValueHandling.Ignore)]
         public string ResourceId { get; set; }
 
         /// <summary>
-        /// 资源详情。资源对象，用于扩展，默认为空。
+        /// **参数解释：** 资源详情。资源对象，用于扩展，默认为空。
         /// </summary>
         [JsonProperty("resource_detail", NullValueHandling = NullValueHandling.Ignore)]
         public Object ResourceDetail { get; set; }
 
         /// <summary>
-        /// 标签列表，没有标签默认为空数组。
+        /// **参数解释：** 标签列表。没有标签默认为空数组。 该字段为数组，每个元素包含标签键和标签值。
         /// </summary>
         [JsonProperty("tags", NullValueHandling = NullValueHandling.Ignore)]
         public List<Tag> Tags { get; set; }
 
         /// <summary>
-        /// 资源名称，没有默认为空字符串
+        /// **参数解释：** 资源名称。没有默认为空字符串。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("resource_name", NullValueHandling = NullValueHandling.Ignore)]
         public string ResourceName { get; set; }

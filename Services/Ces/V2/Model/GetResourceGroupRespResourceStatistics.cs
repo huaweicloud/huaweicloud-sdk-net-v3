@@ -11,31 +11,31 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Ces.V2.Model
 {
     /// <summary>
-    /// 资源数量统计信息
+    /// **参数解释**： 资源数量统计信息。 
     /// </summary>
     public class GetResourceGroupRespResourceStatistics 
     {
 
         /// <summary>
-        /// **参数解释** 告警中的资源数。 **取值范围** 0-9999999 
+        /// **参数解释**： 该资源分组中指标告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999 
         /// </summary>
         [JsonProperty("unhealthy", NullValueHandling = NullValueHandling.Ignore)]
         public int? Unhealthy { get; set; }
 
         /// <summary>
-        /// **参数解释** 资源总数。 **取值范围** 0-9999999 
+        /// **参数解释**： 资源总数。 **取值范围**： 0-9999999 
         /// </summary>
         [JsonProperty("total", NullValueHandling = NullValueHandling.Ignore)]
         public int? Total { get; set; }
 
         /// <summary>
-        /// **参数解释** 已触发的资源数。 **取值范围** 0-9999999 
+        /// **参数解释**： 该资源分组中事件告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999 
         /// </summary>
         [JsonProperty("event_unhealthy", NullValueHandling = NullValueHandling.Ignore)]
         public int? EventUnhealthy { get; set; }
 
         /// <summary>
-        /// **参数解释** 资源类型数。 **取值范围** 0-9999999 
+        /// **参数解释**： 资源类型数。 **取值范围**： 0-9999999 
         /// </summary>
         [JsonProperty("namespaces", NullValueHandling = NullValueHandling.Ignore)]
         public int? Namespaces { get; set; }

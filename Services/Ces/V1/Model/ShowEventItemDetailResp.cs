@@ -16,9 +16,9 @@ namespace HuaweiCloud.SDK.Ces.V1.Model
     public class ShowEventItemDetailResp 
     {
         /// <summary>
-        /// **参数解释**： 事件状态。 **取值范围**： 枚举类型：normal\\warning\\incident。 - normal: 正常 - warning: 警告 - incident: 故障 
+        /// **参数解释**： 事件状态。 **取值范围**： - normal: 正常 - warning: 警告 - incident: 故障 
         /// </summary>
-        /// <value>**参数解释**： 事件状态。 **取值范围**： 枚举类型：normal\\warning\\incident。 - normal: 正常 - warning: 警告 - incident: 故障 </value>
+        /// <value>**参数解释**： 事件状态。 **取值范围**： - normal: 正常 - warning: 警告 - incident: 故障 </value>
         [JsonConverter(typeof(EnumClassConverter<EventStateEnum>))]
         public class EventStateEnum
         {
@@ -137,9 +137,9 @@ namespace HuaweiCloud.SDK.Ces.V1.Model
         }
 
         /// <summary>
-        /// **参数解释**： 事件级别。 **取值范围**： 枚举类型：Critical, Major, Minor, Info。 - Critical: 紧急 - Major: 重要 - Minor: 次要 - Info: 提示 
+        /// **参数解释**： 事件级别。 **取值范围**： - Critical: 紧急 - Major: 重要 - Minor: 次要 - Info: 提示 
         /// </summary>
-        /// <value>**参数解释**： 事件级别。 **取值范围**： 枚举类型：Critical, Major, Minor, Info。 - Critical: 紧急 - Major: 重要 - Minor: 次要 - Info: 提示 </value>
+        /// <value>**参数解释**： 事件级别。 **取值范围**： - Critical: 紧急 - Major: 重要 - Minor: 次要 - Info: 提示 </value>
         [JsonConverter(typeof(EnumClassConverter<EventLevelEnum>))]
         public class EventLevelEnum
         {
@@ -264,9 +264,9 @@ namespace HuaweiCloud.SDK.Ces.V1.Model
         }
 
         /// <summary>
-        /// **参数解释**： 事件子类。 **取值范围**： 枚举类型。 当事件类型为系统事件时，参数值为SUB_EVENT.OPS或SUB_EVENT.PLAN。 当事件类型为自定义事件时，参数值为SUB_EVENT.CUSTOM。 - SUB_EVENT.OPS：运维事件。 - SUB_EVENT.PLAN：计划事件。 - SUB_EVENT.CUSTOM：自定义事件。 
+        /// **参数解释**： 事件子类。 **取值范围**： 当事件类型为系统事件时，参数值为SUB_EVENT.OPS或SUB_EVENT.PLAN。 当事件类型为自定义事件时，参数值为SUB_EVENT.CUSTOM。 - SUB_EVENT.OPS：运维事件。 - SUB_EVENT.PLAN：计划事件。 - SUB_EVENT.CUSTOM：自定义事件。 
         /// </summary>
-        /// <value>**参数解释**： 事件子类。 **取值范围**： 枚举类型。 当事件类型为系统事件时，参数值为SUB_EVENT.OPS或SUB_EVENT.PLAN。 当事件类型为自定义事件时，参数值为SUB_EVENT.CUSTOM。 - SUB_EVENT.OPS：运维事件。 - SUB_EVENT.PLAN：计划事件。 - SUB_EVENT.CUSTOM：自定义事件。 </value>
+        /// <value>**参数解释**： 事件子类。 **取值范围**： 当事件类型为系统事件时，参数值为SUB_EVENT.OPS或SUB_EVENT.PLAN。 当事件类型为自定义事件时，参数值为SUB_EVENT.CUSTOM。 - SUB_EVENT.OPS：运维事件。 - SUB_EVENT.PLAN：计划事件。 - SUB_EVENT.CUSTOM：自定义事件。 </value>
         [JsonConverter(typeof(EnumClassConverter<SubEventTypeEnum>))]
         public class SubEventTypeEnum
         {
@@ -386,7 +386,7 @@ namespace HuaweiCloud.SDK.Ces.V1.Model
 
 
         /// <summary>
-        /// **参数解释**： 事件内容。 **取值范围**： 长度为[1,4096]个字符。 
+        /// **参数解释**： 事件内容。 **取值范围**： 长度为1~4096个字符。 
         /// </summary>
         [JsonProperty("content", NullValueHandling = NullValueHandling.Ignore)]
         public string Content { get; set; }
@@ -398,41 +398,41 @@ namespace HuaweiCloud.SDK.Ces.V1.Model
         public string GroupId { get; set; }
 
         /// <summary>
-        /// **参数解释**： 资源ID。 **取值范围**： 长度为[1,128]个字符。 
+        /// **参数解释**： 资源ID。 **取值范围**： 长度为1~128个字符。 
         /// </summary>
         [JsonProperty("resource_id", NullValueHandling = NullValueHandling.Ignore)]
         public string ResourceId { get; set; }
 
         /// <summary>
-        /// **参数解释**： 资源名称。 **取值范围**： 长度为[1,128]个字符。 
+        /// **参数解释**： 资源名称。 **取值范围**： 长度为1~128个字符。 
         /// </summary>
         [JsonProperty("resource_name", NullValueHandling = NullValueHandling.Ignore)]
         public string ResourceName { get; set; }
 
         /// <summary>
-        /// **参数解释**： 事件状态。 **取值范围**： 枚举类型：normal\\warning\\incident。 - normal: 正常 - warning: 警告 - incident: 故障 
+        /// **参数解释**： 事件状态。 **取值范围**： - normal: 正常 - warning: 警告 - incident: 故障 
         /// </summary>
         [JsonProperty("event_state", NullValueHandling = NullValueHandling.Ignore)]
         public EventStateEnum EventState { get; set; }
         /// <summary>
-        /// **参数解释**： 事件级别。 **取值范围**： 枚举类型：Critical, Major, Minor, Info。 - Critical: 紧急 - Major: 重要 - Minor: 次要 - Info: 提示 
+        /// **参数解释**： 事件级别。 **取值范围**： - Critical: 紧急 - Major: 重要 - Minor: 次要 - Info: 提示 
         /// </summary>
         [JsonProperty("event_level", NullValueHandling = NullValueHandling.Ignore)]
         public EventLevelEnum EventLevel { get; set; }
         /// <summary>
-        /// **参数解释**： 事件用户。 **取值范围**： 下划线、横线、斜杠、@ 符号或点号组成，长度为[0,64]个字符。 
+        /// **参数解释**： 触发事件的用户。 **取值范围**： 下划线、横线、斜杠、@ 符号或点号组成，长度为[0,64]个字符。 
         /// </summary>
         [JsonProperty("event_user", NullValueHandling = NullValueHandling.Ignore)]
         public string EventUser { get; set; }
 
         /// <summary>
-        /// **参数解释**： 事件类型。 **取值范围**： 枚举类型：EVENT.SYS，EVENT.CUSTOM - EVENT.SYS: 系统事件。 - EVENT.CUSTOM: 自定义事件。 
+        /// **参数解释**： 事件类型。 **取值范围**： - EVENT.SYS: 系统事件。 - EVENT.CUSTOM: 自定义事件。 
         /// </summary>
         [JsonProperty("event_type", NullValueHandling = NullValueHandling.Ignore)]
         public string EventType { get; set; }
 
         /// <summary>
-        /// **参数解释**： 事件子类。 **取值范围**： 枚举类型。 当事件类型为系统事件时，参数值为SUB_EVENT.OPS或SUB_EVENT.PLAN。 当事件类型为自定义事件时，参数值为SUB_EVENT.CUSTOM。 - SUB_EVENT.OPS：运维事件。 - SUB_EVENT.PLAN：计划事件。 - SUB_EVENT.CUSTOM：自定义事件。 
+        /// **参数解释**： 事件子类。 **取值范围**： 当事件类型为系统事件时，参数值为SUB_EVENT.OPS或SUB_EVENT.PLAN。 当事件类型为自定义事件时，参数值为SUB_EVENT.CUSTOM。 - SUB_EVENT.OPS：运维事件。 - SUB_EVENT.PLAN：计划事件。 - SUB_EVENT.CUSTOM：自定义事件。 
         /// </summary>
         [JsonProperty("sub_event_type", NullValueHandling = NullValueHandling.Ignore)]
         public SubEventTypeEnum SubEventType { get; set; }

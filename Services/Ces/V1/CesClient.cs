@@ -41,7 +41,8 @@ namespace HuaweiCloud.SDK.Ces.V1
         /// <summary>
         /// 创建告警规则（V1）
         ///
-        /// 创建一条告警规则。创建告警规则V1接口只支持配置单资源单策略规则，建议使用“[创建告警规则（推荐）](CreateAlarmRules.xml)”与前端功能配套使用。
+        /// 创建一条告警规则。
+        /// 告警规则V1接口只支持配置监控范围为单个资源或只包含单个告警策略的告警规则，当告警规则中监控范围为多个资源且有多个告警策略的告警规则时，建议使用[创建告警规则（推荐）](CreateAlarmRules.xml)。
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -173,7 +174,7 @@ namespace HuaweiCloud.SDK.Ces.V1
         /// 删除告警规则
         ///
         /// 删除一条告警规则。
-        /// 告警规则V1接口只支持配置单资源单策略规则，建议使用[批量删除告警规则](BatchDeleteAlarmRules.xml)。
+        /// 告警规则V1接口只支持配置监控范围为单个资源或只包含单个告警策略的告警规则，当告警规则中监控范围为多个资源且有多个告警策略的告警规则时，建议使用[批量删除告警规则](BatchDeleteAlarmRules.xml)。
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -275,7 +276,7 @@ namespace HuaweiCloud.SDK.Ces.V1
         /// <summary>
         /// 查询自定义告警模板列表
         ///
-        /// 查询自定义告警模板列表
+        /// 查询自定义告警模板列表。
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -299,7 +300,8 @@ namespace HuaweiCloud.SDK.Ces.V1
         /// <summary>
         /// 查询告警规则列表（V1）
         ///
-        /// 查询告警规则列表，可以指定分页条件限制结果数量，可以指定排序规则。如果用本接口去查询多资源多策略的告警规则，也只能返回告警规则的某个策略，建议使用“[查询告警规则列表（推荐）](ListAlarmRules.xml)”与前端功能配套使用。
+        /// 查询告警规则列表，可以指定分页条件限制结果数量，可以指定排序规则。
+        /// 如果用本接口去查询多资源多策略的告警规则，也只能返回告警规则的某个策略，建议使用[查询告警规则列表（推荐）](ListAlarmRules.xml)。
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -424,7 +426,8 @@ namespace HuaweiCloud.SDK.Ces.V1
         /// <summary>
         /// 查询单条告警规则信息
         ///
-        /// 根据告警ID查询告警规则信息。告警规则V1接口只支持配置单资源单策略规则，建议使用“[查询告警规则列表（推荐）](ListAlarmRules.xml)”、“[查询告警规则资源列表](ListAlarmRuleResources.xml)”与前端功能配套使用。
+        /// 根据告警ID查询告警规则信息。
+        /// 告警规则V1接口只支持查询监控范围为单个资源或只包含单个告警策略的告警规则，当告警规则中监控范围为多个资源且有多个告警策略的告警规则时，建议使用[查询告警规则列表（推荐）](ListAlarmRules.xml)、[查询告警规则资源列表](ListAlarmRuleResources.xml)。
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -522,7 +525,7 @@ namespace HuaweiCloud.SDK.Ces.V1
         /// <summary>
         /// 查询资源分组下的资源
         ///
-        /// 根据资源分组ID查询资源分组下的资源。此接口已过时，建议使用v2接口 “[查询资源分组下指定服务类别特定维度的资源列表](ListResourceGroupsServicesResources.xml)”
+        /// 根据资源分组ID查询资源分组下的资源。此接口已过时，建议使用v2接口 [查询资源分组下指定服务类别特定维度的资源列表](ListResourceGroupsServicesResources.xml)。
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -549,7 +552,7 @@ namespace HuaweiCloud.SDK.Ces.V1
         /// 修改告警规则
         ///
         /// 修改告警规则。
-        /// 告警规则V1接口只支持配置单资源单策略规则，建议使用[批量增加告警规则资源](AddAlarmRuleResources.xml)、[批量删除告警规则资源](DeleteAlarmRuleResources.xml)和[修改告警规则策略(全量修改)](UpdateAlarmRulePolicies.xml)与前端功能配套使用。
+        /// 告警规则V1接口只支持配置监控范围为单个资源或只包含单个告警策略的告警规则，当告警规则中监控范围为多个资源且有多个告警策略的告警规则时，建议使用[批量增加告警规则资源](AddAlarmRuleResources.xml)、[批量删除告警规则资源](DeleteAlarmRuleResources.xml)和[修改告警规则策略(全量修改)](UpdateAlarmRulePolicies.xml)。
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -576,7 +579,7 @@ namespace HuaweiCloud.SDK.Ces.V1
         /// 启停告警规则
         ///
         /// 启动或停止一条告警规则。
-        /// 告警规则V1接口只支持配置单资源单策略规则，建议使用[批量启停告警规则](BatchEnableAlarmRules.xml)与前端功能配套使用。
+        /// 告警规则V1接口只支持配置监控范围为单个资源或只包含单个告警策略的告警规则，当告警规则中监控范围为多个资源且有多个告警策略的告警规则时，建议使用[批量启停告警规则](BatchEnableAlarmRules.xml)。
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -649,6 +652,56 @@ namespace HuaweiCloud.SDK.Ces.V1
             var urlPath = HttpUtils.AddUrlPath("/V1.0/{project_id}/resource-groups/{group_id}", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", updateResourceGroupRequest);
             return new SyncInvoker<UpdateResourceGroupResponse>(this, "PUT", request, JsonUtils.DeSerializeNull<UpdateResourceGroupResponse>);
+        }
+        
+        /// <summary>
+        /// 查询API所有版本
+        ///
+        /// 查询云监控支持的API所有版本号。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public ListAllVersionResponse ListAllVersion(ListAllVersionRequest listAllVersionRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listAllVersionRequest);
+            var response = DoHttpRequestSync("GET", request);
+            return JsonUtils.DeSerialize<ListAllVersionResponse>(response);
+        }
+
+        public SyncInvoker<ListAllVersionResponse> ListAllVersionInvoker(ListAllVersionRequest listAllVersionRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listAllVersionRequest);
+            return new SyncInvoker<ListAllVersionResponse>(this, "GET", request, JsonUtils.DeSerialize<ListAllVersionResponse>);
+        }
+        
+        /// <summary>
+        /// 查询API指定版本号
+        ///
+        /// 查询云监控API指定版本号。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public ShowSpecificVersionResponse ShowSpecificVersion(ShowSpecificVersionRequest showSpecificVersionRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(showSpecificVersionRequest.ApiVersion, out var valueOfApiVersion)) urlParam.Add("api_version", valueOfApiVersion);
+            var urlPath = HttpUtils.AddUrlPath("/{api_version}", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", showSpecificVersionRequest);
+            var response = DoHttpRequestSync("GET", request);
+            return JsonUtils.DeSerialize<ShowSpecificVersionResponse>(response);
+        }
+
+        public SyncInvoker<ShowSpecificVersionResponse> ShowSpecificVersionInvoker(ShowSpecificVersionRequest showSpecificVersionRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(showSpecificVersionRequest.ApiVersion, out var valueOfApiVersion)) urlParam.Add("api_version", valueOfApiVersion);
+            var urlPath = HttpUtils.AddUrlPath("/{api_version}", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", showSpecificVersionRequest);
+            return new SyncInvoker<ShowSpecificVersionResponse>(this, "GET", request, JsonUtils.DeSerialize<ShowSpecificVersionResponse>);
         }
         
     }

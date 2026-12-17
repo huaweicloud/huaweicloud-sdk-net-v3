@@ -17,7 +17,7 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
     {
 
         /// <summary>
-        /// 告警规则列表
+        /// **参数解释**： 告警规则列表。 
         /// </summary>
         [JsonProperty("alarms", NullValueHandling = NullValueHandling.Ignore)]
         public List<ListAlarmsRespAlarms> Alarms { get; set; }

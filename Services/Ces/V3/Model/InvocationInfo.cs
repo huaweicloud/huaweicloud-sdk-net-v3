@@ -537,7 +537,7 @@ namespace HuaweiCloud.SDK.Ces.V3.Model
         public string InstanceId { get; set; }
 
         /// <summary>
-        /// **参数解释**: 主机名称 **取值范围**: 字符串长度范围为[1,128] 
+        /// **参数解释**: 主机名称，例如\&quot;test-agent\&quot; **取值范围**: 字符串长度范围为[1,128] 
         /// </summary>
         [JsonProperty("instance_name", NullValueHandling = NullValueHandling.Ignore)]
         public string InstanceName { get; set; }
@@ -548,13 +548,13 @@ namespace HuaweiCloud.SDK.Ces.V3.Model
         [JsonProperty("instance_type", NullValueHandling = NullValueHandling.Ignore)]
         public InstanceTypeEnum InstanceType { get; set; }
         /// <summary>
-        /// **参数解释**: 内网ip列表 
+        /// **参数解释**: 内网ip列表 **约束限制**: 不涉及 **取值范围**: 数组长度范围为[0,10]，每个元素为仅由数字(0-9)和小数点(.)组成的字符串，字符串长度为[1,15] **默认取值**: 不涉及 
         /// </summary>
         [JsonProperty("intranet_ips", NullValueHandling = NullValueHandling.Ignore)]
         public List<string> IntranetIps { get; set; }
 
         /// <summary>
-        /// **参数解释**: 弹性公网ip列表 
+        /// **参数解释**: 弹性公网ip列表 **约束限制**: 不涉及 **取值范围**: 数组长度范围为[0,10]，每个元素为仅由数字(0-9)和小数点(.)组成的字符串，字符串长度为[1,15] **默认取值**: 不涉及 
         /// </summary>
         [JsonProperty("elastic_ips", NullValueHandling = NullValueHandling.Ignore)]
         public List<string> ElasticIps { get; set; }
@@ -575,25 +575,25 @@ namespace HuaweiCloud.SDK.Ces.V3.Model
         [JsonProperty("invocation_target", NullValueHandling = NullValueHandling.Ignore)]
         public InvocationTargetEnum InvocationTarget { get; set; }
         /// <summary>
-        /// **参数解释**: 任务创建时间 **取值范围**: 数字范围为[1111111111111,9999999999999] 
+        /// **参数解释**: 任务创建时间，UNIX时间戳，单位毫秒 **取值范围**: 数字范围为[1111111111111,9999999999999] 
         /// </summary>
         [JsonProperty("create_time", NullValueHandling = NullValueHandling.Ignore)]
         public long? CreateTime { get; set; }
 
         /// <summary>
-        /// **参数解释**: 任务更新时间 **取值范围**: 数字范围为[1111111111111,9999999999999] 
+        /// **参数解释**: 任务更新时间，UNIX时间戳，单位毫秒 **取值范围**: 数字范围为[1111111111111,9999999999999] 
         /// </summary>
         [JsonProperty("update_time", NullValueHandling = NullValueHandling.Ignore)]
         public long? UpdateTime { get; set; }
 
         /// <summary>
-        /// **参数解释**: 当前版本 **取值范围**: 字符串长度范围为[1,64] 
+        /// **参数解释**: 当前版本，例如：2.7.4 **取值范围**: 字符串长度范围为[1,64] 
         /// </summary>
         [JsonProperty("current_version", NullValueHandling = NullValueHandling.Ignore)]
         public string CurrentVersion { get; set; }
 
         /// <summary>
-        /// **参数解释**: 目标版本 **取值范围**: 字符串长度范围为[1,64] 
+        /// **参数解释**: 目标版本，例如：2.7.6 **取值范围**: 字符串长度范围为[1,64] 
         /// </summary>
         [JsonProperty("target_version", NullValueHandling = NullValueHandling.Ignore)]
         public string TargetVersion { get; set; }

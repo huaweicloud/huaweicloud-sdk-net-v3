@@ -83,7 +83,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public int? Count { get; set; }
 
         /// <summary>
-        /// **参数解释：** 表示是否启用绑核加速。 **取值范围：** - true：启用绑核加速。 - false：不启用绑核加速。
+        /// **参数解释：** 表示是否启用绑核加速。 **约束限制：** 启用绑核加速仅支持A2/A3系列专属池，且卡数为8的倍数。 **取值范围：** - true：启用绑核加速。 - false：不启用绑核加速。 **默认取值：** false。
         /// </summary>
         [JsonProperty("cpu_affinity", NullValueHandling = NullValueHandling.Ignore)]
         public bool? CpuAffinity { get; set; }

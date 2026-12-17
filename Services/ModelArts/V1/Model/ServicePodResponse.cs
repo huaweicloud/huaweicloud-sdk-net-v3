@@ -64,6 +64,12 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         [JsonProperty("pod_role_name", NullValueHandling = NullValueHandling.Ignore)]
         public string PodRoleName { get; set; }
 
+        /// <summary>
+        /// **参数解释：** pod IP地址。 **取值范围：** 不涉及。
+        /// </summary>
+        [JsonProperty("pod_ip", NullValueHandling = NullValueHandling.Ignore)]
+        public string PodIp { get; set; }
+
 
 
         /// <summary>
@@ -81,6 +87,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  status: ").Append(Status).Append("\n");
             sb.Append("  updateTime: ").Append(UpdateTime).Append("\n");
             sb.Append("  podRoleName: ").Append(PodRoleName).Append("\n");
+            sb.Append("  podIp: ").Append(PodIp).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -107,6 +114,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.Status != input.Status || (this.Status != null && !this.Status.Equals(input.Status))) return false;
             if (this.UpdateTime != input.UpdateTime || (this.UpdateTime != null && !this.UpdateTime.Equals(input.UpdateTime))) return false;
             if (this.PodRoleName != input.PodRoleName || (this.PodRoleName != null && !this.PodRoleName.Equals(input.PodRoleName))) return false;
+            if (this.PodIp != input.PodIp || (this.PodIp != null && !this.PodIp.Equals(input.PodIp))) return false;
 
             return true;
         }
@@ -127,6 +135,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.Status != null) hashCode = hashCode * 59 + this.Status.GetHashCode();
                 if (this.UpdateTime != null) hashCode = hashCode * 59 + this.UpdateTime.GetHashCode();
                 if (this.PodRoleName != null) hashCode = hashCode * 59 + this.PodRoleName.GetHashCode();
+                if (this.PodIp != null) hashCode = hashCode * 59 + this.PodIp.GetHashCode();
                 return hashCode;
             }
         }

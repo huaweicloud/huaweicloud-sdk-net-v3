@@ -17,7 +17,7 @@ namespace HuaweiCloud.SDK.Ces.V1.Model
     {
 
         /// <summary>
-        /// **参数解释**： 一条或者多条告警历史详细信息 
+        /// **参数解释**： 一条或者多条告警历史详细信息。 
         /// </summary>
         [JsonProperty("alarm_histories", NullValueHandling = NullValueHandling.Ignore)]
         public List<AlarmHistoryInfoResp> AlarmHistories { get; set; }

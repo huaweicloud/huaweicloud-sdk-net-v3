@@ -501,7 +501,7 @@ namespace HuaweiCloud.SDK.Ces.V3.Model
 
 
         /// <summary>
-        /// **参数解释**: 主机id列表（INSTALL和UPDATE时必须） **取值范围**: 数组长度范围为[1,100] 
+        /// **参数解释**: 主机id列表（INSTALL和UPDATE时如果不传，则进行全量安装/升级。） **取值范围**: 数组长度范围为[0,100] 
         /// </summary>
         [JsonProperty("instance_ids", NullValueHandling = NullValueHandling.Ignore)]
         public List<string> InstanceIds { get; set; }

@@ -22,6 +22,12 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         [JsonProperty("annotations", NullValueHandling = NullValueHandling.Ignore)]
         public NetworkMetadataAnnotations Annotations { get; set; }
 
+        /// <summary>
+        /// 
+        /// </summary>
+        [JsonProperty("labels", NullValueHandling = NullValueHandling.Ignore)]
+        public NetworkUpdateLabels Labels { get; set; }
+
 
 
         /// <summary>
@@ -32,6 +38,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             var sb = new StringBuilder();
             sb.Append("class NetworkMetadataUpdate {\n");
             sb.Append("  annotations: ").Append(Annotations).Append("\n");
+            sb.Append("  labels: ").Append(Labels).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -51,6 +58,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         {
             if (input == null) return false;
             if (this.Annotations != input.Annotations || (this.Annotations != null && !this.Annotations.Equals(input.Annotations))) return false;
+            if (this.Labels != input.Labels || (this.Labels != null && !this.Labels.Equals(input.Labels))) return false;
 
             return true;
         }
@@ -64,6 +72,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             {
                 var hashCode = 41;
                 if (this.Annotations != null) hashCode = hashCode * 59 + this.Annotations.GetHashCode();
+                if (this.Labels != null) hashCode = hashCode * 59 + this.Labels.GetHashCode();
                 return hashCode;
             }
         }

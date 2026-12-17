@@ -47,7 +47,7 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
         public int? Weight { get; set; }
 
         /// <summary>
-        /// **参数解释：** 域名解析后的值。 **取值范围：** 不涉及。
+        /// **参数解释：** 域名解析后的值。 该字段为字符串数组，每个元素为一条解析记录值。
         /// </summary>
         [JsonProperty("records", NullValueHandling = NullValueHandling.Ignore)]
         public List<string> Records { get; set; }

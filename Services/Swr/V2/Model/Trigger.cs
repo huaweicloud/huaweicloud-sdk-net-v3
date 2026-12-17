@@ -95,7 +95,7 @@ namespace HuaweiCloud.SDK.Swr.V2.Model
         public List<TriggerHistories> TriggerHistory { get; set; }
 
         /// <summary>
-        /// 触发器类型，cce、cci
+        /// 触发器类型，cce、cci、cce-autopilot
         /// </summary>
         [JsonProperty("trigger_mode", NullValueHandling = NullValueHandling.Ignore)]
         public string TriggerMode { get; set; }

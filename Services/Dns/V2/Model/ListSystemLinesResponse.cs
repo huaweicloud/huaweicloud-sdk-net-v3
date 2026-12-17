@@ -17,7 +17,7 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
     {
 
         /// <summary>
-        /// **参数解释：** 线路列表。 **取值范围：** 不涉及。
+        /// **参数解释：** 线路列表。 该字段为数组，每个元素包含线路ID、父线路ID及名称。
         /// </summary>
         [JsonProperty("lines", NullValueHandling = NullValueHandling.Ignore)]
         public List<SystemLine> Lines { get; set; }

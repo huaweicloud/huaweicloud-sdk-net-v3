@@ -38,7 +38,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         /// 
         /// </summary>
         [JsonProperty("spec", NullValueHandling = NullValueHandling.Ignore)]
-        public NetworkSpec Spec { get; set; }
+        public NetworkSpecCreation Spec { get; set; }
 
 
 

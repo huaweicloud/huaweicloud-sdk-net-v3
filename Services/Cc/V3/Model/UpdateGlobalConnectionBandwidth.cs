@@ -430,6 +430,12 @@ namespace HuaweiCloud.SDK.Cc.V3.Model
         [JsonProperty("spec_code_id", NullValueHandling = NullValueHandling.Ignore)]
         public string SpecCodeId { get; set; }
 
+        /// <summary>
+        /// 功能说明：是否回调同步接口 取值范围： - true-回调 - false-不回调 
+        /// </summary>
+        [JsonProperty("notify", NullValueHandling = NullValueHandling.Ignore)]
+        public bool? Notify { get; set; }
+
 
 
         /// <summary>
@@ -446,6 +452,7 @@ namespace HuaweiCloud.SDK.Cc.V3.Model
             sb.Append("  slaLevel: ").Append(SlaLevel).Append("\n");
             sb.Append("  bindingService: ").Append(BindingService).Append("\n");
             sb.Append("  specCodeId: ").Append(SpecCodeId).Append("\n");
+            sb.Append("  notify: ").Append(Notify).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -471,6 +478,7 @@ namespace HuaweiCloud.SDK.Cc.V3.Model
             if (this.SlaLevel != input.SlaLevel) return false;
             if (this.BindingService != input.BindingService) return false;
             if (this.SpecCodeId != input.SpecCodeId || (this.SpecCodeId != null && !this.SpecCodeId.Equals(input.SpecCodeId))) return false;
+            if (this.Notify != input.Notify || (this.Notify != null && !this.Notify.Equals(input.Notify))) return false;
 
             return true;
         }
@@ -490,6 +498,7 @@ namespace HuaweiCloud.SDK.Cc.V3.Model
                 hashCode = hashCode * 59 + this.SlaLevel.GetHashCode();
                 hashCode = hashCode * 59 + this.BindingService.GetHashCode();
                 if (this.SpecCodeId != null) hashCode = hashCode * 59 + this.SpecCodeId.GetHashCode();
+                if (this.Notify != null) hashCode = hashCode * 59 + this.Notify.GetHashCode();
                 return hashCode;
             }
         }

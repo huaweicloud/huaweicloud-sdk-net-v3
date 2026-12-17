@@ -17,13 +17,13 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
     {
 
         /// <summary>
-        /// **参数解释**： 通知屏蔽资源列表 
+        /// **参数解释**： 通知屏蔽资源列表。 
         /// </summary>
         [JsonProperty("resources", NullValueHandling = NullValueHandling.Ignore)]
         public List<ResourceResp> Resources { get; set; }
 
         /// <summary>
-        /// **参数解释**： 资源总数 **取值范围**： [0,100] 
+        /// **参数解释**： 资源总数。 **取值范围**： 0到100之间的整数。 
         /// </summary>
         [JsonProperty("count", NullValueHandling = NullValueHandling.Ignore)]
         public int? Count { get; set; }

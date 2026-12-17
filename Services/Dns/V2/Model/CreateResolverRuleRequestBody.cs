@@ -11,31 +11,31 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Dns.V2.Model
 {
     /// <summary>
-    /// 
+    /// **参数解释：** 创建解析器转发规则请求，包含规则名称、转发域名、终端节点及转发模式等信息。 **约束限制：** 不涉及。
     /// </summary>
     public class CreateResolverRuleRequestBody 
     {
 
         /// <summary>
-        /// 规则名称。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
+        /// **参数解释：** 规则名称。 **约束限制：** 不涉及。 **取值范围：** 1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
         /// </summary>
         [JsonProperty("name", NullValueHandling = NullValueHandling.Ignore)]
         public string Name { get; set; }
 
         /// <summary>
-        /// 域名。
+        /// **参数解释：** 域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         /// </summary>
         [JsonProperty("domain_name", NullValueHandling = NullValueHandling.Ignore)]
         public string DomainName { get; set; }
 
         /// <summary>
-        /// 当前规则所属的终端节点ID。
+        /// **参数解释：** 当前规则所属的终端节点ID。 获取方式：通过查询终端节点列表（ListEndpoints）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         /// </summary>
         [JsonProperty("endpoint_id", NullValueHandling = NullValueHandling.Ignore)]
         public string EndpointId { get; set; }
 
         /// <summary>
-        /// 规则的目标IP地址。
+        /// **参数解释：** 规则的目标IP地址。 该字段为数组，每个元素包含IP地址。 **约束限制：** 不涉及。
         /// </summary>
         [JsonProperty("ipaddresses", NullValueHandling = NullValueHandling.Ignore)]
         public List<IpInfo> Ipaddresses { get; set; }

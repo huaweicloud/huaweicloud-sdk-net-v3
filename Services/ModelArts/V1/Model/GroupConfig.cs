@@ -150,7 +150,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public string Name { get; set; }
 
         /// <summary>
-        /// **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        /// **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。为空时表示使用公共池部署 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         /// </summary>
         [JsonProperty("pool_id", NullValueHandling = NullValueHandling.Ignore)]
         public string PoolId { get; set; }
@@ -210,7 +210,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public string ScheduleStrategy { get; set; }
 
         /// <summary>
-        /// **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
+        /// **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
         /// </summary>
         [JsonProperty("version", NullValueHandling = NullValueHandling.Ignore)]
         public string Version { get; set; }
@@ -254,7 +254,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         /// **参数解释：** 镜像流量权重。 **取值范围：** 50。
         /// </summary>
         [JsonProperty("mirror_traffic_weight", NullValueHandling = NullValueHandling.Ignore)]
-        public string MirrorTrafficWeight { get; set; }
+        public int? MirrorTrafficWeight { get; set; }
 
         /// <summary>
         /// **参数解释：** 服务版本数量。 **取值范围：** 不涉及。
@@ -285,6 +285,18 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         /// </summary>
         [JsonProperty("advanced_config", NullValueHandling = NullValueHandling.Ignore)]
         public AdvancedConfig AdvancedConfig { get; set; }
+
+        /// <summary>
+        /// **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。参数不传默认为false。 **取值范围：** 不涉及。
+        /// </summary>
+        [JsonProperty("async_scheduling", NullValueHandling = NullValueHandling.Ignore)]
+        public bool? AsyncScheduling { get; set; }
+
+        /// <summary>
+        /// **参数解释：** 作业级委托名称。填写后部署时使用该委托进行鉴权与资源访问（OBS/SWR 临时凭据、STS5 委托等）； 为空则回退至操作人个人委托。 **约束限制：** 字符长度限制[1, 64]。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        /// </summary>
+        [JsonProperty("agency_name", NullValueHandling = NullValueHandling.Ignore)]
+        public string AgencyName { get; set; }
 
 
 
@@ -320,6 +332,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  updateAt: ").Append(UpdateAt).Append("\n");
             sb.Append("  model: ").Append(Model).Append("\n");
             sb.Append("  advancedConfig: ").Append(AdvancedConfig).Append("\n");
+            sb.Append("  asyncScheduling: ").Append(AsyncScheduling).Append("\n");
+            sb.Append("  agencyName: ").Append(AgencyName).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -363,6 +377,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.UpdateAt != input.UpdateAt || (this.UpdateAt != null && !this.UpdateAt.Equals(input.UpdateAt))) return false;
             if (this.Model != input.Model || (this.Model != null && !this.Model.Equals(input.Model))) return false;
             if (this.AdvancedConfig != input.AdvancedConfig || (this.AdvancedConfig != null && !this.AdvancedConfig.Equals(input.AdvancedConfig))) return false;
+            if (this.AsyncScheduling != input.AsyncScheduling || (this.AsyncScheduling != null && !this.AsyncScheduling.Equals(input.AsyncScheduling))) return false;
+            if (this.AgencyName != input.AgencyName || (this.AgencyName != null && !this.AgencyName.Equals(input.AgencyName))) return false;
 
             return true;
         }
@@ -400,6 +416,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.UpdateAt != null) hashCode = hashCode * 59 + this.UpdateAt.GetHashCode();
                 if (this.Model != null) hashCode = hashCode * 59 + this.Model.GetHashCode();
                 if (this.AdvancedConfig != null) hashCode = hashCode * 59 + this.AdvancedConfig.GetHashCode();
+                if (this.AsyncScheduling != null) hashCode = hashCode * 59 + this.AsyncScheduling.GetHashCode();
+                if (this.AgencyName != null) hashCode = hashCode * 59 + this.AgencyName.GetHashCode();
                 return hashCode;
             }
         }

@@ -44,19 +44,37 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         /// **参数解释：** 创建时间 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("create_at", NullValueHandling = NullValueHandling.Ignore)]
-        public DateTime? CreateAt { get; set; }
+        public long? CreateAt { get; set; }
 
         /// <summary>
         /// **参数解释：** 更新时间 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("update_at", NullValueHandling = NullValueHandling.Ignore)]
-        public DateTime? UpdateAt { get; set; }
+        public long? UpdateAt { get; set; }
 
         /// <summary>
         /// **参数解释：** 部署类型。 **取值范围：** - SINGLE：单机单卡。 - MULTI：多机多卡。
         /// </summary>
         [JsonProperty("deploy_type", NullValueHandling = NullValueHandling.Ignore)]
         public string DeployType { get; set; }
+
+        /// <summary>
+        /// **参数解释：** 此部署版本号下部署的状态。 **取值范围：** 不涉及。
+        /// </summary>
+        [JsonProperty("status", NullValueHandling = NullValueHandling.Ignore)]
+        public string Status { get; set; }
+
+        /// <summary>
+        /// **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+        /// </summary>
+        [JsonProperty("async_scheduling", NullValueHandling = NullValueHandling.Ignore)]
+        public bool? AsyncScheduling { get; set; }
+
+        /// <summary>
+        /// **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
+        /// </summary>
+        [JsonProperty("scheduler_order", NullValueHandling = NullValueHandling.Ignore)]
+        public string SchedulerOrder { get; set; }
 
 
 
@@ -74,6 +92,9 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  createAt: ").Append(CreateAt).Append("\n");
             sb.Append("  updateAt: ").Append(UpdateAt).Append("\n");
             sb.Append("  deployType: ").Append(DeployType).Append("\n");
+            sb.Append("  status: ").Append(Status).Append("\n");
+            sb.Append("  asyncScheduling: ").Append(AsyncScheduling).Append("\n");
+            sb.Append("  schedulerOrder: ").Append(SchedulerOrder).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -99,6 +120,9 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.CreateAt != input.CreateAt || (this.CreateAt != null && !this.CreateAt.Equals(input.CreateAt))) return false;
             if (this.UpdateAt != input.UpdateAt || (this.UpdateAt != null && !this.UpdateAt.Equals(input.UpdateAt))) return false;
             if (this.DeployType != input.DeployType || (this.DeployType != null && !this.DeployType.Equals(input.DeployType))) return false;
+            if (this.Status != input.Status || (this.Status != null && !this.Status.Equals(input.Status))) return false;
+            if (this.AsyncScheduling != input.AsyncScheduling || (this.AsyncScheduling != null && !this.AsyncScheduling.Equals(input.AsyncScheduling))) return false;
+            if (this.SchedulerOrder != input.SchedulerOrder || (this.SchedulerOrder != null && !this.SchedulerOrder.Equals(input.SchedulerOrder))) return false;
 
             return true;
         }
@@ -118,6 +142,9 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.CreateAt != null) hashCode = hashCode * 59 + this.CreateAt.GetHashCode();
                 if (this.UpdateAt != null) hashCode = hashCode * 59 + this.UpdateAt.GetHashCode();
                 if (this.DeployType != null) hashCode = hashCode * 59 + this.DeployType.GetHashCode();
+                if (this.Status != null) hashCode = hashCode * 59 + this.Status.GetHashCode();
+                if (this.AsyncScheduling != null) hashCode = hashCode * 59 + this.AsyncScheduling.GetHashCode();
+                if (this.SchedulerOrder != null) hashCode = hashCode * 59 + this.SchedulerOrder.GetHashCode();
                 return hashCode;
             }
         }

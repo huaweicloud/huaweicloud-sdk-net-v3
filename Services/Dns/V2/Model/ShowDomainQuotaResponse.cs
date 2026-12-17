@@ -17,7 +17,7 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
     {
 
         /// <summary>
-        /// 配额项数据。
+        /// **参数解释：** 配额项数据。 该字段为数组，每个元素包含资源类型、配额上限及已使用数量。
         /// </summary>
         [JsonProperty("quotas", NullValueHandling = NullValueHandling.Ignore)]
         public List<DomainQuotaResponseQuotas> Quotas { get; set; }

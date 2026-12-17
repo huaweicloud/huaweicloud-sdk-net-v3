@@ -11,13 +11,13 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Ces.V1.Model
 {
     /// <summary>
-    /// **参数解释** 查询告警历史返回的总条数。 
+    /// **参数解释**： 查询告警历史返回的总条数。 
     /// </summary>
     public class MetaDataForAlarmHistoryResp 
     {
 
         /// <summary>
-        /// **参数解释** 查询告警历史返回的总条数。 **取值范围**： 不涉及。 
+        /// **参数解释**： 查询告警历史返回的总条数。 **取值范围**： 不涉及 
         /// </summary>
         [JsonProperty("total", NullValueHandling = NullValueHandling.Ignore)]
         public int? Total { get; set; }

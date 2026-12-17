@@ -17,13 +17,13 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
     {
 
         /// <summary>
-        /// **参数解释**：已覆盖的模板ID值。 **取值范围**：长度为[2,64]个字符。 
+        /// **参数解释**： 已覆盖的模板ID值。 **取值范围**： 长度为2到64个字符。 
         /// </summary>
         [JsonProperty("success_ids", NullValueHandling = NullValueHandling.Ignore)]
         public string SuccessIds { get; set; }
 
         /// <summary>
-        /// **参数解释**：未覆盖的模板ID值。 **取值范围**：长度为[2,64]个字符。 
+        /// **参数解释**： 未覆盖的模板ID值。 **取值范围**： 长度为2到64个字符。 
         /// </summary>
         [JsonProperty("failed_ids", NullValueHandling = NullValueHandling.Ignore)]
         public string FailedIds { get; set; }

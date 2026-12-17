@@ -22,6 +22,12 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         [JsonProperty("os.modelarts.flavor/image.filter", NullValueHandling = NullValueHandling.Ignore)]
         public string OsModelartsFlavorImageFilter { get; set; }
 
+        /// <summary>
+        /// **参数解释**：资源规格额外挂载磁盘的约束信息。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
+        /// </summary>
+        [JsonProperty("os.modelarts.resourceflavor/volume.configs", NullValueHandling = NullValueHandling.Ignore)]
+        public string OsModelartsResourceflavorVolumeConfigs { get; set; }
+
 
 
         /// <summary>
@@ -32,6 +38,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             var sb = new StringBuilder();
             sb.Append("class ResourceFlavorAnnotation {\n");
             sb.Append("  osModelartsFlavorImageFilter: ").Append(OsModelartsFlavorImageFilter).Append("\n");
+            sb.Append("  osModelartsResourceflavorVolumeConfigs: ").Append(OsModelartsResourceflavorVolumeConfigs).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -51,6 +58,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         {
             if (input == null) return false;
             if (this.OsModelartsFlavorImageFilter != input.OsModelartsFlavorImageFilter || (this.OsModelartsFlavorImageFilter != null && !this.OsModelartsFlavorImageFilter.Equals(input.OsModelartsFlavorImageFilter))) return false;
+            if (this.OsModelartsResourceflavorVolumeConfigs != input.OsModelartsResourceflavorVolumeConfigs || (this.OsModelartsResourceflavorVolumeConfigs != null && !this.OsModelartsResourceflavorVolumeConfigs.Equals(input.OsModelartsResourceflavorVolumeConfigs))) return false;
 
             return true;
         }
@@ -64,6 +72,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             {
                 var hashCode = 41;
                 if (this.OsModelartsFlavorImageFilter != null) hashCode = hashCode * 59 + this.OsModelartsFlavorImageFilter.GetHashCode();
+                if (this.OsModelartsResourceflavorVolumeConfigs != null) hashCode = hashCode * 59 + this.OsModelartsResourceflavorVolumeConfigs.GetHashCode();
                 return hashCode;
             }
         }

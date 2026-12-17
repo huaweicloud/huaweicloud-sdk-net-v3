@@ -11,31 +11,31 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Ces.V2.Model
 {
     /// <summary>
-    /// **参数解释**： 监控数据点 
+    /// **参数解释**： 监控数据点。 
     /// </summary>
     public class MetricDataPoint 
     {
 
         /// <summary>
-        /// **参数解释**： 维度信息 
+        /// **参数解释**： 维度信息。 
         /// </summary>
         [JsonProperty("dimensions", NullValueHandling = NullValueHandling.Ignore)]
         public List<MetricDataPointDimensions> Dimensions { get; set; }
 
         /// <summary>
-        /// **参数解释**： 指标采集时间 **取值范围**： 最小值为0 
+        /// **参数解释**： 指标采集时间。 **取值范围**： 最小值为0。 
         /// </summary>
         [JsonProperty("timestamp", NullValueHandling = NullValueHandling.Ignore)]
         public long? Timestamp { get; set; }
 
         /// <summary>
-        /// **参数解释**： 指标值 **取值范围**： 不涉及 
+        /// **参数解释**： 指标值。 **取值范围**： 不涉及。 
         /// </summary>
         [JsonProperty("value", NullValueHandling = NullValueHandling.Ignore)]
         public double? Value { get; set; }
 
         /// <summary>
-        /// **参数解释**： 数据的单位。    **取值范围**： 长度为[0,32]个字符。 
+        /// **参数解释**： 数据的单位。    **取值范围**： 长度为0到32个字符。 
         /// </summary>
         [JsonProperty("unit", NullValueHandling = NullValueHandling.Ignore)]
         public string Unit { get; set; }

@@ -18,7 +18,7 @@ namespace HuaweiCloud.SDK.Ces.V2
         /// <summary>
         /// 批量增加告警规则资源
         ///
-        /// 批量增加告警规则资源(资源分组类型的告警规则不支持)，资源分组类型的修改请使用资源分组管理相关接口
+        /// 批量增加告警规则资源（资源分组类型的告警规则不支持），资源分组类型的修改请使用资源分组管理相关接口。
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -44,7 +44,7 @@ namespace HuaweiCloud.SDK.Ces.V2
         /// <summary>
         /// 自定义资源分组批量增加关联资源
         ///
-        /// 给自定义资源分组,即类型为手动添加的资源分组,批量增加关联资源
+        /// 给自定义资源分组，即类型为手动添加的资源分组，批量增加关联资源。
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -190,7 +190,7 @@ namespace HuaweiCloud.SDK.Ces.V2
         /// <summary>
         /// 自定义资源分组批量删除关联资源
         ///
-        /// 给自定义资源分组,即类型为手动添加的资源分组,批量删除关联资源
+        /// 给自定义资源分组，即类型为手动添加的资源分组，批量删除关联资源。
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -264,7 +264,7 @@ namespace HuaweiCloud.SDK.Ces.V2
         /// <summary>
         /// 批量修改告警通知屏蔽规则的屏蔽时间
         ///
-        /// 批量修改告警通知屏蔽规则的屏蔽时间
+        /// 批量修改告警通知屏蔽规则的屏蔽时间。
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -367,6 +367,7 @@ namespace HuaweiCloud.SDK.Ces.V2
         /// 批量更新监控视图
         ///
         /// 批量更新监控视图
+        /// [目前华东-青岛、拉美-墨西哥城一、土耳其-伊斯坦布尔、亚太-雅加达、中东-利雅得、亚太-马尼拉6个局点不支持该接口](tag:hws,hws_hk)
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -439,6 +440,7 @@ namespace HuaweiCloud.SDK.Ces.V2
         /// 创建/复制/批量创建监控视图到指定的监控看板
         ///
         /// 创建/复制/批量创建监控视图到指定的监控看板
+        /// [目前华东-青岛、拉美-墨西哥城一、土耳其-伊斯坦布尔、亚太-雅加达、中东-利雅得、亚太-马尼拉6个局点不支持该接口](tag:hws,hws_hk)
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -489,6 +491,7 @@ namespace HuaweiCloud.SDK.Ces.V2
         /// 创建/复制监控看板
         ///
         /// 创建/复制监控看板
+        /// [目前华东-青岛、拉美-墨西哥城一、土耳其-伊斯坦布尔、亚太-雅加达、中东-利雅得、亚太-马尼拉6个局点不支持该接口](tag:hws,hws_hk)
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -536,7 +539,7 @@ namespace HuaweiCloud.SDK.Ces.V2
         /// <summary>
         /// 批量删除告警规则资源
         ///
-        /// 批量删除告警规则资源（资源分组类型的告警规则不支持），资源分组类型的修改请使用资源分组管理相关接口
+        /// 批量删除告警规则资源（资源分组类型的告警规则不支持），资源分组类型的修改请使用资源分组管理相关接口。
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -563,6 +566,7 @@ namespace HuaweiCloud.SDK.Ces.V2
         /// 批量删除监控看板
         ///
         /// 批量删除监控看板
+        /// [目前华东-青岛、拉美-墨西哥城一、土耳其-伊斯坦布尔、亚太-雅加达、中东-利雅得、亚太-马尼拉6个局点不支持该接口](tag:hws,hws_hk)
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -587,6 +591,7 @@ namespace HuaweiCloud.SDK.Ces.V2
         /// 删除指定监控视图
         ///
         /// 删除指定监控视图
+        /// [目前华东-青岛、拉美-墨西哥城一、土耳其-伊斯坦布尔、亚太-雅加达、中东-利雅得、亚太-马尼拉6个局点不支持该接口](tag:hws,hws_hk)
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -638,7 +643,7 @@ namespace HuaweiCloud.SDK.Ces.V2
         /// <summary>
         /// 查询告警记录列表
         ///
-        /// 查询告警记录列表
+        /// 查询告警记录列表。
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -662,7 +667,7 @@ namespace HuaweiCloud.SDK.Ces.V2
         /// <summary>
         /// 查询告警规则策略列表
         ///
-        /// 根据告警规则ID查询策略列表
+        /// 根据告警规则ID查询策略列表。
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -688,7 +693,7 @@ namespace HuaweiCloud.SDK.Ces.V2
         /// <summary>
         /// 查询告警规则资源列表
         ///
-        /// 根据告警规则ID查询告警规则资源列表
+        /// 根据告警规则ID查询告警规则资源列表。
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -815,6 +820,7 @@ namespace HuaweiCloud.SDK.Ces.V2
         /// 查询监控看板列表
         ///
         /// 查询监控看板列表
+        /// [目前华东-青岛、拉美-墨西哥城一、土耳其-伊斯坦布尔、亚太-雅加达、中东-利雅得、亚太-马尼拉6个局点不支持该接口](tag:hws,hws_hk)
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -839,6 +845,7 @@ namespace HuaweiCloud.SDK.Ces.V2
         /// 查询指定监控看板下的监控视图列表
         ///
         /// 查询指定监控看板下的监控视图列表
+        /// [目前华东-青岛、拉美-墨西哥城一、土耳其-伊斯坦布尔、亚太-雅加达、中东-利雅得、亚太-马尼拉6个局点不支持该接口](tag:hws,hws_hk)
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -859,6 +866,30 @@ namespace HuaweiCloud.SDK.Ces.V2
             var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/dashboards/{dashboard_id}/widgets", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listDashboardWidgetsRequest);
             return new AsyncInvoker<ListDashboardWidgetsResponse>(this, "GET", request, JsonUtils.DeSerialize<ListDashboardWidgetsResponse>);
+        }
+        
+        /// <summary>
+        /// 查询国际化信息列表
+        ///
+        /// 分页查询国际化信息
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<ListI18nsResponse> ListI18nsAsync(ListI18nsRequest listI18nsRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/ns-i18n", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listI18nsRequest);
+            var response = await DoHttpRequestAsync("GET", request);
+            return JsonUtils.DeSerialize<ListI18nsResponse>(response);
+        }
+
+        public AsyncInvoker<ListI18nsResponse> ListI18nsAsyncInvoker(ListI18nsRequest listI18nsRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/ns-i18n", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listI18nsRequest);
+            return new AsyncInvoker<ListI18nsResponse>(this, "GET", request, JsonUtils.DeSerialize<ListI18nsResponse>);
         }
         
         /// <summary>
@@ -912,9 +943,33 @@ namespace HuaweiCloud.SDK.Ces.V2
         }
         
         /// <summary>
+        /// 查询全局通知策略
+        ///
+        /// 查询全局通知策略。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<ListNotificationPolicyConfigResponse> ListNotificationPolicyConfigAsync(ListNotificationPolicyConfigRequest listNotificationPolicyConfigRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/config/notification-policy", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listNotificationPolicyConfigRequest);
+            var response = await DoHttpRequestAsync("GET", request);
+            return JsonUtils.DeSerialize<ListNotificationPolicyConfigResponse>(response);
+        }
+
+        public AsyncInvoker<ListNotificationPolicyConfigResponse> ListNotificationPolicyConfigAsyncInvoker(ListNotificationPolicyConfigRequest listNotificationPolicyConfigRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/config/notification-policy", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listNotificationPolicyConfigRequest);
+            return new AsyncInvoker<ListNotificationPolicyConfigResponse>(this, "GET", request, JsonUtils.DeSerialize<ListNotificationPolicyConfigResponse>);
+        }
+        
+        /// <summary>
         /// 查询一键告警关联告警规则列表
         ///
-        /// 查询一键告警关联告警规则列表
+        /// 查询一键告警关联告警规则列表。
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -964,7 +1019,7 @@ namespace HuaweiCloud.SDK.Ces.V2
         /// <summary>
         /// 查询资源分组列表
         ///
-        /// 查询资源分组列表
+        /// 查询资源分组列表。
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -1014,6 +1069,106 @@ namespace HuaweiCloud.SDK.Ces.V2
         }
         
         /// <summary>
+        /// 云服务事件列表接口
+        ///
+        /// 云服务事件列表接口，用于获取对应云服务的事件列表。
+        /// 可通过云服务命名空间等条件过滤查询，支持分页。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<ListServiceEventMetaResponse> ListServiceEventMetaAsync(ListServiceEventMetaRequest listServiceEventMetaRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/service-event-meta", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listServiceEventMetaRequest);
+            var response = await DoHttpRequestAsync("GET", request);
+            return JsonUtils.DeSerialize<ListServiceEventMetaResponse>(response);
+        }
+
+        public AsyncInvoker<ListServiceEventMetaResponse> ListServiceEventMetaAsyncInvoker(ListServiceEventMetaRequest listServiceEventMetaRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/service-event-meta", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listServiceEventMetaRequest);
+            return new AsyncInvoker<ListServiceEventMetaResponse>(this, "GET", request, JsonUtils.DeSerialize<ListServiceEventMetaResponse>);
+        }
+        
+        /// <summary>
+        /// 按条件查询云服务指标TopN资源信息
+        ///
+        /// 按条件查询云服务指标TopN资源信息。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<ListSimpleTopNDimsResponse> ListSimpleTopNDimsAsync(ListSimpleTopNDimsRequest listSimpleTopNDimsRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/simple-topn-dims", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listSimpleTopNDimsRequest);
+            var response = await DoHttpRequestAsync("GET", request);
+            return JsonUtils.DeSerialize<ListSimpleTopNDimsResponse>(response);
+        }
+
+        public AsyncInvoker<ListSimpleTopNDimsResponse> ListSimpleTopNDimsAsyncInvoker(ListSimpleTopNDimsRequest listSimpleTopNDimsRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/simple-topn-dims", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listSimpleTopNDimsRequest);
+            return new AsyncInvoker<ListSimpleTopNDimsResponse>(this, "GET", request, JsonUtils.DeSerialize<ListSimpleTopNDimsResponse>);
+        }
+        
+        /// <summary>
+        /// 云服务指标列表接口
+        ///
+        /// 云服务指标列表接口，用于获取对应云服务的指标列表。
+        /// 可通过云服务命名空间、维度名、指标名等条件过滤查询，支持分页。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<ListSystemMetricMetaResponse> ListSystemMetricMetaAsync(ListSystemMetricMetaRequest listSystemMetricMetaRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/system-metric-meta", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listSystemMetricMetaRequest);
+            var response = await DoHttpRequestAsync("GET", request);
+            return JsonUtils.DeSerialize<ListSystemMetricMetaResponse>(response);
+        }
+
+        public AsyncInvoker<ListSystemMetricMetaResponse> ListSystemMetricMetaAsyncInvoker(ListSystemMetricMetaRequest listSystemMetricMetaRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/system-metric-meta", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listSystemMetricMetaRequest);
+            return new AsyncInvoker<ListSystemMetricMetaResponse>(this, "GET", request, JsonUtils.DeSerialize<ListSystemMetricMetaResponse>);
+        }
+        
+        /// <summary>
+        /// 查询指定告警模板与资源分组关联关系
+        ///
+        /// 查询指定告警模板与资源分组关联关系
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<ListTemplateResourceGroupRelationsResponse> ListTemplateResourceGroupRelationsAsync(ListTemplateResourceGroupRelationsRequest listTemplateResourceGroupRelationsRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(listTemplateResourceGroupRelationsRequest.TemplateId, out var valueOfTemplateId)) urlParam.Add("template_id", valueOfTemplateId);
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/alarm-templates/{template_id}/resource-groups", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listTemplateResourceGroupRelationsRequest);
+            var response = await DoHttpRequestAsync("GET", request);
+            return JsonUtils.DeSerialize<ListTemplateResourceGroupRelationsResponse>(response);
+        }
+
+        public AsyncInvoker<ListTemplateResourceGroupRelationsResponse> ListTemplateResourceGroupRelationsAsyncInvoker(ListTemplateResourceGroupRelationsRequest listTemplateResourceGroupRelationsRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(listTemplateResourceGroupRelationsRequest.TemplateId, out var valueOfTemplateId)) urlParam.Add("template_id", valueOfTemplateId);
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/alarm-templates/{template_id}/resource-groups", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listTemplateResourceGroupRelationsRequest);
+            return new AsyncInvoker<ListTemplateResourceGroupRelationsResponse>(this, "GET", request, JsonUtils.DeSerialize<ListTemplateResourceGroupRelationsResponse>);
+        }
+        
+        /// <summary>
         /// 查询告警模板详情
         ///
         /// 查询告警模板详情
@@ -1040,9 +1195,33 @@ namespace HuaweiCloud.SDK.Ces.V2
         }
         
         /// <summary>
+        /// 查询云服务指标数据存储是否在当前区域
+        ///
+        /// 查询云服务指标数据存储是否在当前区域。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<ShowMetricDisplayConfigResponse> ShowMetricDisplayConfigAsync(ShowMetricDisplayConfigRequest showMetricDisplayConfigRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/metric-display-config", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", showMetricDisplayConfigRequest);
+            var response = await DoHttpRequestAsync("GET", request);
+            return JsonUtils.DeSerialize<ShowMetricDisplayConfigResponse>(response);
+        }
+
+        public AsyncInvoker<ShowMetricDisplayConfigResponse> ShowMetricDisplayConfigAsyncInvoker(ShowMetricDisplayConfigRequest showMetricDisplayConfigRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/metric-display-config", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", showMetricDisplayConfigRequest);
+            return new AsyncInvoker<ShowMetricDisplayConfigResponse>(this, "GET", request, JsonUtils.DeSerialize<ShowMetricDisplayConfigResponse>);
+        }
+        
+        /// <summary>
         /// 查询指定资源分组详情
         ///
-        /// 查询指定资源分组详情
+        /// 查询指定资源分组详情。
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -1069,6 +1248,7 @@ namespace HuaweiCloud.SDK.Ces.V2
         /// 查询指定监控视图信息
         ///
         /// 查询指定监控视图信息
+        /// [目前华东-青岛、拉美-墨西哥城一、土耳其-伊斯坦布尔、亚太-雅加达、中东-利雅得、亚太-马尼拉6个局点不支持该接口](tag:hws,hws_hk)
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -1094,7 +1274,7 @@ namespace HuaweiCloud.SDK.Ces.V2
         /// <summary>
         /// 修改告警规则告警通知信息
         ///
-        /// 修改告警规则告警通知信息，告警策略&amp;资源请使用对应接口
+        /// 修改告警规则告警通知信息，告警策略&amp;资源请使用对应接口。
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -1120,7 +1300,7 @@ namespace HuaweiCloud.SDK.Ces.V2
         /// <summary>
         /// 修改告警规则策略(全量修改)
         ///
-        /// 修改告警规则策略(全量修改)
+        /// 修改告警规则策略(全量修改)。
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -1173,6 +1353,7 @@ namespace HuaweiCloud.SDK.Ces.V2
         /// 修改监控看板
         ///
         /// 修改监控看板
+        /// [目前华东-青岛、拉美-墨西哥城一、土耳其-伊斯坦布尔、亚太-雅加达、中东-利雅得、亚太-马尼拉6个局点不支持该接口](tag:hws,hws_hk)
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
@@ -1220,6 +1401,30 @@ namespace HuaweiCloud.SDK.Ces.V2
             var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/notification-masks/{notification_mask_id}", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", updateNotificationMaskRequest);
             return new AsyncInvoker<UpdateNotificationMaskResponse>(this, "PUT", request, JsonUtils.DeSerializeNull<UpdateNotificationMaskResponse>);
+        }
+        
+        /// <summary>
+        /// 修改全局通知策略
+        ///
+        /// 修改全局通知策略
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<UpdateNotificationPolicyConfigResponse> UpdateNotificationPolicyConfigAsync(UpdateNotificationPolicyConfigRequest updateNotificationPolicyConfigRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/config/notification-policy", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", updateNotificationPolicyConfigRequest);
+            var response = await DoHttpRequestAsync("PUT", request);
+            return JsonUtils.DeSerializeNull<UpdateNotificationPolicyConfigResponse>(response);
+        }
+
+        public AsyncInvoker<UpdateNotificationPolicyConfigResponse> UpdateNotificationPolicyConfigAsyncInvoker(UpdateNotificationPolicyConfigRequest updateNotificationPolicyConfigRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/config/notification-policy", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", updateNotificationPolicyConfigRequest);
+            return new AsyncInvoker<UpdateNotificationPolicyConfigResponse>(this, "PUT", request, JsonUtils.DeSerializeNull<UpdateNotificationPolicyConfigResponse>);
         }
         
         /// <summary>
@@ -1275,8 +1480,9 @@ namespace HuaweiCloud.SDK.Ces.V2
         }
         
         /// <summary>
-        /// 资源分组异步关联自定义告警模板
+        /// 资源分组异步关联自定义告警模板（已废弃）
         ///
+        /// 本接口已废弃，请使用新接口[修改资源分组与告警模板关联关系](UpdateResourceGroupTemplateRelations.xml)
         /// 提交资源分组批量关联自定义告警模板异步任务，由异步任务覆盖性创建告警规则。每个用户创建处于待执行状态的异步任务数量上限为100个，单个资源分组仅可有1个未完成的任务。
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
@@ -1298,6 +1504,60 @@ namespace HuaweiCloud.SDK.Ces.V2
             var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/resource-groups/{group_id}/alarm-templates/async-association", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", updateResourceGroupAssociationAlarmTemplateRequest);
             return new AsyncInvoker<UpdateResourceGroupAssociationAlarmTemplateResponse>(this, "PUT", request, JsonUtils.DeSerialize<UpdateResourceGroupAssociationAlarmTemplateResponse>);
+        }
+        
+        /// <summary>
+        /// 修改资源分组与告警模板关联关系
+        ///
+        /// 提交资源分组批量关联自定义告警模板异步任务，由异步任务覆盖性创建告警规则。
+        /// 每个用户创建处于待执行状态的异步任务数量上限为100个，单个资源分组仅可有1个未完成的任务。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<UpdateResourceGroupTemplateRelationsResponse> UpdateResourceGroupTemplateRelationsAsync(UpdateResourceGroupTemplateRelationsRequest updateResourceGroupTemplateRelationsRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(updateResourceGroupTemplateRelationsRequest.GroupId, out var valueOfGroupId)) urlParam.Add("group_id", valueOfGroupId);
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/resource-groups/{group_id}/alarm-templates", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", updateResourceGroupTemplateRelationsRequest);
+            var response = await DoHttpRequestAsync("PUT", request);
+            return JsonUtils.DeSerializeNull<UpdateResourceGroupTemplateRelationsResponse>(response);
+        }
+
+        public AsyncInvoker<UpdateResourceGroupTemplateRelationsResponse> UpdateResourceGroupTemplateRelationsAsyncInvoker(UpdateResourceGroupTemplateRelationsRequest updateResourceGroupTemplateRelationsRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(updateResourceGroupTemplateRelationsRequest.GroupId, out var valueOfGroupId)) urlParam.Add("group_id", valueOfGroupId);
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/resource-groups/{group_id}/alarm-templates", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", updateResourceGroupTemplateRelationsRequest);
+            return new AsyncInvoker<UpdateResourceGroupTemplateRelationsResponse>(this, "PUT", request, JsonUtils.DeSerializeNull<UpdateResourceGroupTemplateRelationsResponse>);
+        }
+        
+        /// <summary>
+        /// 修改告警模板与资源分组关联关系
+        ///
+        /// 提交告警模板批量关联资源分组异步任务，由异步任务覆盖性创建告警规则。
+        /// 每个用户创建处于待执行状态的异步任务数量上限为100个，单个告警模板仅可有1个未完成的任务。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<UpdateTemplateResourceGroupRelationsResponse> UpdateTemplateResourceGroupRelationsAsync(UpdateTemplateResourceGroupRelationsRequest updateTemplateResourceGroupRelationsRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(updateTemplateResourceGroupRelationsRequest.TemplateId, out var valueOfTemplateId)) urlParam.Add("template_id", valueOfTemplateId);
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/alarm-templates/{template_id}/resource-groups", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", updateTemplateResourceGroupRelationsRequest);
+            var response = await DoHttpRequestAsync("PUT", request);
+            return JsonUtils.DeSerializeNull<UpdateTemplateResourceGroupRelationsResponse>(response);
+        }
+
+        public AsyncInvoker<UpdateTemplateResourceGroupRelationsResponse> UpdateTemplateResourceGroupRelationsAsyncInvoker(UpdateTemplateResourceGroupRelationsRequest updateTemplateResourceGroupRelationsRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(updateTemplateResourceGroupRelationsRequest.TemplateId, out var valueOfTemplateId)) urlParam.Add("template_id", valueOfTemplateId);
+            var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/alarm-templates/{template_id}/resource-groups", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", updateTemplateResourceGroupRelationsRequest);
+            return new AsyncInvoker<UpdateTemplateResourceGroupRelationsResponse>(this, "PUT", request, JsonUtils.DeSerializeNull<UpdateTemplateResourceGroupRelationsResponse>);
         }
         
     }

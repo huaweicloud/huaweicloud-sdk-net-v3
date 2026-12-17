@@ -11,25 +11,25 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Ces.V2.Model
 {
     /// <summary>
-    /// **参数解释**： 资源维度 
+    /// **参数解释**： 资源维度。 
     /// </summary>
     public class MetricDataPointDimensions 
     {
 
         /// <summary>
-        /// **参数解释**： 资源维度名称 **取值范围**： 最小长度1，最大长度32 
+        /// **参数解释**： 资源维度名称。 **取值范围**： 最小长度1，最大长度32。 
         /// </summary>
         [JsonProperty("name", NullValueHandling = NullValueHandling.Ignore)]
         public string Name { get; set; }
 
         /// <summary>
-        /// **参数解释**： 资源维度值 **取值范围**： 最小长度1，最大长度256 
+        /// **参数解释**： 资源维度值。 **取值范围**： 最小长度1，最大长度256。 
         /// </summary>
         [JsonProperty("value", NullValueHandling = NullValueHandling.Ignore)]
         public string Value { get; set; }
 
         /// <summary>
-        /// **参数解释**： 实际维度信息。 **取值范围**： 字符串长度在 1 到 1024 之间。 
+        /// **参数解释**： 实际维度信息。 **取值范围**： 字符串长度在1到1024之间。 
         /// </summary>
         [JsonProperty("origin_value", NullValueHandling = NullValueHandling.Ignore)]
         public string OriginValue { get; set; }

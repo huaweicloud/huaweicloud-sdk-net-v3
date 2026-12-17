@@ -17,21 +17,21 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
     {
 
         /// <summary>
-        /// **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中service_id字段即为服务ID。 **约束限制：** 不涉及。 **取值范围：** 服务ID。 **默认取值：** 不涉及。
+        /// **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中service_id字段即为服务ID。默认不过滤[，支持多值查询](tag:hk,hc)。 **约束限制：** 不涉及。 **取值范围：** 服务ID。 **默认取值：** 不涉及。
         /// </summary>
         [SDKProperty("id", IsQuery = true)]
         [JsonProperty("id", NullValueHandling = NullValueHandling.Ignore)]
         public string Id { get; set; }
 
         /// <summary>
-        /// **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        /// **参数解释：** 资源池ID，查询指定资源池下的服务，可通过[查询资源池列表](ShowPool.xml)获取。默认不过滤[，支持多值查询](tag:hk,hc)。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         /// </summary>
         [SDKProperty("pool_id", IsQuery = true)]
         [JsonProperty("pool_id", NullValueHandling = NullValueHandling.Ignore)]
         public string PoolId { get; set; }
 
         /// <summary>
-        /// **参数解释：** 资源池name，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        /// **参数解释：** 资源池名称，查询指定资源池下的服务，可通过[查询资源池列表](ShowPool.xml)获取。默认不过滤[，支持模糊搜索，支持多值查询](tag:hk,hc)。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         /// </summary>
         [SDKProperty("pool_name", IsQuery = true)]
         [JsonProperty("pool_name", NullValueHandling = NullValueHandling.Ignore)]
@@ -45,49 +45,49 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public string SortKey { get; set; }
 
         /// <summary>
-        /// **参数解释：** 服务当前状态，查询指定状态的过滤。默认不过滤。 **约束限制：** 不涉及。 **取值范围：** - DEPLOYING：部署中。 - FAILED：失败。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中。 - STOPPING：停止中。 - CONCERNING：告警。 - UPGRADING：升级中。 - ERROR：异常。 - INTERRUPTING：中断中。 **默认取值：** 不涉及。
+        /// **参数解释：** 服务当前状态，查询指定状态的过滤。默认不过滤[，支持多值查询](tag:hk,hc)。 **约束限制：** 不涉及。 **取值范围：** - DEPLOYING：部署中。 - FAILED：失败。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中。 - STOPPING：停止中。 - CONCERNING：告警。 - UPGRADING：升级中。 - ERROR：异常。 - INTERRUPTING：中断中。 **默认取值：** 不涉及。
         /// </summary>
         [SDKProperty("status", IsQuery = true)]
         [JsonProperty("status", NullValueHandling = NullValueHandling.Ignore)]
         public string Status { get; set; }
 
         /// <summary>
-        /// **参数解释：** 服务名，用户在[创建服务](CreateInferService.xml)时自定义。 **约束限制：** 服务在删除之前名字不能重复。 **取值范围：** 支持1-128个字符，可以包含字母、汉字、数字、连字符和下划线。 **默认取值：** 不涉及。
+        /// **参数解释：** 服务名，用户在[创建服务](CreateInferService.xml)时自定义。默认不过滤[，支持模糊搜索，支持多值查询](tag:hk,hc)。 **约束限制：** 服务在删除之前名字不能重复。 **取值范围：** 支持1-128个字符，可以包含字母、汉字、数字、连字符和下划线。 **默认取值：** 不涉及。
         /// </summary>
         [SDKProperty("name", IsQuery = true)]
         [JsonProperty("name", NullValueHandling = NullValueHandling.Ignore)]
         public string Name { get; set; }
 
         /// <summary>
-        /// **参数解释：** 认证类型，默认不过滤。 **约束限制：** 不涉及。 **取值范围：** - TOKEN：IAM Token认证。 - API_KEY：API Key认证。 - NONE：无认证。 **默认取值：** 不涉及。
+        /// **参数解释：** 认证类型，默认不过滤[，支持多值查询](tag:hk,hc)。 **约束限制：** 不涉及。 **取值范围：** - TOKEN：IAM Token认证。 - API_KEY：API Key认证。 - NONE：无认证。 **默认取值：** 不涉及。
         /// </summary>
         [SDKProperty("auth_type", IsQuery = true)]
         [JsonProperty("auth_type", NullValueHandling = NullValueHandling.Ignore)]
         public string AuthType { get; set; }
 
         /// <summary>
-        /// **参数解释：** 推理服务类型。 **约束限制：** 不涉及。 **取值范围：** - REAL_TIME：在线服务。 - ASYNC_REAL_TIME：异步服务。 **默认取值：** 不涉及。
+        /// **参数解释：** 推理服务类型。默认不过滤[，支持多值查询](tag:hk,hc)。 **约束限制：** 不涉及。 **取值范围：** - REAL_TIME：在线服务。 - ASYNC_REAL_TIME：异步服务。 **默认取值：** 不涉及。
         /// </summary>
         [SDKProperty("type", IsQuery = true)]
         [JsonProperty("type", NullValueHandling = NullValueHandling.Ignore)]
         public string Type { get; set; }
 
         /// <summary>
-        /// **参数解释：** 服务描述，模糊查询，默认不过滤。由用户[创建服务](CreateInferService.xml)时自行填写。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        /// **参数解释：** 服务描述，由用户[创建服务](CreateInferService.xml)时自行填写。默认不过滤[，支持模糊搜索，支持多值查询](tag:hk,hc)。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         /// </summary>
         [SDKProperty("description", IsQuery = true)]
         [JsonProperty("description", NullValueHandling = NullValueHandling.Ignore)]
         public string Description { get; set; }
 
         /// <summary>
-        /// **参数解释：** 工作空间ID。 **取值范围：** - 0：默认空间ID - 由数字和小写字母组成的32位字符：其他空间ID，可参考[工作空间创建](CreateWorkspace.xml) **约束限制：** 不涉及。 **默认取值：** 不涉及。
+        /// **参数解释：** 工作空间ID。 **取值范围：** - 0：默认空间ID - 由数字和小写字母组成的32位字符：其他空间ID，可参考[工作空间创建](CreateWorkspace.xml) **约束限制：** 不涉及。 **默认取值：** \&quot;0\&quot;。
         /// </summary>
         [SDKProperty("workspace_id", IsQuery = true)]
         [JsonProperty("workspace_id", NullValueHandling = NullValueHandling.Ignore)]
         public string WorkspaceId { get; set; }
 
         /// <summary>
-        /// **参数解释：** 创建者，即创建服务的用户名。 **约束限制：** 不涉及。 **取值范围：** 创建服务的用户名。 **默认取值：** 不涉及。
+        /// **参数解释：** 创建者，即创建服务的用户名。默认不过滤[，支持模糊搜索，支持多值查询](tag:hk,hc)。 **约束限制：** 不涉及。 **取值范围：** 创建服务的用户名。 **默认取值：** 不涉及。
         /// </summary>
         [SDKProperty("user_name", IsQuery = true)]
         [JsonProperty("user_name", NullValueHandling = NullValueHandling.Ignore)]
@@ -101,18 +101,53 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public string Tags { get; set; }
 
         /// <summary>
-        /// **参数解释：** 资产ID，查询使用了指定资产的服务，默认不过滤。可通过[资产管理][模型列表]获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        /// **参数解释：** 资产ID，查询使用了指定资产的服务，可通过[资产管理][模型列表]获取。默认不过滤[，支持多值查询](tag:hk,hc)。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         /// </summary>
         [SDKProperty("asset_id", IsQuery = true)]
         [JsonProperty("asset_id", NullValueHandling = NullValueHandling.Ignore)]
         public string AssetId { get; set; }
 
         /// <summary>
-        /// **参数解释：** 节点IP地址，按节点IP地址查询该节点IP下POD对应的服务，默认不过滤。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        /// **参数解释：** 节点IP地址，按节点IP地址查询该节点IP下POD对应的服务。默认不过滤[，支持多值查询](tag:hk,hc)。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         /// </summary>
         [SDKProperty("node_ip", IsQuery = true)]
         [JsonProperty("node_ip", NullValueHandling = NullValueHandling.Ignore)]
         public string NodeIp { get; set; }
+
+        /// <summary>
+        /// **参数解释：** 预热任务名称，默认不过滤。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        /// </summary>
+        [SDKProperty("os_warm_up_task_name", IsQuery = true)]
+        [JsonProperty("os_warm_up_task_name", NullValueHandling = NullValueHandling.Ignore)]
+        public string OsWarmUpTaskName { get; set; }
+
+        /// <summary>
+        /// **参数解释：** 服务访问类型，默认不过滤。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        /// </summary>
+        [SDKProperty("service_access_type", IsQuery = true)]
+        [JsonProperty("service_access_type", NullValueHandling = NullValueHandling.Ignore)]
+        public string ServiceAccessType { get; set; }
+
+        /// <summary>
+        /// **参数解释：** 任务类型，默认不过滤。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        /// </summary>
+        [SDKProperty("task_type", IsQuery = true)]
+        [JsonProperty("task_type", NullValueHandling = NullValueHandling.Ignore)]
+        public string TaskType { get; set; }
+
+        /// <summary>
+        /// **参数解释：** 用户ID，默认不过滤。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        /// </summary>
+        [SDKProperty("user_id", IsQuery = true)]
+        [JsonProperty("user_id", NullValueHandling = NullValueHandling.Ignore)]
+        public string UserId { get; set; }
+
+        /// <summary>
+        /// **参数解释：** 部署当前状态，查询包含指定部署状态的服务。支持多值查询，默认不过滤。 **约束限制：** 不涉及。 **取值范围：** - DEPLOYING：部署中。 - FAILED：失败。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中。 - STOPPING：停止中。 - CONCERNING：告警。 - UPGRADING：升级中。 - ERROR：异常。 - INTERRUPTING：中断中。 **默认取值：** 不涉及。
+        /// </summary>
+        [SDKProperty("deploy_status", IsQuery = true)]
+        [JsonProperty("deploy_status", NullValueHandling = NullValueHandling.Ignore)]
+        public string DeployStatus { get; set; }
 
         /// <summary>
         /// **参数解释：** 排序方式 **约束限制：** 不涉及。 **取值范围：** - ASC: 递增排序。 - DESC: 递减排序。 **默认取值：** DESC。
@@ -158,6 +193,11 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  tags: ").Append(Tags).Append("\n");
             sb.Append("  assetId: ").Append(AssetId).Append("\n");
             sb.Append("  nodeIp: ").Append(NodeIp).Append("\n");
+            sb.Append("  osWarmUpTaskName: ").Append(OsWarmUpTaskName).Append("\n");
+            sb.Append("  serviceAccessType: ").Append(ServiceAccessType).Append("\n");
+            sb.Append("  taskType: ").Append(TaskType).Append("\n");
+            sb.Append("  userId: ").Append(UserId).Append("\n");
+            sb.Append("  deployStatus: ").Append(DeployStatus).Append("\n");
             sb.Append("  sortDir: ").Append(SortDir).Append("\n");
             sb.Append("  limit: ").Append(Limit).Append("\n");
             sb.Append("  offset: ").Append(Offset).Append("\n");
@@ -193,6 +233,11 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.Tags != input.Tags || (this.Tags != null && !this.Tags.Equals(input.Tags))) return false;
             if (this.AssetId != input.AssetId || (this.AssetId != null && !this.AssetId.Equals(input.AssetId))) return false;
             if (this.NodeIp != input.NodeIp || (this.NodeIp != null && !this.NodeIp.Equals(input.NodeIp))) return false;
+            if (this.OsWarmUpTaskName != input.OsWarmUpTaskName || (this.OsWarmUpTaskName != null && !this.OsWarmUpTaskName.Equals(input.OsWarmUpTaskName))) return false;
+            if (this.ServiceAccessType != input.ServiceAccessType || (this.ServiceAccessType != null && !this.ServiceAccessType.Equals(input.ServiceAccessType))) return false;
+            if (this.TaskType != input.TaskType || (this.TaskType != null && !this.TaskType.Equals(input.TaskType))) return false;
+            if (this.UserId != input.UserId || (this.UserId != null && !this.UserId.Equals(input.UserId))) return false;
+            if (this.DeployStatus != input.DeployStatus || (this.DeployStatus != null && !this.DeployStatus.Equals(input.DeployStatus))) return false;
             if (this.SortDir != input.SortDir || (this.SortDir != null && !this.SortDir.Equals(input.SortDir))) return false;
             if (this.Limit != input.Limit || (this.Limit != null && !this.Limit.Equals(input.Limit))) return false;
             if (this.Offset != input.Offset || (this.Offset != null && !this.Offset.Equals(input.Offset))) return false;
@@ -222,6 +267,11 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.Tags != null) hashCode = hashCode * 59 + this.Tags.GetHashCode();
                 if (this.AssetId != null) hashCode = hashCode * 59 + this.AssetId.GetHashCode();
                 if (this.NodeIp != null) hashCode = hashCode * 59 + this.NodeIp.GetHashCode();
+                if (this.OsWarmUpTaskName != null) hashCode = hashCode * 59 + this.OsWarmUpTaskName.GetHashCode();
+                if (this.ServiceAccessType != null) hashCode = hashCode * 59 + this.ServiceAccessType.GetHashCode();
+                if (this.TaskType != null) hashCode = hashCode * 59 + this.TaskType.GetHashCode();
+                if (this.UserId != null) hashCode = hashCode * 59 + this.UserId.GetHashCode();
+                if (this.DeployStatus != null) hashCode = hashCode * 59 + this.DeployStatus.GetHashCode();
                 if (this.SortDir != null) hashCode = hashCode * 59 + this.SortDir.GetHashCode();
                 if (this.Limit != null) hashCode = hashCode * 59 + this.Limit.GetHashCode();
                 if (this.Offset != null) hashCode = hashCode * 59 + this.Offset.GetHashCode();

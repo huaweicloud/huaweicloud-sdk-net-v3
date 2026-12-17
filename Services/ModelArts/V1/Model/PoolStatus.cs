@@ -64,6 +64,18 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         [JsonProperty("clusters", NullValueHandling = NullValueHandling.Ignore)]
         public PoolStatusClusters Clusters { get; set; }
 
+        /// <summary>
+        /// 
+        /// </summary>
+        [JsonProperty("nodeFragmentation", NullValueHandling = NullValueHandling.Ignore)]
+        public NodeFragmentation NodeFragmentation { get; set; }
+
+        /// <summary>
+        /// 按节点池统计节点碎片。
+        /// </summary>
+        [JsonProperty("nodePoolFragmentation", NullValueHandling = NullValueHandling.Ignore)]
+        public List<NodeFragmentation> NodePoolFragmentation { get; set; }
+
 
 
         /// <summary>
@@ -81,6 +93,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  parent: ").Append(Parent).Append("\n");
             sb.Append("  root: ").Append(Root).Append("\n");
             sb.Append("  clusters: ").Append(Clusters).Append("\n");
+            sb.Append("  nodeFragmentation: ").Append(NodeFragmentation).Append("\n");
+            sb.Append("  nodePoolFragmentation: ").Append(NodePoolFragmentation).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -107,6 +121,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.Parent != input.Parent || (this.Parent != null && !this.Parent.Equals(input.Parent))) return false;
             if (this.Root != input.Root || (this.Root != null && !this.Root.Equals(input.Root))) return false;
             if (this.Clusters != input.Clusters || (this.Clusters != null && !this.Clusters.Equals(input.Clusters))) return false;
+            if (this.NodeFragmentation != input.NodeFragmentation || (this.NodeFragmentation != null && !this.NodeFragmentation.Equals(input.NodeFragmentation))) return false;
+            if (this.NodePoolFragmentation != input.NodePoolFragmentation || (this.NodePoolFragmentation != null && input.NodePoolFragmentation != null && !this.NodePoolFragmentation.SequenceEqual(input.NodePoolFragmentation))) return false;
 
             return true;
         }
@@ -127,6 +143,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.Parent != null) hashCode = hashCode * 59 + this.Parent.GetHashCode();
                 if (this.Root != null) hashCode = hashCode * 59 + this.Root.GetHashCode();
                 if (this.Clusters != null) hashCode = hashCode * 59 + this.Clusters.GetHashCode();
+                if (this.NodeFragmentation != null) hashCode = hashCode * 59 + this.NodeFragmentation.GetHashCode();
+                if (this.NodePoolFragmentation != null) hashCode = hashCode * 59 + this.NodePoolFragmentation.GetHashCode();
                 return hashCode;
             }
         }

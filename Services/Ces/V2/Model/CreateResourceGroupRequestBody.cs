@@ -16,9 +16,9 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
     public class CreateResourceGroupRequestBody 
     {
         /// <summary>
-        /// **参数解释** [天翼云、移动云不支持该字段。](tag:ctc,cmcc)资源层级，资源生效范围。选择云产品，则云产品及其子层级均可进入该资源分组，选择子维度，则只生效具体的子维度。不传表示子维度。 **约束限制** 不涉及。 **取值范围** - product: 云产品 - dimension: 子维度 **默认取值** 不涉及。 
+        /// **参数解释**： [天翼云、移动云不支持该字段。](tag:ctc,cmcc)资源层级，资源生效范围。选择云产品，则云产品及其子层级均可进入该资源分组，选择子维度，则只生效具体的子维度。不传表示子维度。 **约束限制**： 不涉及。 **取值范围**： - product: 云产品 - dimension: 子维度 **默认取值**： 不涉及。 
         /// </summary>
-        /// <value>**参数解释** [天翼云、移动云不支持该字段。](tag:ctc,cmcc)资源层级，资源生效范围。选择云产品，则云产品及其子层级均可进入该资源分组，选择子维度，则只生效具体的子维度。不传表示子维度。 **约束限制** 不涉及。 **取值范围** - product: 云产品 - dimension: 子维度 **默认取值** 不涉及。 </value>
+        /// <value>**参数解释**： [天翼云、移动云不支持该字段。](tag:ctc,cmcc)资源层级，资源生效范围。选择云产品，则云产品及其子层级均可进入该资源分组，选择子维度，则只生效具体的子维度。不传表示子维度。 **约束限制**： 不涉及。 **取值范围**： - product: 云产品 - dimension: 子维度 **默认取值**： 不涉及。 </value>
         [JsonConverter(typeof(EnumClassConverter<ResourceLevelEnum>))]
         public class ResourceLevelEnum
         {
@@ -132,73 +132,73 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
 
 
         /// <summary>
-        /// **参数解释** 资源分组的名称 **约束限制** 不涉及 **取值范围** 只能为字母、数字、汉字、-或_，长度为[1,128]个字符 **默认取值** 不涉及 
+        /// **参数解释**： 资源分组的名称。 **约束限制**： 不涉及。 **取值范围**： 只能为字母、数字、汉字、-或_，长度为1到128个字符。 **默认取值**： 不涉及。 
         /// </summary>
         [JsonProperty("group_name", NullValueHandling = NullValueHandling.Ignore)]
         public string GroupName { get; set; }
 
         /// <summary>
-        /// **参数解释** 资源分组归属企业项目ID **约束限制** 不涉及 **取值范围** 由数字、字母和-组成，或者为0（默认企业项目ID）。 **默认取值** 不涉及 
+        /// **参数解释**： 资源分组归属企业项目ID。如何查询企业项目ID，请参考[[获取企业项目ID](https://support.huaweicloud.com/api-ces/ces_03_0061.html)](tag:hc)[[获取企业项目ID](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0061.html)](tag:hk)[[获取企业项目ID](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0061.html)](tag:hws_eu)[[获取企业项目ID](ces_03_0061.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **约束限制**： 不涉及。 **取值范围**： 由数字、字母和-组成，或者为0（默认企业项目ID）。 **默认取值**： 不涉及。 
         /// </summary>
         [JsonProperty("enterprise_project_id", NullValueHandling = NullValueHandling.Ignore)]
         public string EnterpriseProjectId { get; set; }
 
         /// <summary>
-        /// **参数解释** 资源分组添加资源方式 **约束限制** 不涉及 **取值范围** 取值只能为EPS（同步企业项目），TAG（标签动态匹配），NAME（实例名称）[天翼云、移动云不支持该枚举值。](tag:ctc,cmcc)，COMB（组合匹配），不传为手动添加。 **默认取值** 不涉及 
+        /// **参数解释**： 资源分组添加资源方式。 **约束限制**： 不涉及。 **取值范围**： 枚举值，不传为手动添加。 - EPS：同步企业项目 - TAG：标签动态匹配 - NAME：实例名称 - COMB：组合匹配 **默认取值**： 不涉及。 
         /// </summary>
         [JsonProperty("type", NullValueHandling = NullValueHandling.Ignore)]
         public string Type { get; set; }
 
         /// <summary>
-        /// **参数解释** 标签动态匹配时的关联标签。 **约束限制** type为TAG时必传，不超过50个标签。 
+        /// **参数解释**： 标签动态匹配时的关联标签。 **约束限制**： type为TAG时必传，不超过50个标签。 
         /// </summary>
         [JsonProperty("tags", NullValueHandling = NullValueHandling.Ignore)]
         public List<ResourceGroupTagRelation> Tags { get; set; }
 
         /// <summary>
-        /// **参数解释** 该资源分组内包含的资源来源的企业项目ID。 **约束限制** type为EPS时必传，不超过50个企业项目ID。 
+        /// **参数解释**： 该资源分组内包含的资源来源的企业项目ID。 **约束限制**： type为EPS时必传，不超过50个企业项目ID。 
         /// </summary>
         [JsonProperty("association_ep_ids", NullValueHandling = NullValueHandling.Ignore)]
         public List<string> AssociationEpIds { get; set; }
 
         /// <summary>
-        /// **参数解释** 云服务名称,格式为\&quot;dcs,ecs\&quot;,支持的云服务providers请参考《配置审计API参考》中的\&quot;支持的服务和资源类型\&quot;章节 **约束限制** 不涉及 **取值范围** 长度为[0,512]个字符 **默认取值** 不涉及 
+        /// **参数解释**： 云服务名称,格式为\&quot;dcs,ecs\&quot;,支持的云服务providers请参考《配置审计API参考》中的\&quot;支持的服务和资源类型\&quot;章节。 **约束限制**： 不涉及。 **取值范围**： 长度为0到512个字符。 **默认取值**： 不涉及。 
         /// </summary>
         [JsonProperty("providers", NullValueHandling = NullValueHandling.Ignore)]
         public string Providers { get; set; }
 
         /// <summary>
-        /// **参数解释** 匹配企业项目或匹配标签参数。 **约束限制** 不超过50个条件。 
+        /// **参数解释**： 匹配企业项目或匹配标签参数。 **约束限制**： 不超过50个条件。 
         /// </summary>
         [JsonProperty("enterprise_project_id_and_tags", NullValueHandling = NullValueHandling.Ignore)]
         public List<EnterpriseProjectIdAndTags> EnterpriseProjectIdAndTags { get; set; }
 
         /// <summary>
-        /// **参数解释** 手动创建时的资源详情。 **约束限制** 不超过1000个资源。 
+        /// **参数解释**： 手动创建时的资源详情。 **约束限制**： 不超过1000个资源。 
         /// </summary>
         [JsonProperty("resources", NullValueHandling = NullValueHandling.Ignore)]
         public List<Resource> Resources { get; set; }
 
         /// <summary>
-        /// **参数解释** [天翼云、移动云不支持该字段。](tag:ctc,cmcc)手动创建，选择资源层级为云产品时的资源详情。 **约束限制** 不超过50个资源。 
+        /// **参数解释**： [天翼云、移动云不支持该字段。](tag:ctc,cmcc)手动创建，选择资源层级为云产品时的资源详情。 **约束限制**： 不超过50个资源。 
         /// </summary>
         [JsonProperty("product_resources", NullValueHandling = NullValueHandling.Ignore)]
         public List<ProductResource> ProductResources { get; set; }
 
         /// <summary>
-        /// **参数解释** [天翼云、移动云不支持该字段。](tag:ctc,cmcc)实例名称匹配参数。 **约束限制** type为NAME时必传，不超过50个实例。 
+        /// **参数解释**： [天翼云、移动云不支持该字段。](tag:ctc,cmcc)实例名称匹配参数。 **约束限制**： type为NAME时必传，不超过50个实例。 
         /// </summary>
         [JsonProperty("instances", NullValueHandling = NullValueHandling.Ignore)]
         public List<Instance> Instances { get; set; }
 
         /// <summary>
-        /// **参数解释** [天翼云、移动云不支持该字段。](tag:ctc,cmcc)创建资源层级为云产品时的云产品名称，一般由\&quot;服务命名空间,服务首层维度名称\&quot;组成，如\&quot;SYS.ECS,instance_id\&quot;。多个云产品则用“;”隔开，如\&quot;SERVICE.BMS,instance_id;SYS.ECS,instance_id\&quot;。 **约束限制** 不涉及。 **取值范围** 长度[0,10240]个字符 **默认取值** 不涉及。
+        /// **参数解释**： [天翼云、移动云不支持该字段。](tag:ctc,cmcc)创建资源层级为云产品时的云产品名称，一般由\&quot;服务命名空间,服务首层维度名称\&quot;组成，如\&quot;SYS.ECS,instance_id\&quot;。多个云产品则用“;”隔开，如\&quot;SERVICE.BMS,instance_id;SYS.ECS,instance_id\&quot;。 **约束限制**： 不涉及。 **取值范围**： 长度0到10240个字符。 **默认取值**： 不涉及。 
         /// </summary>
         [JsonProperty("product_names", NullValueHandling = NullValueHandling.Ignore)]
         public string ProductNames { get; set; }
 
         /// <summary>
-        /// **参数解释** [天翼云、移动云不支持该字段。](tag:ctc,cmcc)资源层级，资源生效范围。选择云产品，则云产品及其子层级均可进入该资源分组，选择子维度，则只生效具体的子维度。不传表示子维度。 **约束限制** 不涉及。 **取值范围** - product: 云产品 - dimension: 子维度 **默认取值** 不涉及。 
+        /// **参数解释**： [天翼云、移动云不支持该字段。](tag:ctc,cmcc)资源层级，资源生效范围。选择云产品，则云产品及其子层级均可进入该资源分组，选择子维度，则只生效具体的子维度。不传表示子维度。 **约束限制**： 不涉及。 **取值范围**： - product: 云产品 - dimension: 子维度 **默认取值**： 不涉及。 
         /// </summary>
         [JsonProperty("resource_level", NullValueHandling = NullValueHandling.Ignore)]
         public ResourceLevelEnum ResourceLevel { get; set; }
@@ -207,6 +207,12 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
         /// </summary>
         [JsonProperty("comb_relation", NullValueHandling = NullValueHandling.Ignore)]
         public CombRelation CombRelation { get; set; }
+
+        /// <summary>
+        /// 
+        /// </summary>
+        [JsonProperty("notification_detail", NullValueHandling = NullValueHandling.Ignore)]
+        public NotificationDetail NotificationDetail { get; set; }
 
 
 
@@ -230,6 +236,7 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
             sb.Append("  productNames: ").Append(ProductNames).Append("\n");
             sb.Append("  resourceLevel: ").Append(ResourceLevel).Append("\n");
             sb.Append("  combRelation: ").Append(CombRelation).Append("\n");
+            sb.Append("  notificationDetail: ").Append(NotificationDetail).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -261,6 +268,7 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
             if (this.ProductNames != input.ProductNames || (this.ProductNames != null && !this.ProductNames.Equals(input.ProductNames))) return false;
             if (this.ResourceLevel != input.ResourceLevel) return false;
             if (this.CombRelation != input.CombRelation || (this.CombRelation != null && !this.CombRelation.Equals(input.CombRelation))) return false;
+            if (this.NotificationDetail != input.NotificationDetail || (this.NotificationDetail != null && !this.NotificationDetail.Equals(input.NotificationDetail))) return false;
 
             return true;
         }
@@ -286,6 +294,7 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
                 if (this.ProductNames != null) hashCode = hashCode * 59 + this.ProductNames.GetHashCode();
                 hashCode = hashCode * 59 + this.ResourceLevel.GetHashCode();
                 if (this.CombRelation != null) hashCode = hashCode * 59 + this.CombRelation.GetHashCode();
+                if (this.NotificationDetail != null) hashCode = hashCode * 59 + this.NotificationDetail.GetHashCode();
                 return hashCode;
             }
         }

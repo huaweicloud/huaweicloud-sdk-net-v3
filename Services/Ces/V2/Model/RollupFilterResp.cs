@@ -11,9 +11,9 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Ces.V2.Model
 {
     /// <summary>
-    /// **参数解释** 聚合规则 **取值范围** - last:最新值 - max:最大值 - min:最小值 - average:平均值 - sum:求和值 
+    /// **参数解释**： 聚合规则。 **取值范围**： - last：最新值 - max：最大值 - min：最小值 - average：平均值 - sum：求和值 
     /// </summary>
-    /// <value>**参数解释** 聚合规则 **取值范围** - last:最新值 - max:最大值 - min:最小值 - average:平均值 - sum:求和值 </value>
+    /// <value>**参数解释**： 聚合规则。 **取值范围**： - last：最新值 - max：最大值 - min：最小值 - average：平均值 - sum：求和值 </value>
     
     [JsonConverter(typeof(StringEnumConverter))]
     

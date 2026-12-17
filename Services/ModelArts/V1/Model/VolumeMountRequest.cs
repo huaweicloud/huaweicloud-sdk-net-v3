@@ -16,12 +16,17 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
     public class VolumeMountRequest 
     {
         /// <summary>
-        /// **参数解释**：notebook支持的扩展存储类型，详见[[开发环境中如何选择存储](https://support.huaweicloud.com/usermanual-standard-modelarts/devtool-modelarts_0004.html#section7)](tag:hc)[[开发环境中如何选择存储](https://support.huaweicloud.com/intl/zh-cn/usermanual-standard-modelarts/devtool-modelarts_0004.html#section6)](tag:hk)[《用户指南》的“开发环境中如何选择存储”章节](tag:fcs,fcs-super) **约束限制**：不涉及 **默认取值**：不涉及。 **取值范围**：枚举类型，取值如下： - EVS：云硬盘 - OBS：对象存储服务 - OBSFS：并行文件系统（PFS） - EFS：弹性文件服务（SFS Turbo）
+        /// **参数解释**：支持的存储类型。不同存储类型的差异，详见[[开发环境中如何选择存储](https://support.huaweicloud.com/devtool-modelarts/devtool-modelarts_0005.html)](tag:hc)[[开发环境中如何选择存储](https://support.huaweicloud.com/intl/zh-cn/devtool-modelarts/devtool-modelarts_0005.html)](tag:hk)[《用户指南》的“开发环境中如何选择存储”章节](tag:fcs,hcso)。 **约束限制**：不涉及 **默认取值**：不涉及。 **取值范围**：枚举类型，取值如下： - EVS：云硬盘 - OBS：对象存储服务 - OBSFS：并行文件系统（PFS） - EFS：弹性文件服务（SFS Turbo）
         /// </summary>
-        /// <value>**参数解释**：notebook支持的扩展存储类型，详见[[开发环境中如何选择存储](https://support.huaweicloud.com/usermanual-standard-modelarts/devtool-modelarts_0004.html#section7)](tag:hc)[[开发环境中如何选择存储](https://support.huaweicloud.com/intl/zh-cn/usermanual-standard-modelarts/devtool-modelarts_0004.html#section6)](tag:hk)[《用户指南》的“开发环境中如何选择存储”章节](tag:fcs,fcs-super) **约束限制**：不涉及 **默认取值**：不涉及。 **取值范围**：枚举类型，取值如下： - EVS：云硬盘 - OBS：对象存储服务 - OBSFS：并行文件系统（PFS） - EFS：弹性文件服务（SFS Turbo）</value>
+        /// <value>**参数解释**：支持的存储类型。不同存储类型的差异，详见[[开发环境中如何选择存储](https://support.huaweicloud.com/devtool-modelarts/devtool-modelarts_0005.html)](tag:hc)[[开发环境中如何选择存储](https://support.huaweicloud.com/intl/zh-cn/devtool-modelarts/devtool-modelarts_0005.html)](tag:hk)[《用户指南》的“开发环境中如何选择存储”章节](tag:fcs,hcso)。 **约束限制**：不涉及 **默认取值**：不涉及。 **取值范围**：枚举类型，取值如下： - EVS：云硬盘 - OBS：对象存储服务 - OBSFS：并行文件系统（PFS） - EFS：弹性文件服务（SFS Turbo）</value>
         [JsonConverter(typeof(EnumClassConverter<CategoryEnum>))]
         public class CategoryEnum
         {
+            /// <summary>
+            /// Enum EVS for value: EVS
+            /// </summary>
+            public static readonly CategoryEnum EVS = new CategoryEnum("EVS");
+
             /// <summary>
             /// Enum OBS for value: OBS
             /// </summary>
@@ -40,6 +45,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             private static readonly Dictionary<string, CategoryEnum> StaticFields =
             new Dictionary<string, CategoryEnum>()
             {
+                { "EVS", EVS },
                 { "OBS", OBS },
                 { "OBSFS", OBSFS },
                 { "EFS", EFS },
@@ -253,7 +259,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
 
 
         /// <summary>
-        /// **参数解释**：notebook支持的扩展存储类型，详见[[开发环境中如何选择存储](https://support.huaweicloud.com/usermanual-standard-modelarts/devtool-modelarts_0004.html#section7)](tag:hc)[[开发环境中如何选择存储](https://support.huaweicloud.com/intl/zh-cn/usermanual-standard-modelarts/devtool-modelarts_0004.html#section6)](tag:hk)[《用户指南》的“开发环境中如何选择存储”章节](tag:fcs,fcs-super) **约束限制**：不涉及 **默认取值**：不涉及。 **取值范围**：枚举类型，取值如下： - EVS：云硬盘 - OBS：对象存储服务 - OBSFS：并行文件系统（PFS） - EFS：弹性文件服务（SFS Turbo）
+        /// **参数解释**：支持的存储类型。不同存储类型的差异，详见[[开发环境中如何选择存储](https://support.huaweicloud.com/devtool-modelarts/devtool-modelarts_0005.html)](tag:hc)[[开发环境中如何选择存储](https://support.huaweicloud.com/intl/zh-cn/devtool-modelarts/devtool-modelarts_0005.html)](tag:hk)[《用户指南》的“开发环境中如何选择存储”章节](tag:fcs,hcso)。 **约束限制**：不涉及 **默认取值**：不涉及。 **取值范围**：枚举类型，取值如下： - EVS：云硬盘 - OBS：对象存储服务 - OBSFS：并行文件系统（PFS） - EFS：弹性文件服务（SFS Turbo）
         /// </summary>
         [JsonProperty("category", NullValueHandling = NullValueHandling.Ignore)]
         public CategoryEnum Category { get; set; }
@@ -281,7 +287,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public string MountPath { get; set; }
 
         /// <summary>
-        /// **参数解释**：扩展存储挂载目录是否只读。默认值为false，可读写 **参数约束**：不涉及
+        /// **参数解释**：扩展存储挂载目录是否只读。默认值为false，可读写 **参数约束**：工作目录不支持挂载为只读，设置只读时忽略
         /// </summary>
         [JsonProperty("read_only", NullValueHandling = NullValueHandling.Ignore)]
         public bool? ReadOnly { get; set; }
@@ -297,6 +303,12 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         /// </summary>
         [JsonProperty("capacity", NullValueHandling = NullValueHandling.Ignore)]
         public int? Capacity { get; set; }
+
+        /// <summary>
+        /// **参数解释**：挂载参数列表。 **约束限制**：最多20项，相同文件系统（OBS桶/并行文件系统/SFS Turbo）的工作目录挂载和扩展存储挂载点，挂载参数必须一致 **取值范围**：不涉及。 **默认取值**：无。
+        /// </summary>
+        [JsonProperty("mount_options", NullValueHandling = NullValueHandling.Ignore)]
+        public List<string> MountOptions { get; set; }
 
 
 
@@ -315,6 +327,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  readOnly: ").Append(ReadOnly).Append("\n");
             sb.Append("  dewSecretName: ").Append(DewSecretName).Append("\n");
             sb.Append("  capacity: ").Append(Capacity).Append("\n");
+            sb.Append("  mountOptions: ").Append(MountOptions).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -341,6 +354,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.ReadOnly != input.ReadOnly || (this.ReadOnly != null && !this.ReadOnly.Equals(input.ReadOnly))) return false;
             if (this.DewSecretName != input.DewSecretName || (this.DewSecretName != null && !this.DewSecretName.Equals(input.DewSecretName))) return false;
             if (this.Capacity != input.Capacity || (this.Capacity != null && !this.Capacity.Equals(input.Capacity))) return false;
+            if (this.MountOptions != input.MountOptions || (this.MountOptions != null && input.MountOptions != null && !this.MountOptions.SequenceEqual(input.MountOptions))) return false;
 
             return true;
         }
@@ -361,6 +375,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.ReadOnly != null) hashCode = hashCode * 59 + this.ReadOnly.GetHashCode();
                 if (this.DewSecretName != null) hashCode = hashCode * 59 + this.DewSecretName.GetHashCode();
                 if (this.Capacity != null) hashCode = hashCode * 59 + this.Capacity.GetHashCode();
+                if (this.MountOptions != null) hashCode = hashCode * 59 + this.MountOptions.GetHashCode();
                 return hashCode;
             }
         }

@@ -11,7 +11,7 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Dns.V2.Model
 {
     /// <summary>
-    /// 
+    /// **参数解释：** 终端节点IP地址请求，包含待绑定或解绑的IP地址列表。 **约束限制：** 不涉及。
     /// </summary>
     public class Ipaddresses 
     {

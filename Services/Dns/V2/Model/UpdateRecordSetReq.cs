@@ -11,7 +11,7 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Dns.V2.Model
 {
     /// <summary>
-    /// 
+    /// **参数解释：** 修改记录集请求，包含待修改的记录集名称、描述、TTL、解析记录值等信息。 **约束限制：** 不涉及。
     /// </summary>
     public class UpdateRecordSetReq 
     {
@@ -41,7 +41,7 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
         public int? Ttl { get; set; }
 
         /// <summary>
-        /// **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 默认为空，表示维持原值。
+        /// **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 该字段为字符串数组，每个元素为一条解析记录值。默认为空，表示维持原值。 **约束限制：** 不涉及。
         /// </summary>
         [JsonProperty("records", NullValueHandling = NullValueHandling.Ignore)]
         public List<string> Records { get; set; }

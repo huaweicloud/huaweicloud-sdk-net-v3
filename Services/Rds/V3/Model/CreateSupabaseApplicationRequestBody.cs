@@ -16,9 +16,9 @@ namespace HuaweiCloud.SDK.Rds.V3.Model
     public class CreateSupabaseApplicationRequestBody 
     {
         /// <summary>
-        /// 部署模式。当前仅支持Single。
+        /// 部署模式。Single为单机，Ha为主备（两个节点）。
         /// </summary>
-        /// <value>部署模式。当前仅支持Single。</value>
+        /// <value>部署模式。Single为单机，Ha为主备（两个节点）。</value>
         [JsonConverter(typeof(EnumClassConverter<ModeEnum>))]
         public class ModeEnum
         {
@@ -27,10 +27,16 @@ namespace HuaweiCloud.SDK.Rds.V3.Model
             /// </summary>
             public static readonly ModeEnum SINGLE = new ModeEnum("Single");
 
+            /// <summary>
+            /// Enum HA for value: Ha
+            /// </summary>
+            public static readonly ModeEnum HA = new ModeEnum("Ha");
+
             private static readonly Dictionary<string, ModeEnum> StaticFields =
             new Dictionary<string, ModeEnum>()
             {
                 { "Single", SINGLE },
+                { "Ha", HA },
             };
 
             private string _value;
@@ -259,18 +265,18 @@ namespace HuaweiCloud.SDK.Rds.V3.Model
         public string Version { get; set; }
 
         /// <summary>
-        /// 部署模式。当前仅支持Single。
+        /// 部署模式。Single为单机，Ha为主备（两个节点）。
         /// </summary>
         [JsonProperty("mode", NullValueHandling = NullValueHandling.Ignore)]
         public ModeEnum Mode { get; set; }
         /// <summary>
-        /// 规格码，格式 rds.supabase.{...}。
+        /// 规格码，格式 rds.supabase.{...}。Single模式如rds.supabase.n1.large.2；Ha模式必须以.ha结尾，如rds.supabase.n1.large.2.ha。
         /// </summary>
         [JsonProperty("flavor_ref", NullValueHandling = NullValueHandling.Ignore)]
         public string FlavorRef { get; set; }
 
         /// <summary>
-        /// 可用区ID。Single模式下为1个可用区。
+        /// 可用区ID。Single模式下为1个可用区；Ha模式下为2个可用区，以英文逗号分隔，第一个为主节点可用区。
         /// </summary>
         [JsonProperty("availability_zone", NullValueHandling = NullValueHandling.Ignore)]
         public string AvailabilityZone { get; set; }
@@ -316,6 +322,12 @@ namespace HuaweiCloud.SDK.Rds.V3.Model
         [JsonProperty("existing_instance", NullValueHandling = NullValueHandling.Ignore)]
         public SupabaseExistingInstanceRequest ExistingInstance { get; set; }
 
+        /// <summary>
+        /// 
+        /// </summary>
+        [JsonProperty("eip", NullValueHandling = NullValueHandling.Ignore)]
+        public SupabaseEipConfig Eip { get; set; }
+
 
 
         /// <summary>
@@ -338,6 +350,7 @@ namespace HuaweiCloud.SDK.Rds.V3.Model
             sb.Append("  manageType: ").Append(ManageType).Append("\n");
             sb.Append("  managedInstance: ").Append(ManagedInstance).Append("\n");
             sb.Append("  existingInstance: ").Append(ExistingInstance).Append("\n");
+            sb.Append("  eip: ").Append(Eip).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -369,6 +382,7 @@ namespace HuaweiCloud.SDK.Rds.V3.Model
             if (this.ManageType != input.ManageType) return false;
             if (this.ManagedInstance != input.ManagedInstance || (this.ManagedInstance != null && !this.ManagedInstance.Equals(input.ManagedInstance))) return false;
             if (this.ExistingInstance != input.ExistingInstance || (this.ExistingInstance != null && !this.ExistingInstance.Equals(input.ExistingInstance))) return false;
+            if (this.Eip != input.Eip || (this.Eip != null && !this.Eip.Equals(input.Eip))) return false;
 
             return true;
         }
@@ -394,6 +408,7 @@ namespace HuaweiCloud.SDK.Rds.V3.Model
                 hashCode = hashCode * 59 + this.ManageType.GetHashCode();
                 if (this.ManagedInstance != null) hashCode = hashCode * 59 + this.ManagedInstance.GetHashCode();
                 if (this.ExistingInstance != null) hashCode = hashCode * 59 + this.ExistingInstance.GetHashCode();
+                if (this.Eip != null) hashCode = hashCode * 59 + this.Eip.GetHashCode();
                 return hashCode;
             }
         }

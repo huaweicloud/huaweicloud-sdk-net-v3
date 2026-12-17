@@ -77,12 +77,6 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public List<LtsConfigurationV2> LogConfigs { get; set; }
 
         /// <summary>
-        /// **参数解释：** 服务标签,上限20个 **约束限制：** 不填保留原有值。 **取值范围：** 不涉及 **默认取值：** 不涉及
-        /// </summary>
-        [JsonProperty("tags", NullValueHandling = NullValueHandling.Ignore)]
-        public string Tags { get; set; }
-
-        /// <summary>
         /// **参数解释：** 工作空间id，默认是“0” **约束限制：** 不填保留原有值。 **取值范围：** 不涉及 **默认取值：** 不涉及
         /// </summary>
         [JsonProperty("workspace_id", NullValueHandling = NullValueHandling.Ignore)]
@@ -125,7 +119,6 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  upgradeConfig: ").Append(UpgradeConfig).Append("\n");
             sb.Append("  ltsStrategy: ").Append(LtsStrategy).Append("\n");
             sb.Append("  logConfigs: ").Append(LogConfigs).Append("\n");
-            sb.Append("  tags: ").Append(Tags).Append("\n");
             sb.Append("  workspaceId: ").Append(WorkspaceId).Append("\n");
             sb.Append("  schedule: ").Append(Schedule).Append("\n");
             sb.Append("  customMetricsPath: ").Append(CustomMetricsPath).Append("\n");
@@ -158,7 +151,6 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.UpgradeConfig != input.UpgradeConfig || (this.UpgradeConfig != null && !this.UpgradeConfig.Equals(input.UpgradeConfig))) return false;
             if (this.LtsStrategy != input.LtsStrategy || (this.LtsStrategy != null && !this.LtsStrategy.Equals(input.LtsStrategy))) return false;
             if (this.LogConfigs != input.LogConfigs || (this.LogConfigs != null && input.LogConfigs != null && !this.LogConfigs.SequenceEqual(input.LogConfigs))) return false;
-            if (this.Tags != input.Tags || (this.Tags != null && !this.Tags.Equals(input.Tags))) return false;
             if (this.WorkspaceId != input.WorkspaceId || (this.WorkspaceId != null && !this.WorkspaceId.Equals(input.WorkspaceId))) return false;
             if (this.Schedule != input.Schedule || (this.Schedule != null && input.Schedule != null && !this.Schedule.SequenceEqual(input.Schedule))) return false;
             if (this.CustomMetricsPath != input.CustomMetricsPath || (this.CustomMetricsPath != null && !this.CustomMetricsPath.Equals(input.CustomMetricsPath))) return false;
@@ -185,7 +177,6 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.UpgradeConfig != null) hashCode = hashCode * 59 + this.UpgradeConfig.GetHashCode();
                 if (this.LtsStrategy != null) hashCode = hashCode * 59 + this.LtsStrategy.GetHashCode();
                 if (this.LogConfigs != null) hashCode = hashCode * 59 + this.LogConfigs.GetHashCode();
-                if (this.Tags != null) hashCode = hashCode * 59 + this.Tags.GetHashCode();
                 if (this.WorkspaceId != null) hashCode = hashCode * 59 + this.WorkspaceId.GetHashCode();
                 if (this.Schedule != null) hashCode = hashCode * 59 + this.Schedule.GetHashCode();
                 if (this.CustomMetricsPath != null) hashCode = hashCode * 59 + this.CustomMetricsPath.GetHashCode();

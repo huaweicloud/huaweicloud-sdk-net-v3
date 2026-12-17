@@ -17,7 +17,7 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
     {
 
         /// <summary>
-        /// 成功删除的资源分组ID列表
+        /// **参数解释**： 成功删除的资源分组ID列表。 
         /// </summary>
         [JsonProperty("group_ids", NullValueHandling = NullValueHandling.Ignore)]
         public List<string> GroupIds { get; set; }

@@ -11,13 +11,13 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Dns.V2.Model
 {
     /// <summary>
-    /// 
+    /// **参数解释：** 恢复反向解析记录请求，包含待恢复反向解析的域名等信息。 **约束限制：** 不涉及。
     /// </summary>
     public class RestorePtrReq 
     {
 
         /// <summary>
-        /// 反向解析记录对应的域名。  此处值为null。
+        /// **参数解释：** 反向解析记录对应的域名，此处值为null。 **约束限制：** 不涉及。
         /// </summary>
         [JsonProperty("ptrdname", NullValueHandling = NullValueHandling.Ignore)]
         public Object Ptrdname { get; set; }

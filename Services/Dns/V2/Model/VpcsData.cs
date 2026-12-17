@@ -17,19 +17,19 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
     {
 
         /// <summary>
-        /// VPC的ID，UUID形式的一个资源标识。
+        /// **参数解释：** VPC的ID。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("id", NullValueHandling = NullValueHandling.Ignore)]
         public string Id { get; set; }
 
         /// <summary>
-        /// VPC下入站终端节点的数量。
+        /// **参数解释：** VPC下入站终端节点的数量。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("inbound_endpoint_count", NullValueHandling = NullValueHandling.Ignore)]
         public int? InboundEndpointCount { get; set; }
 
         /// <summary>
-        /// VPC下出站终端节点的数量。
+        /// **参数解释：** VPC下出站终端节点的数量。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("outbound_endpoint_count", NullValueHandling = NullValueHandling.Ignore)]
         public int? OutboundEndpointCount { get; set; }

@@ -17,7 +17,7 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
     {
 
         /// <summary>
-        /// 批量操作任务列表。
+        /// **参数解释：** 批量操作任务列表。 该字段为数组，每个元素包含批量任务ID、类型及状态等。
         /// </summary>
         [JsonProperty("tasks", NullValueHandling = NullValueHandling.Ignore)]
         public List<ListBatchOperationTasksItem> Tasks { get; set; }

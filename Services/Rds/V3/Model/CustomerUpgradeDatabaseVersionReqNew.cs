@@ -34,6 +34,12 @@ namespace HuaweiCloud.SDK.Rds.V3.Model
         [JsonProperty("support_rollback", NullValueHandling = NullValueHandling.Ignore)]
         public bool? SupportRollback { get; set; }
 
+        /// <summary>
+        /// **参数解释**： 指定升级的目标小版本号。 **约束限制**： 仅 RDS for PostgreSQL 实例支持；仅当实例支持指定小版本升级时生效。 **取值范围**： 格式为 x.y.z，例如 16.6.241100。 **默认取值**： 不传时默认升级到当前大版本的最新小版本。
+        /// </summary>
+        [JsonProperty("target_version", NullValueHandling = NullValueHandling.Ignore)]
+        public string TargetVersion { get; set; }
+
 
 
         /// <summary>
@@ -46,6 +52,7 @@ namespace HuaweiCloud.SDK.Rds.V3.Model
             sb.Append("  isDelayed: ").Append(IsDelayed).Append("\n");
             sb.Append("  secondSwitch: ").Append(SecondSwitch).Append("\n");
             sb.Append("  supportRollback: ").Append(SupportRollback).Append("\n");
+            sb.Append("  targetVersion: ").Append(TargetVersion).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -67,6 +74,7 @@ namespace HuaweiCloud.SDK.Rds.V3.Model
             if (this.IsDelayed != input.IsDelayed || (this.IsDelayed != null && !this.IsDelayed.Equals(input.IsDelayed))) return false;
             if (this.SecondSwitch != input.SecondSwitch || (this.SecondSwitch != null && !this.SecondSwitch.Equals(input.SecondSwitch))) return false;
             if (this.SupportRollback != input.SupportRollback || (this.SupportRollback != null && !this.SupportRollback.Equals(input.SupportRollback))) return false;
+            if (this.TargetVersion != input.TargetVersion || (this.TargetVersion != null && !this.TargetVersion.Equals(input.TargetVersion))) return false;
 
             return true;
         }
@@ -82,6 +90,7 @@ namespace HuaweiCloud.SDK.Rds.V3.Model
                 if (this.IsDelayed != null) hashCode = hashCode * 59 + this.IsDelayed.GetHashCode();
                 if (this.SecondSwitch != null) hashCode = hashCode * 59 + this.SecondSwitch.GetHashCode();
                 if (this.SupportRollback != null) hashCode = hashCode * 59 + this.SupportRollback.GetHashCode();
+                if (this.TargetVersion != null) hashCode = hashCode * 59 + this.TargetVersion.GetHashCode();
                 return hashCode;
             }
         }

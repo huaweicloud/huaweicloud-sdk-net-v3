@@ -20,7 +20,7 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
         /// **参数解释**： 资源信息列表。 **约束限制**： 包含的资源信息最多为1000个，最少为0个。 
         /// </summary>
         [JsonProperty("resources", NullValueHandling = NullValueHandling.Ignore)]
-        public List<List<Dimension>> Resources { get; set; }
+        public List<List<DeleteAlarmResourceDimension>> Resources { get; set; }
 
 
 

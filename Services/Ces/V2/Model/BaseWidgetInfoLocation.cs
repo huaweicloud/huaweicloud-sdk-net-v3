@@ -11,31 +11,31 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Ces.V2.Model
 {
     /// <summary>
-    /// **参数解释** 监控视图图表坐标 **约束限制** 不涉及 
+    /// **参数解释**： 监控视图图表坐标。 **约束限制**： 不涉及。 
     /// </summary>
     public class BaseWidgetInfoLocation 
     {
 
         /// <summary>
-        /// **参数解释** 监控视图的上坐标 **约束限制** 不涉及               **取值范围** 最小值为0，最大值为2147483647 **默认取值** 不涉及 
+        /// **参数解释**： 监控视图的上坐标。 **约束限制**： 不涉及。      **取值范围**： 最小值为0，最大值为2147483647。 **默认取值**： 不涉及。 
         /// </summary>
         [JsonProperty("top", NullValueHandling = NullValueHandling.Ignore)]
         public int? Top { get; set; }
 
         /// <summary>
-        /// **参数解释** 监控视图的左坐标 **约束限制** 不涉及               **取值范围** 最小值为0，最大值为9 **默认取值** 不涉及 
+        /// **参数解释**： 监控视图的左坐标。 **约束限制**： 不涉及。 **取值范围**： 最小值为0，最大值为9。 **默认取值**： 不涉及。 
         /// </summary>
         [JsonProperty("left", NullValueHandling = NullValueHandling.Ignore)]
         public int? Left { get; set; }
 
         /// <summary>
-        /// **参数解释** 监控视图图表宽度 **约束限制** 不涉及               **取值范围** 最小值为3，最大值为12 **默认取值** 不涉及 
+        /// **参数解释**： 监控视图图表宽度。 **约束限制**： 不涉及。 **取值范围**： 最小值为3，最大值为12。 **默认取值**： 不涉及。 
         /// </summary>
         [JsonProperty("width", NullValueHandling = NullValueHandling.Ignore)]
         public int? Width { get; set; }
 
         /// <summary>
-        /// **参数解释** 监控视图图表高度 **约束限制** 不涉及               **取值范围** 最小值为3，最大值为2147483647 **默认取值** 不涉及 
+        /// **参数解释**： 监控视图图表高度。 **约束限制**： 不涉及。      **取值范围**： 最小值为3，最大值为2147483647。 **默认取值**： 不涉及。 
         /// </summary>
         [JsonProperty("height", NullValueHandling = NullValueHandling.Ignore)]
         public int? Height { get; set; }

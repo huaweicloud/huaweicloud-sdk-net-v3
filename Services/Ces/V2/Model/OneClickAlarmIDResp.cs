@@ -11,7 +11,7 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Ces.V2.Model
 {
     /// <summary>
-    /// **参数解释**： 一键告警ID。 **取值范围**： 只能为字母或者数字，字符长度为[1,64] 
+    /// **参数解释**： 一键告警ID。 **取值范围**： 只能为字母或者数字，字符长度为1到64。 
     /// </summary>
     public class OneClickAlarmIDResp 
     {

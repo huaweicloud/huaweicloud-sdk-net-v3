@@ -64,6 +64,12 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         [JsonProperty("nodePoolName", NullValueHandling = NullValueHandling.Ignore)]
         public string NodePoolName { get; set; }
 
+        /// <summary>
+        /// **参数解释**：支持的指定超平面网络，非超节点时不涉及。 **取值范围**：不涉及。
+        /// </summary>
+        [JsonProperty("hyperinstanceGroup", NullValueHandling = NullValueHandling.Ignore)]
+        public string HyperinstanceGroup { get; set; }
+
 
 
         /// <summary>
@@ -81,6 +87,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  tagPolicyOnExistingNodes: ").Append(TagPolicyOnExistingNodes).Append("\n");
             sb.Append("  xParameterPlaneSubnet: ").Append(XParameterPlaneSubnet).Append("\n");
             sb.Append("  nodePoolName: ").Append(NodePoolName).Append("\n");
+            sb.Append("  hyperinstanceGroup: ").Append(HyperinstanceGroup).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -107,6 +114,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.TagPolicyOnExistingNodes != input.TagPolicyOnExistingNodes || (this.TagPolicyOnExistingNodes != null && !this.TagPolicyOnExistingNodes.Equals(input.TagPolicyOnExistingNodes))) return false;
             if (this.XParameterPlaneSubnet != input.XParameterPlaneSubnet || (this.XParameterPlaneSubnet != null && !this.XParameterPlaneSubnet.Equals(input.XParameterPlaneSubnet))) return false;
             if (this.NodePoolName != input.NodePoolName || (this.NodePoolName != null && !this.NodePoolName.Equals(input.NodePoolName))) return false;
+            if (this.HyperinstanceGroup != input.HyperinstanceGroup || (this.HyperinstanceGroup != null && !this.HyperinstanceGroup.Equals(input.HyperinstanceGroup))) return false;
 
             return true;
         }
@@ -127,6 +135,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.TagPolicyOnExistingNodes != null) hashCode = hashCode * 59 + this.TagPolicyOnExistingNodes.GetHashCode();
                 if (this.XParameterPlaneSubnet != null) hashCode = hashCode * 59 + this.XParameterPlaneSubnet.GetHashCode();
                 if (this.NodePoolName != null) hashCode = hashCode * 59 + this.NodePoolName.GetHashCode();
+                if (this.HyperinstanceGroup != null) hashCode = hashCode * 59 + this.HyperinstanceGroup.GetHashCode();
                 return hashCode;
             }
         }

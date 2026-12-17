@@ -23,7 +23,7 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
         public List<List<DimensionResp>> Resources { get; set; }
 
         /// <summary>
-        /// **参数解释**： 资源总数。 **取值范围**： [0,2147483647] 
+        /// **参数解释**： 资源总数。 **取值范围**： 整数，0到2147483647。 
         /// </summary>
         [JsonProperty("count", NullValueHandling = NullValueHandling.Ignore)]
         public int? Count { get; set; }

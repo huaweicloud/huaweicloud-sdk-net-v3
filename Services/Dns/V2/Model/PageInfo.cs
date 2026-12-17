@@ -29,7 +29,7 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
         public string PreviousMarker { get; set; }
 
         /// <summary>
-        /// **参数解释：** 页面数量。 **取值范围：** 不涉及。
+        /// **参数解释：** 当前页返回的资源数量。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("current_count", NullValueHandling = NullValueHandling.Ignore)]
         public int? CurrentCount { get; set; }

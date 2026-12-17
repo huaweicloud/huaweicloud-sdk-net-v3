@@ -17,14 +17,14 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
     {
 
         /// <summary>
-        /// **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中service_id字段即为服务ID。 **约束限制：** 不涉及。 **取值范围：** 服务ID。 **默认取值：** 不涉及。
+        /// **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中id字段即为服务ID。 **约束限制：** 不涉及。 **取值范围：** 服务ID。 **默认取值：** 不涉及。
         /// </summary>
-        [SDKProperty("id", IsPath = true)]
-        [JsonProperty("id", NullValueHandling = NullValueHandling.Ignore)]
-        public string Id { get; set; }
+        [SDKProperty("service_id", IsPath = true)]
+        [JsonProperty("service_id", NullValueHandling = NullValueHandling.Ignore)]
+        public string ServiceId { get; set; }
 
         /// <summary>
-        /// **参数解释：** 部署名称，在创建部署时即可在返回体中获取，也可通过查询服务部署列表获取当前用户拥有的部署，其name字段即为部署名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        /// **参数解释：** \&quot;infer-\&quot;+部署id，在创建部署时即可在返回体中获取，也可通过查询服务部署列表获取当前用户拥有的部署，其id字段即为部署id。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         /// </summary>
         [SDKProperty("deployment_name", IsPath = true)]
         [JsonProperty("deployment_name", NullValueHandling = NullValueHandling.Ignore)]
@@ -67,7 +67,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         {
             var sb = new StringBuilder();
             sb.Append("class ListInferDeploymentPodEventsRequest {\n");
-            sb.Append("  id: ").Append(Id).Append("\n");
+            sb.Append("  serviceId: ").Append(ServiceId).Append("\n");
             sb.Append("  deploymentName: ").Append(DeploymentName).Append("\n");
             sb.Append("  instanceName: ").Append(InstanceName).Append("\n");
             sb.Append("  name: ").Append(Name).Append("\n");
@@ -91,7 +91,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public bool Equals(ListInferDeploymentPodEventsRequest input)
         {
             if (input == null) return false;
-            if (this.Id != input.Id || (this.Id != null && !this.Id.Equals(input.Id))) return false;
+            if (this.ServiceId != input.ServiceId || (this.ServiceId != null && !this.ServiceId.Equals(input.ServiceId))) return false;
             if (this.DeploymentName != input.DeploymentName || (this.DeploymentName != null && !this.DeploymentName.Equals(input.DeploymentName))) return false;
             if (this.InstanceName != input.InstanceName || (this.InstanceName != null && !this.InstanceName.Equals(input.InstanceName))) return false;
             if (this.Name != input.Name || (this.Name != null && !this.Name.Equals(input.Name))) return false;
@@ -109,7 +109,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             unchecked // Overflow is fine, just wrap
             {
                 var hashCode = 41;
-                if (this.Id != null) hashCode = hashCode * 59 + this.Id.GetHashCode();
+                if (this.ServiceId != null) hashCode = hashCode * 59 + this.ServiceId.GetHashCode();
                 if (this.DeploymentName != null) hashCode = hashCode * 59 + this.DeploymentName.GetHashCode();
                 if (this.InstanceName != null) hashCode = hashCode * 59 + this.InstanceName.GetHashCode();
                 if (this.Name != null) hashCode = hashCode * 59 + this.Name.GetHashCode();

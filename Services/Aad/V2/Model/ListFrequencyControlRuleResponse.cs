@@ -17,13 +17,13 @@ namespace HuaweiCloud.SDK.Aad.V2.Model
     {
 
         /// <summary>
-        /// total
+        /// 总数。
         /// </summary>
         [JsonProperty("total", NullValueHandling = NullValueHandling.Ignore)]
         public int? Total { get; set; }
 
         /// <summary>
-        /// items
+        /// 项目。
         /// </summary>
         [JsonProperty("items", NullValueHandling = NullValueHandling.Ignore)]
         public List<FrequencyControlRule> Items { get; set; }

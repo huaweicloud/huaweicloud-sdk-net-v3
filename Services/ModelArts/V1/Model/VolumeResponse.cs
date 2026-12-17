@@ -418,6 +418,18 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         /// </summary>
         [JsonProperty("mount_type", NullValueHandling = NullValueHandling.Ignore)]
         public MountTypeEnum MountType { get; set; }
+        /// <summary>
+        /// **参数解释**：挂载参数列表。 **取值范围**：不涉及。
+        /// </summary>
+        [JsonProperty("mount_options", NullValueHandling = NullValueHandling.Ignore)]
+        public List<string> MountOptions { get; set; }
+
+        /// <summary>
+        /// **参数解释**：是否只读。 **取值范围**：true：只读，false：读写。
+        /// </summary>
+        [JsonProperty("read_only", NullValueHandling = NullValueHandling.Ignore)]
+        public bool? ReadOnly { get; set; }
+
 
 
         /// <summary>
@@ -432,6 +444,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  url: ").Append(Url).Append("\n");
             sb.Append("  status: ").Append(Status).Append("\n");
             sb.Append("  mountType: ").Append(MountType).Append("\n");
+            sb.Append("  mountOptions: ").Append(MountOptions).Append("\n");
+            sb.Append("  readOnly: ").Append(ReadOnly).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -455,6 +469,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.Url != input.Url || (this.Url != null && !this.Url.Equals(input.Url))) return false;
             if (this.Status != input.Status) return false;
             if (this.MountType != input.MountType) return false;
+            if (this.MountOptions != input.MountOptions || (this.MountOptions != null && input.MountOptions != null && !this.MountOptions.SequenceEqual(input.MountOptions))) return false;
+            if (this.ReadOnly != input.ReadOnly || (this.ReadOnly != null && !this.ReadOnly.Equals(input.ReadOnly))) return false;
 
             return true;
         }
@@ -472,6 +488,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.Url != null) hashCode = hashCode * 59 + this.Url.GetHashCode();
                 hashCode = hashCode * 59 + this.Status.GetHashCode();
                 hashCode = hashCode * 59 + this.MountType.GetHashCode();
+                if (this.MountOptions != null) hashCode = hashCode * 59 + this.MountOptions.GetHashCode();
+                if (this.ReadOnly != null) hashCode = hashCode * 59 + this.ReadOnly.GetHashCode();
                 return hashCode;
             }
         }

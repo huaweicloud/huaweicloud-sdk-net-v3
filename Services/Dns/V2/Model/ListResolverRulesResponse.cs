@@ -17,7 +17,7 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
     {
 
         /// <summary>
-        /// 解析器转发规则列表。
+        /// **参数解释：** 解析器转发规则列表。 该字段为数组，每个元素包含转发规则ID、名称、域名及状态等。
         /// </summary>
         [JsonProperty("resolver_rules", NullValueHandling = NullValueHandling.Ignore)]
         public List<ListResolverRuleParam> ResolverRules { get; set; }

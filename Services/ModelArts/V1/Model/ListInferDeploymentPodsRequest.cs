@@ -19,16 +19,16 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         /// <summary>
         /// **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中service_id字段即为服务ID。 **约束限制：** 不涉及。 **取值范围：** 服务ID。 **默认取值：** 不涉及。
         /// </summary>
-        [SDKProperty("id", IsPath = true)]
-        [JsonProperty("id", NullValueHandling = NullValueHandling.Ignore)]
-        public string Id { get; set; }
+        [SDKProperty("service_id", IsPath = true)]
+        [JsonProperty("service_id", NullValueHandling = NullValueHandling.Ignore)]
+        public string ServiceId { get; set; }
 
         /// <summary>
-        /// **参数解释：** 部署名称，在创建部署时即可在返回体中获取，也可通过[查询服务部署列表](ListInferDeployments.xml)获取当前用户拥有的部署，其name字段即为部署名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        /// **参数解释：** 部署id，在创建部署时即可在返回体中获取，也可通过[查询服务部署列表](ListInferDeployments.xml)获取当前用户拥有的部署，其id字段即为部署id。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         /// </summary>
-        [SDKProperty("deployment_name", IsPath = true)]
-        [JsonProperty("deployment_name", NullValueHandling = NullValueHandling.Ignore)]
-        public string DeploymentName { get; set; }
+        [SDKProperty("deployment_id", IsPath = true)]
+        [JsonProperty("deployment_id", NullValueHandling = NullValueHandling.Ignore)]
+        public string DeploymentId { get; set; }
 
         /// <summary>
         /// **参数解释：** 服务实例名字，可以为all，为all时去查询所有的服务实例。 **约束限制：** 不涉及。 **取值范围：** 服务实例名字。 **默认取值：** 不涉及。
@@ -93,6 +93,13 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         [JsonProperty("pod_role_name", NullValueHandling = NullValueHandling.Ignore)]
         public string PodRoleName { get; set; }
 
+        /// <summary>
+        /// **参数解释：** pod IP地址。 **取值范围：** 不涉及。
+        /// </summary>
+        [SDKProperty("pod_ip", IsQuery = true)]
+        [JsonProperty("pod_ip", NullValueHandling = NullValueHandling.Ignore)]
+        public string PodIp { get; set; }
+
 
 
         /// <summary>
@@ -102,8 +109,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         {
             var sb = new StringBuilder();
             sb.Append("class ListInferDeploymentPodsRequest {\n");
-            sb.Append("  id: ").Append(Id).Append("\n");
-            sb.Append("  deploymentName: ").Append(DeploymentName).Append("\n");
+            sb.Append("  serviceId: ").Append(ServiceId).Append("\n");
+            sb.Append("  deploymentId: ").Append(DeploymentId).Append("\n");
             sb.Append("  name: ").Append(Name).Append("\n");
             sb.Append("  status: ").Append(Status).Append("\n");
             sb.Append("  limit: ").Append(Limit).Append("\n");
@@ -113,6 +120,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  podNodeIp: ").Append(PodNodeIp).Append("\n");
             sb.Append("  podNodeName: ").Append(PodNodeName).Append("\n");
             sb.Append("  podRoleName: ").Append(PodRoleName).Append("\n");
+            sb.Append("  podIp: ").Append(PodIp).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -131,8 +139,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public bool Equals(ListInferDeploymentPodsRequest input)
         {
             if (input == null) return false;
-            if (this.Id != input.Id || (this.Id != null && !this.Id.Equals(input.Id))) return false;
-            if (this.DeploymentName != input.DeploymentName || (this.DeploymentName != null && !this.DeploymentName.Equals(input.DeploymentName))) return false;
+            if (this.ServiceId != input.ServiceId || (this.ServiceId != null && !this.ServiceId.Equals(input.ServiceId))) return false;
+            if (this.DeploymentId != input.DeploymentId || (this.DeploymentId != null && !this.DeploymentId.Equals(input.DeploymentId))) return false;
             if (this.Name != input.Name || (this.Name != null && !this.Name.Equals(input.Name))) return false;
             if (this.Status != input.Status || (this.Status != null && input.Status != null && !this.Status.SequenceEqual(input.Status))) return false;
             if (this.Limit != input.Limit || (this.Limit != null && !this.Limit.Equals(input.Limit))) return false;
@@ -142,6 +150,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.PodNodeIp != input.PodNodeIp || (this.PodNodeIp != null && !this.PodNodeIp.Equals(input.PodNodeIp))) return false;
             if (this.PodNodeName != input.PodNodeName || (this.PodNodeName != null && !this.PodNodeName.Equals(input.PodNodeName))) return false;
             if (this.PodRoleName != input.PodRoleName || (this.PodRoleName != null && !this.PodRoleName.Equals(input.PodRoleName))) return false;
+            if (this.PodIp != input.PodIp || (this.PodIp != null && !this.PodIp.Equals(input.PodIp))) return false;
 
             return true;
         }
@@ -154,8 +163,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             unchecked // Overflow is fine, just wrap
             {
                 var hashCode = 41;
-                if (this.Id != null) hashCode = hashCode * 59 + this.Id.GetHashCode();
-                if (this.DeploymentName != null) hashCode = hashCode * 59 + this.DeploymentName.GetHashCode();
+                if (this.ServiceId != null) hashCode = hashCode * 59 + this.ServiceId.GetHashCode();
+                if (this.DeploymentId != null) hashCode = hashCode * 59 + this.DeploymentId.GetHashCode();
                 if (this.Name != null) hashCode = hashCode * 59 + this.Name.GetHashCode();
                 if (this.Status != null) hashCode = hashCode * 59 + this.Status.GetHashCode();
                 if (this.Limit != null) hashCode = hashCode * 59 + this.Limit.GetHashCode();
@@ -165,6 +174,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.PodNodeIp != null) hashCode = hashCode * 59 + this.PodNodeIp.GetHashCode();
                 if (this.PodNodeName != null) hashCode = hashCode * 59 + this.PodNodeName.GetHashCode();
                 if (this.PodRoleName != null) hashCode = hashCode * 59 + this.PodRoleName.GetHashCode();
+                if (this.PodIp != null) hashCode = hashCode * 59 + this.PodIp.GetHashCode();
                 return hashCode;
             }
         }

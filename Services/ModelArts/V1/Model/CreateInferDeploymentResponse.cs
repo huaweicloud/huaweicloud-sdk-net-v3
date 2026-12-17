@@ -158,7 +158,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         /// 
         /// </summary>
         [JsonProperty("advanced_config", NullValueHandling = NullValueHandling.Ignore)]
-        public AdvancedConfig AdvancedConfig { get; set; }
+        public AdvancedConfigResponse AdvancedConfig { get; set; }
 
         /// <summary>
         /// **参数解释：** 是否开启镜像流量。 **取值范围：** 不涉及。
@@ -179,7 +179,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public string UserName { get; set; }
 
         /// <summary>
-        /// **参数解释：** 委托名称。 **取值范围：** 不涉及。
+        /// **参数解释：** 作业级委托名称。为空表示未配置作业级委托，运行时使用操作人个人委托。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("agency_name", NullValueHandling = NullValueHandling.Ignore)]
         public string AgencyName { get; set; }
@@ -206,13 +206,25 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         /// **参数解释：** 创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字
         /// </summary>
         [JsonProperty("create_at", NullValueHandling = NullValueHandling.Ignore)]
-        public DateTime? CreateAt { get; set; }
+        public long? CreateAt { get; set; }
 
         /// <summary>
         /// **参数解释：** 更新时间，根据更新时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字。
         /// </summary>
         [JsonProperty("update_at", NullValueHandling = NullValueHandling.Ignore)]
-        public DateTime? UpdateAt { get; set; }
+        public long? UpdateAt { get; set; }
+
+        /// <summary>
+        /// **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+        /// </summary>
+        [JsonProperty("async_scheduling", NullValueHandling = NullValueHandling.Ignore)]
+        public bool? AsyncScheduling { get; set; }
+
+        /// <summary>
+        /// **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
+        /// </summary>
+        [JsonProperty("scheduler_order", NullValueHandling = NullValueHandling.Ignore)]
+        public string SchedulerOrder { get; set; }
 
 
 
@@ -256,6 +268,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  frozenInfos: ").Append(FrozenInfos).Append("\n");
             sb.Append("  createAt: ").Append(CreateAt).Append("\n");
             sb.Append("  updateAt: ").Append(UpdateAt).Append("\n");
+            sb.Append("  asyncScheduling: ").Append(AsyncScheduling).Append("\n");
+            sb.Append("  schedulerOrder: ").Append(SchedulerOrder).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -307,6 +321,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.FrozenInfos != input.FrozenInfos || (this.FrozenInfos != null && input.FrozenInfos != null && !this.FrozenInfos.SequenceEqual(input.FrozenInfos))) return false;
             if (this.CreateAt != input.CreateAt || (this.CreateAt != null && !this.CreateAt.Equals(input.CreateAt))) return false;
             if (this.UpdateAt != input.UpdateAt || (this.UpdateAt != null && !this.UpdateAt.Equals(input.UpdateAt))) return false;
+            if (this.AsyncScheduling != input.AsyncScheduling || (this.AsyncScheduling != null && !this.AsyncScheduling.Equals(input.AsyncScheduling))) return false;
+            if (this.SchedulerOrder != input.SchedulerOrder || (this.SchedulerOrder != null && !this.SchedulerOrder.Equals(input.SchedulerOrder))) return false;
 
             return true;
         }
@@ -352,6 +368,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.FrozenInfos != null) hashCode = hashCode * 59 + this.FrozenInfos.GetHashCode();
                 if (this.CreateAt != null) hashCode = hashCode * 59 + this.CreateAt.GetHashCode();
                 if (this.UpdateAt != null) hashCode = hashCode * 59 + this.UpdateAt.GetHashCode();
+                if (this.AsyncScheduling != null) hashCode = hashCode * 59 + this.AsyncScheduling.GetHashCode();
+                if (this.SchedulerOrder != null) hashCode = hashCode * 59 + this.SchedulerOrder.GetHashCode();
                 return hashCode;
             }
         }

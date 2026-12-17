@@ -11,14 +11,14 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Ces.V1.Model
 {
     /// <summary>
-    /// **参数解释** 标签的匹配规则 **约束限制** 不涉及 
+    /// **参数解释**： 标签的匹配规则。 **约束限制**： 不涉及 
     /// </summary>
     public class ResourceGroupTagRelation 
     {
         /// <summary>
-        /// **参数解释** tag操作符，含义是标签key与value的关系 **约束限制** 不涉及 **取值范围** - include: 表示包含 - prefix: 表示前缀 - suffix: 表示后缀 - notInclude: 表示不包含 - equal: 表示相等，当operator为equal，value为空字符串时表示为全部 - all: 表示全部 **默认取值** 不涉及 
+        /// **参数解释**： tag操作符，含义是标签key与value的关系。 **约束限制**： 不涉及 **取值范围**： - include: 表示包含 - prefix: 表示前缀 - suffix: 表示后缀 - notInclude: 表示不包含 - equal: 表示相等，当operator为equal，value为空字符串时表示为全部。 - all: 表示全部 **默认取值**： 不涉及 
         /// </summary>
-        /// <value>**参数解释** tag操作符，含义是标签key与value的关系 **约束限制** 不涉及 **取值范围** - include: 表示包含 - prefix: 表示前缀 - suffix: 表示后缀 - notInclude: 表示不包含 - equal: 表示相等，当operator为equal，value为空字符串时表示为全部 - all: 表示全部 **默认取值** 不涉及 </value>
+        /// <value>**参数解释**： tag操作符，含义是标签key与value的关系。 **约束限制**： 不涉及 **取值范围**： - include: 表示包含 - prefix: 表示前缀 - suffix: 表示后缀 - notInclude: 表示不包含 - equal: 表示相等，当operator为equal，value为空字符串时表示为全部。 - all: 表示全部 **默认取值**： 不涉及 </value>
         [JsonConverter(typeof(EnumClassConverter<OperatorEnum>))]
         public class OperatorEnum
         {
@@ -156,18 +156,18 @@ namespace HuaweiCloud.SDK.Ces.V1.Model
 
 
         /// <summary>
-        /// **参数解释** TMS标签键规范 **约束限制** 不涉及 **取值范围** 长度为[1,128]个字符 **默认取值** 不涉及 
+        /// **参数解释**： TMS标签键，用于标识和分类资源的标签键，遵循TMS标签键规范。 **约束限制**： 不涉及 **取值范围**： 长度为1~128个字符，由中文字符、英文字母、数字、下划线（_）、连字符（-）组成。 **默认取值**： 不涉及 
         /// </summary>
         [JsonProperty("key", NullValueHandling = NullValueHandling.Ignore)]
         public string Key { get; set; }
 
         /// <summary>
-        /// **参数解释** tag操作符，含义是标签key与value的关系 **约束限制** 不涉及 **取值范围** - include: 表示包含 - prefix: 表示前缀 - suffix: 表示后缀 - notInclude: 表示不包含 - equal: 表示相等，当operator为equal，value为空字符串时表示为全部 - all: 表示全部 **默认取值** 不涉及 
+        /// **参数解释**： tag操作符，含义是标签key与value的关系。 **约束限制**： 不涉及 **取值范围**： - include: 表示包含 - prefix: 表示前缀 - suffix: 表示后缀 - notInclude: 表示不包含 - equal: 表示相等，当operator为equal，value为空字符串时表示为全部。 - all: 表示全部 **默认取值**： 不涉及 
         /// </summary>
         [JsonProperty("operator", NullValueHandling = NullValueHandling.Ignore)]
         public OperatorEnum Operator { get; set; }
         /// <summary>
-        /// **参数解释** TMS标签值规范 **约束限制** 不涉及 **取值范围** 长度为[0，43]个字符 **默认取值** 不涉及 
+        /// **参数解释**： TMS标签值，与标签键配合使用，遵循TMS标签值规范。 **约束限制**： 不涉及 **取值范围**： 长度为0~43个字符，由中文字符、英文字母、数字、下划线线（_）、连字符（-）组成。 **默认取值**： 不涉及 
         /// </summary>
         [JsonProperty("value", NullValueHandling = NullValueHandling.Ignore)]
         public string Value { get; set; }

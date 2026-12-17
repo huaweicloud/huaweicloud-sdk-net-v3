@@ -23,7 +23,7 @@ namespace HuaweiCloud.SDK.Ces.V2.Model
         public List<ListAlarmRespBodyAlarms> Alarms { get; set; }
 
         /// <summary>
-        /// **参数解释**： 告警规则总数。 **取值范围**： [0,10000] 
+        /// **参数解释**： 告警规则总数。 **取值范围**： 0到10000直接的整数。 
         /// </summary>
         [JsonProperty("count", NullValueHandling = NullValueHandling.Ignore)]
         public int? Count { get; set; }

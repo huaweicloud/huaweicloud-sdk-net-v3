@@ -65,10 +65,10 @@ namespace HuaweiCloud.SDK.Cc.V3.Model
         public List<string> SupportRegions { get; set; }
 
         /// <summary>
-        /// 租户支持的Site列表。
+        /// 租户支持的列表。
         /// </summary>
-        [JsonProperty("support_sites", NullValueHandling = NullValueHandling.Ignore)]
-        public List<string> SupportSites { get; set; }
+        [JsonProperty("support_list", NullValueHandling = NullValueHandling.Ignore)]
+        public List<string> SupportList { get; set; }
 
         /// <summary>
         /// 
@@ -93,7 +93,7 @@ namespace HuaweiCloud.SDK.Cc.V3.Model
             sb.Append("  isSupport: ").Append(IsSupport).Append("\n");
             sb.Append("  bandwidth: ").Append(Bandwidth).Append("\n");
             sb.Append("  supportRegions: ").Append(SupportRegions).Append("\n");
-            sb.Append("  supportSites: ").Append(SupportSites).Append("\n");
+            sb.Append("  supportList: ").Append(SupportList).Append("\n");
             sb.Append("  resourceType: ").Append(ResourceType).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
@@ -121,7 +121,7 @@ namespace HuaweiCloud.SDK.Cc.V3.Model
             if (this.IsSupport != input.IsSupport || (this.IsSupport != null && !this.IsSupport.Equals(input.IsSupport))) return false;
             if (this.Bandwidth != input.Bandwidth || (this.Bandwidth != null && !this.Bandwidth.Equals(input.Bandwidth))) return false;
             if (this.SupportRegions != input.SupportRegions || (this.SupportRegions != null && input.SupportRegions != null && !this.SupportRegions.SequenceEqual(input.SupportRegions))) return false;
-            if (this.SupportSites != input.SupportSites || (this.SupportSites != null && input.SupportSites != null && !this.SupportSites.SequenceEqual(input.SupportSites))) return false;
+            if (this.SupportList != input.SupportList || (this.SupportList != null && input.SupportList != null && !this.SupportList.SequenceEqual(input.SupportList))) return false;
             if (this.ResourceType != input.ResourceType || (this.ResourceType != null && !this.ResourceType.Equals(input.ResourceType))) return false;
 
             return true;
@@ -143,7 +143,7 @@ namespace HuaweiCloud.SDK.Cc.V3.Model
                 if (this.IsSupport != null) hashCode = hashCode * 59 + this.IsSupport.GetHashCode();
                 if (this.Bandwidth != null) hashCode = hashCode * 59 + this.Bandwidth.GetHashCode();
                 if (this.SupportRegions != null) hashCode = hashCode * 59 + this.SupportRegions.GetHashCode();
-                if (this.SupportSites != null) hashCode = hashCode * 59 + this.SupportSites.GetHashCode();
+                if (this.SupportList != null) hashCode = hashCode * 59 + this.SupportList.GetHashCode();
                 if (this.ResourceType != null) hashCode = hashCode * 59 + this.ResourceType.GetHashCode();
                 return hashCode;
             }

@@ -337,7 +337,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public string Description { get; set; }
 
         /// <summary>
-        /// **参数解释**：本地IDE（如PyCharm、VS Code）或SSH客户端，通过SSH远程接入Notebook实例时需要的相关配置。
+        /// **参数解释**：创建Jupyter或者Code-Server，本地IDE（如VS Code）或通过SSH远程接入Notebook实例时需要的相关配置
         /// </summary>
         [JsonProperty("endpoints", NullValueHandling = NullValueHandling.Ignore)]
         public List<EndpointsRes> Endpoints { get; set; }
@@ -420,7 +420,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public string WorkspaceId { get; set; }
 
         /// <summary>
-        /// **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - DEFAULT：CodeLab免费规格实例，每个用户最多只能创建一个。 - NOTEBOOK：计费规格实例。
+        /// **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - NOTEBOOK：计费规格实例。
         /// </summary>
         [JsonProperty("feature", NullValueHandling = NullValueHandling.Ignore)]
         public string Feature { get; set; }
@@ -490,6 +490,12 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         [JsonProperty("tags", NullValueHandling = NullValueHandling.Ignore)]
         public List<TmsTagResponse> Tags { get; set; }
 
+        /// <summary>
+        /// 
+        /// </summary>
+        [JsonProperty("pod_spec", NullValueHandling = NullValueHandling.Ignore)]
+        public PodSpecResp PodSpec { get; set; }
+
 
 
         /// <summary>
@@ -527,6 +533,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  isNeedCredentials: ").Append(IsNeedCredentials).Append("\n");
             sb.Append("  jupyterVersion: ").Append(JupyterVersion).Append("\n");
             sb.Append("  tags: ").Append(Tags).Append("\n");
+            sb.Append("  podSpec: ").Append(PodSpec).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -573,6 +580,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.IsNeedCredentials != input.IsNeedCredentials || (this.IsNeedCredentials != null && !this.IsNeedCredentials.Equals(input.IsNeedCredentials))) return false;
             if (this.JupyterVersion != input.JupyterVersion || (this.JupyterVersion != null && !this.JupyterVersion.Equals(input.JupyterVersion))) return false;
             if (this.Tags != input.Tags || (this.Tags != null && input.Tags != null && !this.Tags.SequenceEqual(input.Tags))) return false;
+            if (this.PodSpec != input.PodSpec || (this.PodSpec != null && !this.PodSpec.Equals(input.PodSpec))) return false;
 
             return true;
         }
@@ -613,6 +621,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.IsNeedCredentials != null) hashCode = hashCode * 59 + this.IsNeedCredentials.GetHashCode();
                 if (this.JupyterVersion != null) hashCode = hashCode * 59 + this.JupyterVersion.GetHashCode();
                 if (this.Tags != null) hashCode = hashCode * 59 + this.Tags.GetHashCode();
+                if (this.PodSpec != null) hashCode = hashCode * 59 + this.PodSpec.GetHashCode();
                 return hashCode;
             }
         }

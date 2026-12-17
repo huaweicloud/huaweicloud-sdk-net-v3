@@ -23,7 +23,7 @@ namespace HuaweiCloud.SDK.Swr.V2.Model
         public string Kind { get; set; }
 
         /// <summary>
-        /// 选择器匹配类型,当前支持repoMatches
+        /// 选择器匹配类型。tag_selectors场景支持matches；scope_selectors场景支持repoMatches
         /// </summary>
         [JsonProperty("decoration", NullValueHandling = NullValueHandling.Ignore)]
         public string Decoration { get; set; }

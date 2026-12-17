@@ -17,19 +17,19 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
     {
 
         /// <summary>
-        /// 弹性公网IP（EIP）所属的区域。
+        /// **参数解释：** 弹性公网IP（EIP）所属的区域。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("region", NullValueHandling = NullValueHandling.Ignore)]
         public string Region { get; set; }
 
         /// <summary>
-        /// 弹性公网IP（EIP）的ID。
+        /// **参数解释：** 弹性公网IP（EIP）的ID。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("id", NullValueHandling = NullValueHandling.Ignore)]
         public string Id { get; set; }
 
         /// <summary>
-        /// 弹性公网IP（EIP）。
+        /// **参数解释：** 弹性公网IP（EIP）的IP地址。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("address", NullValueHandling = NullValueHandling.Ignore)]
         public string Address { get; set; }

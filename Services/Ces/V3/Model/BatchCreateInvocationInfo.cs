@@ -155,7 +155,7 @@ namespace HuaweiCloud.SDK.Ces.V3.Model
         public string ErrorCode { get; set; }
 
         /// <summary>
-        /// **参数解释**: 错误信息 **取值范围**: 数组长度范围为[1,128] 
+        /// **参数解释**: 错误信息，例如：\&quot;Plugin is installed, no need to execute install operation.\&quot; **取值范围**: 字符串长度范围为[1,128] 
         /// </summary>
         [JsonProperty("error_msg", NullValueHandling = NullValueHandling.Ignore)]
         public string ErrorMsg { get; set; }

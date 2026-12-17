@@ -17,7 +17,7 @@ namespace HuaweiCloud.SDK.Ces.V1.Model
     {
 
         /// <summary>
-        /// 上报自定义事件。请求参数。
+        /// **参数解释**： 上报自定义事件列表。 **约束限制**： 包含的指标数据对象个数为1~100。 
         /// </summary>
         [SDKProperty("body", IsBody = true)]
         [JsonProperty("body", NullValueHandling = NullValueHandling.Ignore)]

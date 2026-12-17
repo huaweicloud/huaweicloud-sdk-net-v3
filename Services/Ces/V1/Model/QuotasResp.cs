@@ -17,7 +17,7 @@ namespace HuaweiCloud.SDK.Ces.V1.Model
     {
 
         /// <summary>
-        /// **参数解释**： 资源配额列表。 
+        /// **参数解释**： 资源配额列表，包含配额类型、已使用配额数、单位、配额总数、最小值和最大值等信息。 
         /// </summary>
         [JsonProperty("resources", NullValueHandling = NullValueHandling.Ignore)]
         public List<ResourceQuotasResp> Resources { get; set; }

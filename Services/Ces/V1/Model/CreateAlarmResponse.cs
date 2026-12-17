@@ -17,7 +17,7 @@ namespace HuaweiCloud.SDK.Ces.V1.Model
     {
 
         /// <summary>
-        /// 告警规则的ID。
+        /// **参数解释**： 告警规则ID。 **取值范围**： 以al开头，后跟22位由字母或数字组成的字符串。长度为24个字符。 
         /// </summary>
         [JsonProperty("alarm_id", NullValueHandling = NullValueHandling.Ignore)]
         public string AlarmId { get; set; }

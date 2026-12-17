@@ -34,6 +34,12 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         [JsonProperty("count", NullValueHandling = NullValueHandling.Ignore)]
         public int? Count { get; set; }
 
+        /// <summary>
+        /// **参数解释**：已挂载磁盘实例id。
+        /// </summary>
+        [JsonProperty("volumeId", NullValueHandling = NullValueHandling.Ignore)]
+        public string VolumeId { get; set; }
+
 
 
         /// <summary>
@@ -46,6 +52,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  volumeType: ").Append(VolumeType).Append("\n");
             sb.Append("  size: ").Append(Size).Append("\n");
             sb.Append("  count: ").Append(Count).Append("\n");
+            sb.Append("  volumeId: ").Append(VolumeId).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -67,6 +74,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.VolumeType != input.VolumeType || (this.VolumeType != null && !this.VolumeType.Equals(input.VolumeType))) return false;
             if (this.Size != input.Size || (this.Size != null && !this.Size.Equals(input.Size))) return false;
             if (this.Count != input.Count || (this.Count != null && !this.Count.Equals(input.Count))) return false;
+            if (this.VolumeId != input.VolumeId || (this.VolumeId != null && !this.VolumeId.Equals(input.VolumeId))) return false;
 
             return true;
         }
@@ -82,6 +90,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.VolumeType != null) hashCode = hashCode * 59 + this.VolumeType.GetHashCode();
                 if (this.Size != null) hashCode = hashCode * 59 + this.Size.GetHashCode();
                 if (this.Count != null) hashCode = hashCode * 59 + this.Count.GetHashCode();
+                if (this.VolumeId != null) hashCode = hashCode * 59 + this.VolumeId.GetHashCode();
                 return hashCode;
             }
         }

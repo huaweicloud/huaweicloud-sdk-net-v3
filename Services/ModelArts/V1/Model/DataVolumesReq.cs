@@ -16,33 +16,27 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
     public class DataVolumesReq 
     {
         /// <summary>
-        /// **参数解释**：动态挂载存储类型。 **约束限制**：不涉及。 **取值范围**：枚举类型，取值如下： - OBS：对象存储服务 - OBSFS：并行文件系统PFS - EFS：高性能弹性文件服务SFS Turbo  **默认取值**：无。
+        /// **参数解释**：动态挂载存储类型。 **约束限制**：不涉及。 **取值范围**：枚举类型，取值如下： - OBS：对象存储OBS - 对象桶 - OBSFS：对象存储OBS - 并行文件系统  **默认取值**：无。
         /// </summary>
-        /// <value>**参数解释**：动态挂载存储类型。 **约束限制**：不涉及。 **取值范围**：枚举类型，取值如下： - OBS：对象存储服务 - OBSFS：并行文件系统PFS - EFS：高性能弹性文件服务SFS Turbo  **默认取值**：无。</value>
+        /// <value>**参数解释**：动态挂载存储类型。 **约束限制**：不涉及。 **取值范围**：枚举类型，取值如下： - OBS：对象存储OBS - 对象桶 - OBSFS：对象存储OBS - 并行文件系统  **默认取值**：无。</value>
         [JsonConverter(typeof(EnumClassConverter<CategoryEnum>))]
         public class CategoryEnum
         {
-            /// <summary>
-            /// Enum OBS for value: OBS
-            /// </summary>
-            public static readonly CategoryEnum OBS = new CategoryEnum("OBS");
-
             /// <summary>
             /// Enum OBSFS for value: OBSFS
             /// </summary>
             public static readonly CategoryEnum OBSFS = new CategoryEnum("OBSFS");
 
             /// <summary>
-            /// Enum EFS for value: EFS
+            /// Enum OBS for value: OBS
             /// </summary>
-            public static readonly CategoryEnum EFS = new CategoryEnum("EFS");
+            public static readonly CategoryEnum OBS = new CategoryEnum("OBS");
 
             private static readonly Dictionary<string, CategoryEnum> StaticFields =
             new Dictionary<string, CategoryEnum>()
             {
-                { "OBS", OBS },
                 { "OBSFS", OBSFS },
-                { "EFS", EFS },
+                { "OBS", OBS },
             };
 
             private string _value;
@@ -138,7 +132,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
 
 
         /// <summary>
-        /// **参数解释**：动态挂载存储类型。 **约束限制**：不涉及。 **取值范围**：枚举类型，取值如下： - OBS：对象存储服务 - OBSFS：并行文件系统PFS - EFS：高性能弹性文件服务SFS Turbo  **默认取值**：无。
+        /// **参数解释**：动态挂载存储类型。 **约束限制**：不涉及。 **取值范围**：枚举类型，取值如下： - OBS：对象存储OBS - 对象桶 - OBSFS：对象存储OBS - 并行文件系统  **默认取值**：无。
         /// </summary>
         [JsonProperty("category", NullValueHandling = NullValueHandling.Ignore)]
         public CategoryEnum Category { get; set; }
@@ -149,7 +143,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public string MountPath { get; set; }
 
         /// <summary>
-        /// **参数解释**：存储路径，示例：obs://modelarts/notebook/ 或 da669f6e-5591-4c10-b2a7-18d053a75677.sfsturbo.internal:/notebook。 **约束限制**：并行文件系统PFS 或 高性能弹性文件服务SFS Turbo中合法的挂载路径。 **取值范围**：限制长度为256个字符。 **默认取值**：不涉及。
+        /// **参数解释**：存储路径，示例：obs://modelarts/notebook/ **约束限制**：并行文件系统中合法的挂载路径。 **取值范围**：限制长度为256个字符。 **默认取值**：不涉及。
         /// </summary>
         [JsonProperty("uri", NullValueHandling = NullValueHandling.Ignore)]
         public string Uri { get; set; }
@@ -159,6 +153,18 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         /// </summary>
         [JsonProperty("efs_id", NullValueHandling = NullValueHandling.Ignore)]
         public string EfsId { get; set; }
+
+        /// <summary>
+        /// **参数解释**：是否以只读方式挂载。true：挂载点只读; false：挂载点可读写。 **约束限制**：不涉及。 **默认取值**：无。
+        /// </summary>
+        [JsonProperty("read_only", NullValueHandling = NullValueHandling.Ignore)]
+        public bool? ReadOnly { get; set; }
+
+        /// <summary>
+        /// **参数解释**：挂载参数列表。 **约束限制**：不涉及。 **默认取值**：无。
+        /// </summary>
+        [JsonProperty("mount_options", NullValueHandling = NullValueHandling.Ignore)]
+        public List<string> MountOptions { get; set; }
 
 
 
@@ -173,6 +179,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  mountPath: ").Append(MountPath).Append("\n");
             sb.Append("  uri: ").Append(Uri).Append("\n");
             sb.Append("  efsId: ").Append(EfsId).Append("\n");
+            sb.Append("  readOnly: ").Append(ReadOnly).Append("\n");
+            sb.Append("  mountOptions: ").Append(MountOptions).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -195,6 +203,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.MountPath != input.MountPath || (this.MountPath != null && !this.MountPath.Equals(input.MountPath))) return false;
             if (this.Uri != input.Uri || (this.Uri != null && !this.Uri.Equals(input.Uri))) return false;
             if (this.EfsId != input.EfsId || (this.EfsId != null && !this.EfsId.Equals(input.EfsId))) return false;
+            if (this.ReadOnly != input.ReadOnly || (this.ReadOnly != null && !this.ReadOnly.Equals(input.ReadOnly))) return false;
+            if (this.MountOptions != input.MountOptions || (this.MountOptions != null && input.MountOptions != null && !this.MountOptions.SequenceEqual(input.MountOptions))) return false;
 
             return true;
         }
@@ -211,6 +221,8 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.MountPath != null) hashCode = hashCode * 59 + this.MountPath.GetHashCode();
                 if (this.Uri != null) hashCode = hashCode * 59 + this.Uri.GetHashCode();
                 if (this.EfsId != null) hashCode = hashCode * 59 + this.EfsId.GetHashCode();
+                if (this.ReadOnly != null) hashCode = hashCode * 59 + this.ReadOnly.GetHashCode();
+                if (this.MountOptions != null) hashCode = hashCode * 59 + this.MountOptions.GetHashCode();
                 return hashCode;
             }
         }

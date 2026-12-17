@@ -29,13 +29,13 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
         public string Status { get; set; }
 
         /// <summary>
-        /// **参数解释：** 任务的创建时间。 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        /// **参数解释：** 任务的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("created_at", NullValueHandling = NullValueHandling.Ignore)]
         public string CreatedAt { get; set; }
 
         /// <summary>
-        /// **参数解释：** 任务的更新时间。 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        /// **参数解释：** 任务的更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
         /// </summary>
         [JsonProperty("updated_at", NullValueHandling = NullValueHandling.Ignore)]
         public string UpdatedAt { get; set; }
@@ -59,7 +59,7 @@ namespace HuaweiCloud.SDK.Dns.V2.Model
         public int? ErrorCount { get; set; }
 
         /// <summary>
-        /// **参数解释：** 记录集创建失败的条目。 **取值范围：** 不涉及。
+        /// **参数解释：** 记录集创建失败的条目。 该字段为数组，每个元素包含创建失败的记录集、错误码及错误信息等。
         /// </summary>
         [JsonProperty("error_items", NullValueHandling = NullValueHandling.Ignore)]
         public List<ShowBatchCreateRecordSetsTaskErrorItem> ErrorItems { get; set; }

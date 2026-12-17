@@ -219,7 +219,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         /// **参数解释**：资产支持的操作列表，例如监督微调:SFT,LORA微调:LORA,在线部署:ONLINE-DEPLOY,强化学习:AgenticRL。 **约束限制**：不涉及。
         /// </summary>
         [JsonProperty("support_actions", NullValueHandling = NullValueHandling.Ignore)]
-        public Object SupportActions { get; set; }
+        public List<string> SupportActions { get; set; }
 
         /// <summary>
         /// **参数解释**：资产文件存储地址,支持OBS（对象存储服务）协议的URL和相对路径。 **取值范围**：0-1024位字符。
@@ -330,7 +330,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.AssetCode != input.AssetCode || (this.AssetCode != null && !this.AssetCode.Equals(input.AssetCode))) return false;
             if (this.AssetVersion != input.AssetVersion || (this.AssetVersion != null && !this.AssetVersion.Equals(input.AssetVersion))) return false;
             if (this.Tags != input.Tags || (this.Tags != null && input.Tags != null && !this.Tags.SequenceEqual(input.Tags))) return false;
-            if (this.SupportActions != input.SupportActions || (this.SupportActions != null && !this.SupportActions.Equals(input.SupportActions))) return false;
+            if (this.SupportActions != input.SupportActions || (this.SupportActions != null && input.SupportActions != null && !this.SupportActions.SequenceEqual(input.SupportActions))) return false;
             if (this.AssetLocation != input.AssetLocation || (this.AssetLocation != null && !this.AssetLocation.Equals(input.AssetLocation))) return false;
             if (this.Actions != input.Actions || (this.Actions != null && input.Actions != null && !this.Actions.SequenceEqual(input.Actions))) return false;
             if (this.Status != input.Status) return false;
