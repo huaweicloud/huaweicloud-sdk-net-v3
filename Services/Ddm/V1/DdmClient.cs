@@ -3237,6 +3237,32 @@ namespace HuaweiCloud.SDK.Ddm.V1
         }
         
         /// <summary>
+        /// 更换关联数据节点V3
+        ///
+        /// 更换关联数据节点V3
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public ChangeRelatedDnsResponse ChangeRelatedDns(ChangeRelatedDnsRequest changeRelatedDnsRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(changeRelatedDnsRequest.InstanceId, out var valueOfInstanceId)) urlParam.Add("instance_id", valueOfInstanceId);
+            var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/instances/{instance_id}/change-related-dns", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json;charset=UTF-8", changeRelatedDnsRequest);
+            var response = DoHttpRequestSync("POST", request);
+            return JsonUtils.DeSerialize<ChangeRelatedDnsResponse>(response);
+        }
+
+        public SyncInvoker<ChangeRelatedDnsResponse> ChangeRelatedDnsInvoker(ChangeRelatedDnsRequest changeRelatedDnsRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(changeRelatedDnsRequest.InstanceId, out var valueOfInstanceId)) urlParam.Add("instance_id", valueOfInstanceId);
+            var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/instances/{instance_id}/change-related-dns", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json;charset=UTF-8", changeRelatedDnsRequest);
+            return new SyncInvoker<ChangeRelatedDnsResponse>(this, "POST", request, JsonUtils.DeSerialize<ChangeRelatedDnsResponse>);
+        }
+        
+        /// <summary>
         /// 修改sql黑名单
         ///
         /// 修改sql黑名单V3

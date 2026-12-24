@@ -11,14 +11,14 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Elb.V3.Model
 {
     /// <summary>
-    /// **参数解释**：固定返回页面的配置。  [不支持该字段，请勿使用。](tag:hcso_dt)  [荷兰region不支持该字段，请勿使用。](tag:dt)
+    /// **参数解释**： 固定返回页面的配置。  [不支持该字段，请勿使用。](tag:hcso_dt)  [荷兰region不支持该字段，请勿使用。](tag:dt)
     /// </summary>
     public class FixtedResponseConfig 
     {
         /// <summary>
-        /// **参数解释**：返回body的格式。  **取值范围**： - text/plain - text/css - text/html - application/javascript - application/json
+        /// **参数解释**： 返回body的格式。  **取值范围**： - text/plain：纯文本格式。 - text/css：CSS样式表格式。 - text/html：HTML格式。 - application/javascript：JavaScript脚本格式。 - application/json：JSON格式。
         /// </summary>
-        /// <value>**参数解释**：返回body的格式。  **取值范围**： - text/plain - text/css - text/html - application/javascript - application/json</value>
+        /// <value>**参数解释**： 返回body的格式。  **取值范围**： - text/plain：纯文本格式。 - text/css：CSS样式表格式。 - text/html：HTML格式。 - application/javascript：JavaScript脚本格式。 - application/json：JSON格式。</value>
         [JsonConverter(typeof(EnumClassConverter<ContentTypeEnum>))]
         public class ContentTypeEnum
         {
@@ -150,18 +150,18 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
 
 
         /// <summary>
-        /// **参数解释**：返回码。  **取值范围**：200~299、400~499和500~599。
+        /// **参数解释**： 返回码。  **取值范围**： 200~299、400~499和500~599。
         /// </summary>
         [JsonProperty("status_code", NullValueHandling = NullValueHandling.Ignore)]
         public string StatusCode { get; set; }
 
         /// <summary>
-        /// **参数解释**：返回body的格式。  **取值范围**： - text/plain - text/css - text/html - application/javascript - application/json
+        /// **参数解释**： 返回body的格式。  **取值范围**： - text/plain：纯文本格式。 - text/css：CSS样式表格式。 - text/html：HTML格式。 - application/javascript：JavaScript脚本格式。 - application/json：JSON格式。
         /// </summary>
         [JsonProperty("content_type", NullValueHandling = NullValueHandling.Ignore)]
         public ContentTypeEnum ContentType { get; set; }
         /// <summary>
-        /// **参数解释**：返回消息内容。  **取值范围**：不涉及
+        /// **参数解释**： 返回消息内容。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("message_body", NullValueHandling = NullValueHandling.Ignore)]
         public string MessageBody { get; set; }

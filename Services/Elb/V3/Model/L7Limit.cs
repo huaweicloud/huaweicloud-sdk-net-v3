@@ -17,13 +17,13 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
     {
 
         /// <summary>
-        /// **参数解释**：负载均衡实例的七层规格的最大并发连接数限速值。  **取值范围**：不涉及
+        /// **参数解释**： 负载均衡实例的七层规格的最大并发连接数限速值。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("connection", NullValueHandling = NullValueHandling.Ignore)]
         public int? Connection { get; set; }
 
         /// <summary>
-        /// **参数解释**：负载均衡实例的七层规格的每秒新建连接数限速值。  **取值范围**：不涉及
+        /// **参数解释**： 负载均衡实例的七层规格的每秒新建连接数限速值。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("cps", NullValueHandling = NullValueHandling.Ignore)]
         public int? Cps { get; set; }

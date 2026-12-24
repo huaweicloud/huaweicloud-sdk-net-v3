@@ -59,6 +59,12 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public PoolSpecModelDataVolumes DataVolumes { get; set; }
 
         /// <summary>
+        /// **参数解释**：资源规格对应芯片的版本（如 a5-e），取自 ResourceFlavor 的 XPU.Variant。 **约束限制**：仅用于接口返回展示，不落 CR；创建/更新请求中传入该字段会被忽略。纯 CPU 规格或规格查询失败时不返回。 **取值范围**：不涉及。 **默认取值**：不涉及。
+        /// </summary>
+        [JsonProperty("variant", NullValueHandling = NullValueHandling.Ignore)]
+        public string Variant { get; set; }
+
+        /// <summary>
         /// 
         /// </summary>
         [JsonProperty("volumeGroupConfigs", NullValueHandling = NullValueHandling.Ignore)]
@@ -80,6 +86,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  extendParams: ").Append(ExtendParams).Append("\n");
             sb.Append("  os: ").Append(Os).Append("\n");
             sb.Append("  dataVolumes: ").Append(DataVolumes).Append("\n");
+            sb.Append("  variant: ").Append(Variant).Append("\n");
             sb.Append("  volumeGroupConfigs: ").Append(VolumeGroupConfigs).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
@@ -106,6 +113,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.ExtendParams != input.ExtendParams || (this.ExtendParams != null && !this.ExtendParams.Equals(input.ExtendParams))) return false;
             if (this.Os != input.Os || (this.Os != null && !this.Os.Equals(input.Os))) return false;
             if (this.DataVolumes != input.DataVolumes || (this.DataVolumes != null && !this.DataVolumes.Equals(input.DataVolumes))) return false;
+            if (this.Variant != input.Variant || (this.Variant != null && !this.Variant.Equals(input.Variant))) return false;
             if (this.VolumeGroupConfigs != input.VolumeGroupConfigs || (this.VolumeGroupConfigs != null && !this.VolumeGroupConfigs.Equals(input.VolumeGroupConfigs))) return false;
 
             return true;
@@ -126,6 +134,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.ExtendParams != null) hashCode = hashCode * 59 + this.ExtendParams.GetHashCode();
                 if (this.Os != null) hashCode = hashCode * 59 + this.Os.GetHashCode();
                 if (this.DataVolumes != null) hashCode = hashCode * 59 + this.DataVolumes.GetHashCode();
+                if (this.Variant != null) hashCode = hashCode * 59 + this.Variant.GetHashCode();
                 if (this.VolumeGroupConfigs != null) hashCode = hashCode * 59 + this.VolumeGroupConfigs.GetHashCode();
                 return hashCode;
             }

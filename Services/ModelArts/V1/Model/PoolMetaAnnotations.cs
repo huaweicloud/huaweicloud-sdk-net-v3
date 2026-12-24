@@ -95,6 +95,12 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public string OsModelartsPoolSubpoolsCount { get; set; }
 
         /// <summary>
+        /// **参数解释**：资源池的弹性配额，值为 JSON 字符串（与同名注解同义）。其中 flavors[].name 已映射为规格展示名，与 spec.resources[].flavor 口径一致。 **约束限制**：仅配置了弹性配额的父池返回；子池或未配置弹性配额的资源池不返回该字段。配额注解非法时返回注解原文。 **取值范围**：不涉及。 **默认取值**：不涉及。
+        /// </summary>
+        [JsonProperty("os.modelarts.io/pool.elastic.quota", NullValueHandling = NullValueHandling.Ignore)]
+        public string OsModelartsIoPoolElasticQuota { get; set; }
+
+        /// <summary>
         /// **参数解释**：资源池的租户账号 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
         /// </summary>
         [JsonProperty("os.modelarts/tenant.domain.name", NullValueHandling = NullValueHandling.Ignore)]
@@ -128,6 +134,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  osModelartsPoolSchedulerQueueStrategy: ").Append(OsModelartsPoolSchedulerQueueStrategy).Append("\n");
             sb.Append("  osModelartsPoolSchedulerQueueStrategyConfig: ").Append(OsModelartsPoolSchedulerQueueStrategyConfig).Append("\n");
             sb.Append("  osModelartsPoolSubpoolsCount: ").Append(OsModelartsPoolSubpoolsCount).Append("\n");
+            sb.Append("  osModelartsIoPoolElasticQuota: ").Append(OsModelartsIoPoolElasticQuota).Append("\n");
             sb.Append("  osModelartsTenantDomainName: ").Append(OsModelartsTenantDomainName).Append("\n");
             sb.Append("  osModelartsPoolScopeExternalDependencyTrain: ").Append(OsModelartsPoolScopeExternalDependencyTrain).Append("\n");
             sb.Append("}\n");
@@ -161,6 +168,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.OsModelartsPoolSchedulerQueueStrategy != input.OsModelartsPoolSchedulerQueueStrategy || (this.OsModelartsPoolSchedulerQueueStrategy != null && !this.OsModelartsPoolSchedulerQueueStrategy.Equals(input.OsModelartsPoolSchedulerQueueStrategy))) return false;
             if (this.OsModelartsPoolSchedulerQueueStrategyConfig != input.OsModelartsPoolSchedulerQueueStrategyConfig || (this.OsModelartsPoolSchedulerQueueStrategyConfig != null && !this.OsModelartsPoolSchedulerQueueStrategyConfig.Equals(input.OsModelartsPoolSchedulerQueueStrategyConfig))) return false;
             if (this.OsModelartsPoolSubpoolsCount != input.OsModelartsPoolSubpoolsCount || (this.OsModelartsPoolSubpoolsCount != null && !this.OsModelartsPoolSubpoolsCount.Equals(input.OsModelartsPoolSubpoolsCount))) return false;
+            if (this.OsModelartsIoPoolElasticQuota != input.OsModelartsIoPoolElasticQuota || (this.OsModelartsIoPoolElasticQuota != null && !this.OsModelartsIoPoolElasticQuota.Equals(input.OsModelartsIoPoolElasticQuota))) return false;
             if (this.OsModelartsTenantDomainName != input.OsModelartsTenantDomainName || (this.OsModelartsTenantDomainName != null && !this.OsModelartsTenantDomainName.Equals(input.OsModelartsTenantDomainName))) return false;
             if (this.OsModelartsPoolScopeExternalDependencyTrain != input.OsModelartsPoolScopeExternalDependencyTrain || (this.OsModelartsPoolScopeExternalDependencyTrain != null && !this.OsModelartsPoolScopeExternalDependencyTrain.Equals(input.OsModelartsPoolScopeExternalDependencyTrain))) return false;
 
@@ -188,6 +196,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.OsModelartsPoolSchedulerQueueStrategy != null) hashCode = hashCode * 59 + this.OsModelartsPoolSchedulerQueueStrategy.GetHashCode();
                 if (this.OsModelartsPoolSchedulerQueueStrategyConfig != null) hashCode = hashCode * 59 + this.OsModelartsPoolSchedulerQueueStrategyConfig.GetHashCode();
                 if (this.OsModelartsPoolSubpoolsCount != null) hashCode = hashCode * 59 + this.OsModelartsPoolSubpoolsCount.GetHashCode();
+                if (this.OsModelartsIoPoolElasticQuota != null) hashCode = hashCode * 59 + this.OsModelartsIoPoolElasticQuota.GetHashCode();
                 if (this.OsModelartsTenantDomainName != null) hashCode = hashCode * 59 + this.OsModelartsTenantDomainName.GetHashCode();
                 if (this.OsModelartsPoolScopeExternalDependencyTrain != null) hashCode = hashCode * 59 + this.OsModelartsPoolScopeExternalDependencyTrain.GetHashCode();
                 return hashCode;

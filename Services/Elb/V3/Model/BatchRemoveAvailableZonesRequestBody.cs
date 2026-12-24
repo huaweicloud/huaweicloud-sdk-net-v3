@@ -17,7 +17,7 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
     {
 
         /// <summary>
-        /// **参数解释**：要移除的可用区列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        /// **参数解释**： 可用区编码，如az1、az2等，可通过查询负载均衡器详情接口获取当前负载均衡器所在的可用区列表。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
         /// </summary>
         [JsonProperty("availability_zone_list", NullValueHandling = NullValueHandling.Ignore)]
         public List<string> AvailabilityZoneList { get; set; }

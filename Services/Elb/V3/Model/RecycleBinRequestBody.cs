@@ -17,7 +17,7 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
     {
 
         /// <summary>
-        /// **参数解释**：是否启用回收站。  **取值范围**： - true：启用回收站。 - false：不启用回收站。
+        /// **参数解释**： 是否启用回收站。 **约束限制**： 不涉及。 **取值范围**： - true：启用回收站。 - false：不启用回收站。 **默认取值**： false。
         /// </summary>
         [JsonProperty("enable", NullValueHandling = NullValueHandling.Ignore)]
         public bool? Enable { get; set; }

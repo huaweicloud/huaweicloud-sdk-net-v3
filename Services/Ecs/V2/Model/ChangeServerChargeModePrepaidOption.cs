@@ -15,6 +15,115 @@ namespace HuaweiCloud.SDK.Ecs.V2.Model
     /// </summary>
     public class ChangeServerChargeModePrepaidOption 
     {
+        /// <summary>
+        /// 费用分期模式。
+        /// </summary>
+        /// <value>费用分期模式。</value>
+        [JsonConverter(typeof(EnumClassConverter<FeeInstallModeEnum>))]
+        public class FeeInstallModeEnum
+        {
+            /// <summary>
+            /// Enum ZERO_PAY for value: zero_pay
+            /// </summary>
+            public static readonly FeeInstallModeEnum ZERO_PAY = new FeeInstallModeEnum("zero_pay");
+
+            private static readonly Dictionary<string, FeeInstallModeEnum> StaticFields =
+            new Dictionary<string, FeeInstallModeEnum>()
+            {
+                { "zero_pay", ZERO_PAY },
+            };
+
+            private string _value;
+
+            public FeeInstallModeEnum()
+            {
+
+            }
+
+            public FeeInstallModeEnum(string value)
+            {
+                _value = value;
+            }
+
+            public static FeeInstallModeEnum FromValue(string value)
+            {
+                if(value == null){
+                    return null;
+                }
+
+                if (StaticFields.ContainsKey(value))
+                {
+                    return StaticFields[value];
+                }
+
+                return null;
+            }
+
+            public string GetValue()
+            {
+                return _value;
+            }
+
+            public override string ToString()
+            {
+                return $"{_value}";
+            }
+
+            public override int GetHashCode()
+            {
+                return this._value.GetHashCode();
+            }
+
+            public override bool Equals(object obj)
+            {
+                if (obj == null)
+                {
+                    return false;
+                }
+
+                if (ReferenceEquals(this, obj))
+                {
+                    return true;
+                }
+
+                if (this.Equals(obj as FeeInstallModeEnum))
+                {
+                    return true;
+                }
+
+                return false;
+            }
+
+            public bool Equals(FeeInstallModeEnum obj)
+            {
+                if ((object)obj == null)
+                {
+                    return false;
+                }
+                return StringComparer.OrdinalIgnoreCase.Equals(this._value, obj.GetValue());
+            }
+
+            public static bool operator ==(FeeInstallModeEnum a, FeeInstallModeEnum b)
+            {
+                if (ReferenceEquals(a, b))
+                {
+                    return true;
+                }
+
+                if ((object)a == null)
+                {
+                    return false;
+                }
+
+                return a.Equals(b);
+            }
+
+            public static bool operator !=(FeeInstallModeEnum a, FeeInstallModeEnum b)
+            {
+                return !(a == b);
+            }
+        }
+
 
         /// <summary>
         /// 是否连同支持的按需数据盘一起转为包周期。 当参数为true，包括按需非共享的数据盘，不包括共享云硬盘，DSS和DESS硬盘 默认值为false
@@ -52,6 +161,11 @@ namespace HuaweiCloud.SDK.Ecs.V2.Model
         [JsonProperty("auto_renew", NullValueHandling = NullValueHandling.Ignore)]
         public bool? AutoRenew { get; set; }
 
+        /// <summary>
+        /// 费用分期模式。
+        /// </summary>
+        [JsonProperty("fee_install_mode", NullValueHandling = NullValueHandling.Ignore)]
+        public FeeInstallModeEnum FeeInstallMode { get; set; }
 
 
         /// <summary>
@@ -67,6 +181,7 @@ namespace HuaweiCloud.SDK.Ecs.V2.Model
             sb.Append("  periodNum: ").Append(PeriodNum).Append("\n");
             sb.Append("  autoPay: ").Append(AutoPay).Append("\n");
             sb.Append("  autoRenew: ").Append(AutoRenew).Append("\n");
+            sb.Append("  feeInstallMode: ").Append(FeeInstallMode).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -91,6 +206,7 @@ namespace HuaweiCloud.SDK.Ecs.V2.Model
             if (this.PeriodNum != input.PeriodNum || (this.PeriodNum != null && !this.PeriodNum.Equals(input.PeriodNum))) return false;
             if (this.AutoPay != input.AutoPay || (this.AutoPay != null && !this.AutoPay.Equals(input.AutoPay))) return false;
             if (this.AutoRenew != input.AutoRenew || (this.AutoRenew != null && !this.AutoRenew.Equals(input.AutoRenew))) return false;
+            if (this.FeeInstallMode != input.FeeInstallMode) return false;
 
             return true;
         }
@@ -109,6 +225,7 @@ namespace HuaweiCloud.SDK.Ecs.V2.Model
                 if (this.PeriodNum != null) hashCode = hashCode * 59 + this.PeriodNum.GetHashCode();
                 if (this.AutoPay != null) hashCode = hashCode * 59 + this.AutoPay.GetHashCode();
                 if (this.AutoRenew != null) hashCode = hashCode * 59 + this.AutoRenew.GetHashCode();
+                hashCode = hashCode * 59 + this.FeeInstallMode.GetHashCode();
                 return hashCode;
             }
         }

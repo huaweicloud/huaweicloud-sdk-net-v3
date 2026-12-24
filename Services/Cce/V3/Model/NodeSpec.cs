@@ -132,16 +132,22 @@ namespace HuaweiCloud.SDK.Cce.V3.Model
 
 
         /// <summary>
-        /// 节点的规格，CCE支持的节点规格请参考[节点规格说明](https://support.huaweicloud.com/api-cce/cce_02_0368.html)获取。 
+        /// **参数解释**： 节点的规格，CCE支持的节点规格请参考[节点规格说明](https://support.huaweicloud.com/api-cce/cce_02_0368.html)获取。 **约束限制**： 若创建节点时未配置spec.provisionOptions参数，则该参数为必选参数。若已配置spec.provisionOptions参数，则该参数不允许配置。 **取值范围**： 不涉及 **默认取值**： 不涉及 
         /// </summary>
         [JsonProperty("flavor", NullValueHandling = NullValueHandling.Ignore)]
         public string Flavor { get; set; }
 
         /// <summary>
-        /// 待创建节点所在的可用区，需要指定可用区（AZ）的名称，不填或者填random选择随机可用区。 [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/endpoint?CCE)](tag:hws) [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/intl/zh-cn/endpoint?CCE)](tag:hws_hk) 
+        /// **参数解释**： 待创建节点所在的可用区，需要指定可用区（AZ）的名称，不填或者填random选择随机可用区。 [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/endpoint?CCE)](tag:hws) [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/intl/zh-cn/endpoint?CCE)](tag:hws_hk) **约束限制**： 若创建节点时未配置spec.provisionOptions参数，则该参数为必选参数。若已配置spec.provisionOptions参数，则该参数不允许配置。 **取值范围**： 不涉及 **默认取值**： 不涉及 
         /// </summary>
         [JsonProperty("az", NullValueHandling = NullValueHandling.Ignore)]
         public string Az { get; set; }
+
+        /// <summary>
+        /// 
+        /// </summary>
+        [JsonProperty("provisionOptions", NullValueHandling = NullValueHandling.Ignore)]
+        public NodeProvisionOptions ProvisionOptions { get; set; }
 
         /// <summary>
         /// **参数解释**： 节点的操作系统类型。具体支持的操作系统请参见[节点操作系统说明](node-os.xml)。 **约束限制**： - 若在创建节点时未指定该配置，CCE会根据集群版本自动选择支持的OS版本。 - 若当前集群版本不支持该OS类型，则会自动替换为当前集群版本支持的同系列OS类型。 - 若在创建节点时指定了extendParam中的alpha.cce/NodeImageID参数，节点将使用私有镜像，则该参数为非必选参数。 [- 若在创建节点时指定了extendParam中的securityReinforcementType参数为cybersecurity，节点将开启安全等保加固功能，则节点的操作系统类型必须使用HCE2.0。当用户未配置私有镜像时，该参数必须为“Huawei Cloud EulerOS 2.0”；当用户配置了私有镜像且私有镜像操作系统类型为HCE2.0，则该参数为非必选参数。](tag:hws)  **取值范围**： 不涉及 **默认取值**： 不涉及
@@ -274,6 +280,12 @@ namespace HuaweiCloud.SDK.Cce.V3.Model
         [JsonProperty("nodeNameTemplate", NullValueHandling = NullValueHandling.Ignore)]
         public NodeSpecNodeNameTemplate NodeNameTemplate { get; set; }
 
+        /// <summary>
+        /// **参数解释**： 节点自定义安全组相关配置。  - 未指定安全组ID，新建节点将添加集群默认安全组。  - 指定有效安全组ID，新建节点将使用指定安全组。  - 指定安全组，应避免对CCE运行依赖的端口规则进行修改。[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/cce_faq/cce_faq_00265.html)。](tag:hws)[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/intl/zh-cn/cce_faq/cce_faq_00265.html)。](tag:hws_hk)  **约束限制**： 仅支持创建节点关联安全组时使用。 **取值范围**： 不涉及 **默认取值**： []
+        /// </summary>
+        [JsonProperty("customSecurityGroups", NullValueHandling = NullValueHandling.Ignore)]
+        public List<string> CustomSecurityGroups { get; set; }
+
 
 
         /// <summary>
@@ -285,6 +297,7 @@ namespace HuaweiCloud.SDK.Cce.V3.Model
             sb.Append("class NodeSpec {\n");
             sb.Append("  flavor: ").Append(Flavor).Append("\n");
             sb.Append("  az: ").Append(Az).Append("\n");
+            sb.Append("  provisionOptions: ").Append(ProvisionOptions).Append("\n");
             sb.Append("  os: ").Append(Os).Append("\n");
             sb.Append("  login: ").Append(Login).Append("\n");
             sb.Append("  rootVolume: ").Append(RootVolume).Append("\n");
@@ -307,6 +320,7 @@ namespace HuaweiCloud.SDK.Cce.V3.Model
             sb.Append("  serverEnterpriseProjectID: ").Append(ServerEnterpriseProjectID).Append("\n");
             sb.Append("  partition: ").Append(Partition).Append("\n");
             sb.Append("  nodeNameTemplate: ").Append(NodeNameTemplate).Append("\n");
+            sb.Append("  customSecurityGroups: ").Append(CustomSecurityGroups).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -327,6 +341,7 @@ namespace HuaweiCloud.SDK.Cce.V3.Model
             if (input == null) return false;
             if (this.Flavor != input.Flavor || (this.Flavor != null && !this.Flavor.Equals(input.Flavor))) return false;
             if (this.Az != input.Az || (this.Az != null && !this.Az.Equals(input.Az))) return false;
+            if (this.ProvisionOptions != input.ProvisionOptions || (this.ProvisionOptions != null && !this.ProvisionOptions.Equals(input.ProvisionOptions))) return false;
             if (this.Os != input.Os || (this.Os != null && !this.Os.Equals(input.Os))) return false;
             if (this.Login != input.Login || (this.Login != null && !this.Login.Equals(input.Login))) return false;
             if (this.RootVolume != input.RootVolume || (this.RootVolume != null && !this.RootVolume.Equals(input.RootVolume))) return false;
@@ -349,6 +364,7 @@ namespace HuaweiCloud.SDK.Cce.V3.Model
             if (this.ServerEnterpriseProjectID != input.ServerEnterpriseProjectID || (this.ServerEnterpriseProjectID != null && !this.ServerEnterpriseProjectID.Equals(input.ServerEnterpriseProjectID))) return false;
             if (this.Partition != input.Partition || (this.Partition != null && !this.Partition.Equals(input.Partition))) return false;
             if (this.NodeNameTemplate != input.NodeNameTemplate || (this.NodeNameTemplate != null && !this.NodeNameTemplate.Equals(input.NodeNameTemplate))) return false;
+            if (this.CustomSecurityGroups != input.CustomSecurityGroups || (this.CustomSecurityGroups != null && input.CustomSecurityGroups != null && !this.CustomSecurityGroups.SequenceEqual(input.CustomSecurityGroups))) return false;
 
             return true;
         }
@@ -363,6 +379,7 @@ namespace HuaweiCloud.SDK.Cce.V3.Model
                 var hashCode = 41;
                 if (this.Flavor != null) hashCode = hashCode * 59 + this.Flavor.GetHashCode();
                 if (this.Az != null) hashCode = hashCode * 59 + this.Az.GetHashCode();
+                if (this.ProvisionOptions != null) hashCode = hashCode * 59 + this.ProvisionOptions.GetHashCode();
                 if (this.Os != null) hashCode = hashCode * 59 + this.Os.GetHashCode();
                 if (this.Login != null) hashCode = hashCode * 59 + this.Login.GetHashCode();
                 if (this.RootVolume != null) hashCode = hashCode * 59 + this.RootVolume.GetHashCode();
@@ -385,6 +402,7 @@ namespace HuaweiCloud.SDK.Cce.V3.Model
                 if (this.ServerEnterpriseProjectID != null) hashCode = hashCode * 59 + this.ServerEnterpriseProjectID.GetHashCode();
                 if (this.Partition != null) hashCode = hashCode * 59 + this.Partition.GetHashCode();
                 if (this.NodeNameTemplate != null) hashCode = hashCode * 59 + this.NodeNameTemplate.GetHashCode();
+                if (this.CustomSecurityGroups != null) hashCode = hashCode * 59 + this.CustomSecurityGroups.GetHashCode();
                 return hashCode;
             }
         }

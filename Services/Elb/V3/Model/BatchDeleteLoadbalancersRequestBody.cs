@@ -17,19 +17,19 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
     {
 
         /// <summary>
-        /// 解绑后的游离pool是否被删除
+        /// **参数解释**： 解绑后的游离pool是否被删除。 **约束限制**： 不涉及。 **取值范围**： - true：删除游离pool。 - false：不删除游离pool。 **默认取值**： false。
         /// </summary>
         [JsonProperty("unbounded_pool", NullValueHandling = NullValueHandling.Ignore)]
         public bool? UnboundedPool { get; set; }
 
         /// <summary>
-        /// 是否删除公网IP
+        /// **参数解释**： 是否删除公网IP。 **约束限制**： 不涉及。 **取值范围**： - true：删除公网IP。 - false：不删除公网IP。 **默认取值**： false。
         /// </summary>
         [JsonProperty("public_ip", NullValueHandling = NullValueHandling.Ignore)]
         public bool? PublicIp { get; set; }
 
         /// <summary>
-        /// 待删除的负载均衡器id列表。
+        /// **参数解释**： 待删除的负载均衡器id列表。 **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 不涉及。
         /// </summary>
         [JsonProperty("loadbalancer_ids", NullValueHandling = NullValueHandling.Ignore)]
         public List<string> LoadbalancerIds { get; set; }

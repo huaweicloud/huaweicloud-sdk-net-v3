@@ -16,9 +16,9 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
     public class ChangeListenerTagsRequestBody 
     {
         /// <summary>
-        /// **参数解释**：操作类型。  **约束限制**：不涉及  **取值范围**： - create：创建标签。 - delete：删除标签。
+        /// **参数解释**： 操作类型。  **约束限制**： 不涉及  **取值范围**： - create：创建标签。 - delete：删除标签。  **默认取值**： 不涉及。
         /// </summary>
-        /// <value>**参数解释**：操作类型。  **约束限制**：不涉及  **取值范围**： - create：创建标签。 - delete：删除标签。</value>
+        /// <value>**参数解释**： 操作类型。  **约束限制**： 不涉及  **取值范围**： - create：创建标签。 - delete：删除标签。  **默认取值**： 不涉及。</value>
         [JsonConverter(typeof(EnumClassConverter<ActionEnum>))]
         public class ActionEnum
         {
@@ -132,12 +132,12 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
 
 
         /// <summary>
-        /// **参数解释**：操作类型。  **约束限制**：不涉及  **取值范围**： - create：创建标签。 - delete：删除标签。
+        /// **参数解释**： 操作类型。  **约束限制**： 不涉及  **取值范围**： - create：创建标签。 - delete：删除标签。  **默认取值**： 不涉及。
         /// </summary>
         [JsonProperty("action", NullValueHandling = NullValueHandling.Ignore)]
         public ActionEnum Action { get; set; }
         /// <summary>
-        /// **参数解释**：要操作的标签列表。  **约束限制**：不涉及
+        /// **参数解释**： 要操作的标签列表。  **约束限制**： 不涉及
         /// </summary>
         [JsonProperty("tags", NullValueHandling = NullValueHandling.Ignore)]
         public List<ChangeResourceTagOption> Tags { get; set; }

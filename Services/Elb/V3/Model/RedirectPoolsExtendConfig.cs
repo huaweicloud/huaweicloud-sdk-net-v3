@@ -17,7 +17,7 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
     {
 
         /// <summary>
-        /// **参数解释**：是否开启url重定向。  **取值范围**：true 开启，false 未开启。
+        /// **参数解释**： 是否开启url重定向。  **取值范围**： true 开启，false 未开启。
         /// </summary>
         [JsonProperty("rewrite_url_enable", NullValueHandling = NullValueHandling.Ignore)]
         public bool? RewriteUrlEnable { get; set; }

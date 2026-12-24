@@ -22,6 +22,12 @@ namespace HuaweiCloud.SDK.Cce.V3.Model
         [JsonProperty("primaryNic", NullValueHandling = NullValueHandling.Ignore)]
         public NodeSpecUpdateNodeNicSpecUpdatePrimaryNic PrimaryNic { get; set; }
 
+        /// <summary>
+        /// **参数解释**： 扩展网卡。 **约束限制**： 不涉及 **取值范围：** 不涉及 **默认取值：** 不涉及
+        /// </summary>
+        [JsonProperty("extNics", NullValueHandling = NullValueHandling.Ignore)]
+        public List<NicSpec> ExtNics { get; set; }
+
 
 
         /// <summary>
@@ -32,6 +38,7 @@ namespace HuaweiCloud.SDK.Cce.V3.Model
             var sb = new StringBuilder();
             sb.Append("class NodeSpecUpdateNodeNicSpecUpdate {\n");
             sb.Append("  primaryNic: ").Append(PrimaryNic).Append("\n");
+            sb.Append("  extNics: ").Append(ExtNics).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -51,6 +58,7 @@ namespace HuaweiCloud.SDK.Cce.V3.Model
         {
             if (input == null) return false;
             if (this.PrimaryNic != input.PrimaryNic || (this.PrimaryNic != null && !this.PrimaryNic.Equals(input.PrimaryNic))) return false;
+            if (this.ExtNics != input.ExtNics || (this.ExtNics != null && input.ExtNics != null && !this.ExtNics.SequenceEqual(input.ExtNics))) return false;
 
             return true;
         }
@@ -64,6 +72,7 @@ namespace HuaweiCloud.SDK.Cce.V3.Model
             {
                 var hashCode = 41;
                 if (this.PrimaryNic != null) hashCode = hashCode * 59 + this.PrimaryNic.GetHashCode();
+                if (this.ExtNics != null) hashCode = hashCode * 59 + this.ExtNics.GetHashCode();
                 return hashCode;
             }
         }

@@ -16,9 +16,9 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
     public class ChangeLoadbalancerChargeModeRequestBody 
     {
         /// <summary>
-        /// **参数解释**：计费模式。  **约束限制**：不涉及  **取值范围**：仅支持设置为&#39;prepaid&#39;-包周期计费。  **默认取值**：不涉及
+        /// **参数解释**： 计费模式。  **约束限制**： 不涉及  **取值范围**： 仅支持设置为&#39;prepaid&#39;-包周期计费。  **默认取值**： 不涉及
         /// </summary>
-        /// <value>**参数解释**：计费模式。  **约束限制**：不涉及  **取值范围**：仅支持设置为&#39;prepaid&#39;-包周期计费。  **默认取值**：不涉及</value>
+        /// <value>**参数解释**： 计费模式。  **约束限制**： 不涉及  **取值范围**： 仅支持设置为&#39;prepaid&#39;-包周期计费。  **默认取值**： 不涉及</value>
         [JsonConverter(typeof(EnumClassConverter<ChargeModeEnum>))]
         public class ChargeModeEnum
         {
@@ -126,13 +126,13 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
 
 
         /// <summary>
-        /// **参数解释**：需要修改计费类型的负载均衡器ID列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        /// **参数解释**： 需要修改计费类型的负载均衡器ID列表。获取方式请参见[查询负载均衡器列表](ListLoadBalancers.xml)，或在控制台负载均衡器列表中查看。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
         /// </summary>
         [JsonProperty("loadbalancer_ids", NullValueHandling = NullValueHandling.Ignore)]
         public List<string> LoadbalancerIds { get; set; }
 
         /// <summary>
-        /// **参数解释**：计费模式。  **约束限制**：不涉及  **取值范围**：仅支持设置为&#39;prepaid&#39;-包周期计费。  **默认取值**：不涉及
+        /// **参数解释**： 计费模式。  **约束限制**： 不涉及  **取值范围**： 仅支持设置为&#39;prepaid&#39;-包周期计费。  **默认取值**： 不涉及
         /// </summary>
         [JsonProperty("charge_mode", NullValueHandling = NullValueHandling.Ignore)]
         public ChargeModeEnum ChargeMode { get; set; }

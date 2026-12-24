@@ -17,7 +17,7 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
     {
 
         /// <summary>
-        /// **参数解释**：批量添加member请求参数。  **约束限制**：不涉及
+        /// **参数解释**： 批量添加的后端服务器对象列表。  **约束限制**： 不涉及
         /// </summary>
         [JsonProperty("members", NullValueHandling = NullValueHandling.Ignore)]
         public List<BatchCreateMembersOption> Members { get; set; }

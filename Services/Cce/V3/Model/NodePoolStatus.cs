@@ -192,6 +192,18 @@ namespace HuaweiCloud.SDK.Cce.V3.Model
         public int? ConfigurationSyncedNodeCount { get; set; }
 
         /// <summary>
+        /// **参数解释**： 节点池中按需计费模式的节点数量。 **约束限制**： 删除中的节点不计入该统计。 **取值范围**： 不涉及 **默认取值**： 不涉及
+        /// </summary>
+        [JsonProperty("postPaidNodeCount", NullValueHandling = NullValueHandling.Ignore)]
+        public int? PostPaidNodeCount { get; set; }
+
+        /// <summary>
+        /// **参数解释**： 节点池中包周期计费模式的节点数量。 **约束限制**： 删除中的节点不计入该统计。 **取值范围**： 不涉及 **默认取值**： 不涉及
+        /// </summary>
+        [JsonProperty("prePaidNodeCount", NullValueHandling = NullValueHandling.Ignore)]
+        public int? PrePaidNodeCount { get; set; }
+
+        /// <summary>
         /// 节点池状态。 - 空值：可用（节点池当前节点数已达到预期，且无伸缩中的节点） - Synchronizing：伸缩中（节点池当前节点数未达到预期，且无伸缩中的节点） - Synchronized：伸缩等待中（节点池当前节点数未达到预期，或者存在伸缩中的节点） - SoldOut：节点池当前不可扩容（兼容字段，标记节点池资源售罄、资源配额不足等不可扩容状态） &gt; 上述节点池状态已废弃，仅兼容保留，不建议使用，替代感知方式如下： &gt; - 节点池扩缩状态：可通过currentNode/creatingNode/deletingNode节点状态统计信息，精确感知当前节点池扩缩状态。 &gt; - 节点池可扩容状态：可通过conditions感知节点池详细状态，其中\&quot;Scalable\&quot;可替代SoldOut语义。 - Deleting：删除中 - Error：错误 
         /// </summary>
         [JsonProperty("phase", NullValueHandling = NullValueHandling.Ignore)]
@@ -230,6 +242,8 @@ namespace HuaweiCloud.SDK.Cce.V3.Model
             sb.Append("  repairingNode: ").Append(RepairingNode).Append("\n");
             sb.Append("  repairFailedNode: ").Append(RepairFailedNode).Append("\n");
             sb.Append("  configurationSyncedNodeCount: ").Append(ConfigurationSyncedNodeCount).Append("\n");
+            sb.Append("  postPaidNodeCount: ").Append(PostPaidNodeCount).Append("\n");
+            sb.Append("  prePaidNodeCount: ").Append(PrePaidNodeCount).Append("\n");
             sb.Append("  phase: ").Append(Phase).Append("\n");
             sb.Append("  jobId: ").Append(JobId).Append("\n");
             sb.Append("  conditions: ").Append(Conditions).Append("\n");
@@ -259,6 +273,8 @@ namespace HuaweiCloud.SDK.Cce.V3.Model
             if (this.RepairingNode != input.RepairingNode || (this.RepairingNode != null && !this.RepairingNode.Equals(input.RepairingNode))) return false;
             if (this.RepairFailedNode != input.RepairFailedNode || (this.RepairFailedNode != null && !this.RepairFailedNode.Equals(input.RepairFailedNode))) return false;
             if (this.ConfigurationSyncedNodeCount != input.ConfigurationSyncedNodeCount || (this.ConfigurationSyncedNodeCount != null && !this.ConfigurationSyncedNodeCount.Equals(input.ConfigurationSyncedNodeCount))) return false;
+            if (this.PostPaidNodeCount != input.PostPaidNodeCount || (this.PostPaidNodeCount != null && !this.PostPaidNodeCount.Equals(input.PostPaidNodeCount))) return false;
+            if (this.PrePaidNodeCount != input.PrePaidNodeCount || (this.PrePaidNodeCount != null && !this.PrePaidNodeCount.Equals(input.PrePaidNodeCount))) return false;
             if (this.Phase != input.Phase) return false;
             if (this.JobId != input.JobId || (this.JobId != null && !this.JobId.Equals(input.JobId))) return false;
             if (this.Conditions != input.Conditions || (this.Conditions != null && input.Conditions != null && !this.Conditions.SequenceEqual(input.Conditions))) return false;
@@ -282,6 +298,8 @@ namespace HuaweiCloud.SDK.Cce.V3.Model
                 if (this.RepairingNode != null) hashCode = hashCode * 59 + this.RepairingNode.GetHashCode();
                 if (this.RepairFailedNode != null) hashCode = hashCode * 59 + this.RepairFailedNode.GetHashCode();
                 if (this.ConfigurationSyncedNodeCount != null) hashCode = hashCode * 59 + this.ConfigurationSyncedNodeCount.GetHashCode();
+                if (this.PostPaidNodeCount != null) hashCode = hashCode * 59 + this.PostPaidNodeCount.GetHashCode();
+                if (this.PrePaidNodeCount != null) hashCode = hashCode * 59 + this.PrePaidNodeCount.GetHashCode();
                 hashCode = hashCode * 59 + this.Phase.GetHashCode();
                 if (this.JobId != null) hashCode = hashCode * 59 + this.JobId.GetHashCode();
                 if (this.Conditions != null) hashCode = hashCode * 59 + this.Conditions.GetHashCode();

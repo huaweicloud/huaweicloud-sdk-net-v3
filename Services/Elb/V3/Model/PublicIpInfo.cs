@@ -17,19 +17,19 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
     {
 
         /// <summary>
-        /// **参数解释**：弹性公网EIP的ID。  **取值范围**：不涉及
+        /// **参数解释**： 弹性公网IP的ID。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("publicip_id", NullValueHandling = NullValueHandling.Ignore)]
         public string PublicipId { get; set; }
 
         /// <summary>
-        /// **参数解释**：EIP的IP地址。  **取值范围**：不涉及
+        /// **参数解释**： EIP的IP地址。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("publicip_address", NullValueHandling = NullValueHandling.Ignore)]
         public string PublicipAddress { get; set; }
 
         /// <summary>
-        /// **参数解释**：IP版本信息。  **取值范围**： - 4：IPv4地址。 - 6：IPv6地址。  [不支持IPv6，请勿设置为6。](tag:dt)
+        /// **参数解释**： IP版本信息。  **取值范围**： - 4：IPv4地址。 - 6：IPv6地址。  [不支持IPv6，请勿设置为6。](tag:dt)
         /// </summary>
         [JsonProperty("ip_version", NullValueHandling = NullValueHandling.Ignore)]
         public int? IpVersion { get; set; }

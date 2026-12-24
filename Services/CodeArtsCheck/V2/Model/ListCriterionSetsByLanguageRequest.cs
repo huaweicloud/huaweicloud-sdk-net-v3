@@ -17,6 +17,13 @@ namespace HuaweiCloud.SDK.CodeArtsCheck.V2.Model
     {
 
         /// <summary>
+        /// **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+        /// </summary>
+        [SDKProperty("X-Language", IsHeader = true)]
+        [JsonProperty("X-Language", NullValueHandling = NullValueHandling.Ignore)]
+        public string XLanguage { get; set; }
+
+        /// <summary>
         /// **参数解释:** 规则集语言。 **约束限制:** 不涉及。 **取值范围:** 当前支持的语言有： - ARKTS - C# - CANGJIE - C++ - CSS - GO - HTML - JAVA - JAVASCRIPT - KOTLIN - LUA - PHP - PYTHON - RUST - SCALA - SHELL - SQL - TERRAFORM - TYPESCRIPT - AZURERESOURCEMANAGER - DOCKER - KUBERNETES **默认取值：** 不涉及。
         /// </summary>
         [SDKProperty("language", IsQuery = true)]
@@ -67,6 +74,7 @@ namespace HuaweiCloud.SDK.CodeArtsCheck.V2.Model
         {
             var sb = new StringBuilder();
             sb.Append("class ListCriterionSetsByLanguageRequest {\n");
+            sb.Append("  xLanguage: ").Append(XLanguage).Append("\n");
             sb.Append("  language: ").Append(Language).Append("\n");
             sb.Append("  search: ").Append(Search).Append("\n");
             sb.Append("  pageSize: ").Append(PageSize).Append("\n");
@@ -91,6 +99,7 @@ namespace HuaweiCloud.SDK.CodeArtsCheck.V2.Model
         public bool Equals(ListCriterionSetsByLanguageRequest input)
         {
             if (input == null) return false;
+            if (this.XLanguage != input.XLanguage || (this.XLanguage != null && !this.XLanguage.Equals(input.XLanguage))) return false;
             if (this.Language != input.Language || (this.Language != null && !this.Language.Equals(input.Language))) return false;
             if (this.Search != input.Search || (this.Search != null && !this.Search.Equals(input.Search))) return false;
             if (this.PageSize != input.PageSize || (this.PageSize != null && !this.PageSize.Equals(input.PageSize))) return false;
@@ -109,6 +118,7 @@ namespace HuaweiCloud.SDK.CodeArtsCheck.V2.Model
             unchecked // Overflow is fine, just wrap
             {
                 var hashCode = 41;
+                if (this.XLanguage != null) hashCode = hashCode * 59 + this.XLanguage.GetHashCode();
                 if (this.Language != null) hashCode = hashCode * 59 + this.Language.GetHashCode();
                 if (this.Search != null) hashCode = hashCode * 59 + this.Search.GetHashCode();
                 if (this.PageSize != null) hashCode = hashCode * 59 + this.PageSize.GetHashCode();

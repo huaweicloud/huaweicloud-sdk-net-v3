@@ -537,7 +537,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         /// **参数解释**：服务器私有IP信息。
         /// </summary>
         [JsonProperty("endpoints", NullValueHandling = NullValueHandling.Ignore)]
-        public List<EndpointsRes> Endpoints { get; set; }
+        public List<ServerEndpoint> Endpoints { get; set; }
 
         /// <summary>
         /// **参数解释**：挂载硬盘信息。

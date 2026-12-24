@@ -106,6 +106,24 @@ namespace HuaweiCloud.SDK.Bssintl.V2.Model
         [JsonProperty("expire_time", NullValueHandling = NullValueHandling.Ignore)]
         public string ExpireTime { get; set; }
 
+        /// <summary>
+        /// 抵扣系数
+        /// </summary>
+        [JsonProperty("common_package_exchange_ratio", NullValueHandling = NullValueHandling.Ignore)]
+        public string CommonPackageExchangeRatio { get; set; }
+
+        /// <summary>
+        /// 资源实例原始用量
+        /// </summary>
+        [JsonProperty("deduct_usage_amount", NullValueHandling = NullValueHandling.Ignore)]
+        public string DeductUsageAmount { get; set; }
+
+        /// <summary>
+        /// 资源实例原始用量度量单位
+        /// </summary>
+        [JsonProperty("usage_measure_id", NullValueHandling = NullValueHandling.Ignore)]
+        public int? UsageMeasureId { get; set; }
+
 
 
         /// <summary>
@@ -130,6 +148,9 @@ namespace HuaweiCloud.SDK.Bssintl.V2.Model
             sb.Append("  measureId: ").Append(MeasureId).Append("\n");
             sb.Append("  effectiveTime: ").Append(EffectiveTime).Append("\n");
             sb.Append("  expireTime: ").Append(ExpireTime).Append("\n");
+            sb.Append("  commonPackageExchangeRatio: ").Append(CommonPackageExchangeRatio).Append("\n");
+            sb.Append("  deductUsageAmount: ").Append(DeductUsageAmount).Append("\n");
+            sb.Append("  usageMeasureId: ").Append(UsageMeasureId).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -163,6 +184,9 @@ namespace HuaweiCloud.SDK.Bssintl.V2.Model
             if (this.MeasureId != input.MeasureId || (this.MeasureId != null && !this.MeasureId.Equals(input.MeasureId))) return false;
             if (this.EffectiveTime != input.EffectiveTime || (this.EffectiveTime != null && !this.EffectiveTime.Equals(input.EffectiveTime))) return false;
             if (this.ExpireTime != input.ExpireTime || (this.ExpireTime != null && !this.ExpireTime.Equals(input.ExpireTime))) return false;
+            if (this.CommonPackageExchangeRatio != input.CommonPackageExchangeRatio || (this.CommonPackageExchangeRatio != null && !this.CommonPackageExchangeRatio.Equals(input.CommonPackageExchangeRatio))) return false;
+            if (this.DeductUsageAmount != input.DeductUsageAmount || (this.DeductUsageAmount != null && !this.DeductUsageAmount.Equals(input.DeductUsageAmount))) return false;
+            if (this.UsageMeasureId != input.UsageMeasureId || (this.UsageMeasureId != null && !this.UsageMeasureId.Equals(input.UsageMeasureId))) return false;
 
             return true;
         }
@@ -190,6 +214,9 @@ namespace HuaweiCloud.SDK.Bssintl.V2.Model
                 if (this.MeasureId != null) hashCode = hashCode * 59 + this.MeasureId.GetHashCode();
                 if (this.EffectiveTime != null) hashCode = hashCode * 59 + this.EffectiveTime.GetHashCode();
                 if (this.ExpireTime != null) hashCode = hashCode * 59 + this.ExpireTime.GetHashCode();
+                if (this.CommonPackageExchangeRatio != null) hashCode = hashCode * 59 + this.CommonPackageExchangeRatio.GetHashCode();
+                if (this.DeductUsageAmount != null) hashCode = hashCode * 59 + this.DeductUsageAmount.GetHashCode();
+                if (this.UsageMeasureId != null) hashCode = hashCode * 59 + this.UsageMeasureId.GetHashCode();
                 return hashCode;
             }
         }

@@ -11,14 +11,14 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Elb.V3.Model
 {
     /// <summary>
-    /// 任务的基类
+    /// **参数解释**：任务的基类
     /// </summary>
     public class BaseJob 
     {
         /// <summary>
-        /// 任务状态
+        /// **参数解释**：任务状态
         /// </summary>
-        /// <value>任务状态</value>
+        /// <value>**参数解释**：任务状态</value>
         [JsonConverter(typeof(EnumClassConverter<StatusEnum>))]
         public class StatusEnum
         {
@@ -168,54 +168,54 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
 
 
         /// <summary>
-        /// 任务状态
+        /// **参数解释**：任务状态
         /// </summary>
         [JsonProperty("status", NullValueHandling = NullValueHandling.Ignore)]
         public StatusEnum Status { get; set; }
         /// <summary>
-        /// 任务开始时间
+        /// **参数解释**： 任务开始时间。格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss，UTC时间。 **取值范围**： 不涉及。
         /// </summary>
         [JsonProperty("begin_time", NullValueHandling = NullValueHandling.Ignore)]
         public string BeginTime { get; set; }
 
         /// <summary>
-        /// 任务结束时间
+        /// **参数解释**： 任务结束时间。格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss，UTC时间。 **取值范围**： 不涉及。
         /// </summary>
         [JsonProperty("end_time", NullValueHandling = NullValueHandling.Ignore)]
         public string EndTime { get; set; }
 
         /// <summary>
-        /// 任务ID
+        /// **参数解释**： 任务ID。 **取值范围**： 不涉及。
         /// </summary>
         [JsonProperty("job_id", NullValueHandling = NullValueHandling.Ignore)]
         public string JobId { get; set; }
 
         /// <summary>
-        /// 任务类型
+        /// **参数解释**： 任务类型。 **取值范围**： 不涉及。
         /// </summary>
         [JsonProperty("job_type", NullValueHandling = NullValueHandling.Ignore)]
         public string JobType { get; set; }
 
         /// <summary>
-        /// 任务的错误码
+        /// **参数解释**： 任务的错误码。 **取值范围**： 不涉及。
         /// </summary>
         [JsonProperty("error_code", NullValueHandling = NullValueHandling.Ignore)]
         public string ErrorCode { get; set; }
 
         /// <summary>
-        /// 任务的错误信息
+        /// **参数解释**： 任务的错误信息。 **取值范围**： 不涉及。
         /// </summary>
         [JsonProperty("error_msg", NullValueHandling = NullValueHandling.Ignore)]
         public string ErrorMsg { get; set; }
 
         /// <summary>
-        /// 项目ID
+        /// **参数解释**： 项目ID。 **取值范围**： 不涉及。
         /// </summary>
         [JsonProperty("project_id", NullValueHandling = NullValueHandling.Ignore)]
         public string ProjectId { get; set; }
 
         /// <summary>
-        /// **参数解释**：资源ID。
+        /// **参数解释**： 资源ID，资源类型包括负载均衡器、监听器等。负载均衡器ID可从查询负载均衡器接口的响应中获取，监听器ID可从查询监听器接口的响应中获取。 **取值范围**： 不涉及。
         /// </summary>
         [JsonProperty("resource_id", NullValueHandling = NullValueHandling.Ignore)]
         public string ResourceId { get; set; }

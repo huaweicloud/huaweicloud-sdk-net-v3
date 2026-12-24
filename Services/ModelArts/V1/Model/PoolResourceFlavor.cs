@@ -46,6 +46,12 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         [JsonProperty("os", NullValueHandling = NullValueHandling.Ignore)]
         public Os Os { get; set; }
 
+        /// <summary>
+        /// 
+        /// </summary>
+        [JsonProperty("driver", NullValueHandling = NullValueHandling.Ignore)]
+        public NodeDriver Driver { get; set; }
+
 
 
         /// <summary>
@@ -60,6 +66,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  maxCount: ").Append(MaxCount).Append("\n");
             sb.Append("  extendParams: ").Append(ExtendParams).Append("\n");
             sb.Append("  os: ").Append(Os).Append("\n");
+            sb.Append("  driver: ").Append(Driver).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -83,6 +90,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.MaxCount != input.MaxCount || (this.MaxCount != null && !this.MaxCount.Equals(input.MaxCount))) return false;
             if (this.ExtendParams != input.ExtendParams || (this.ExtendParams != null && !this.ExtendParams.Equals(input.ExtendParams))) return false;
             if (this.Os != input.Os || (this.Os != null && !this.Os.Equals(input.Os))) return false;
+            if (this.Driver != input.Driver || (this.Driver != null && !this.Driver.Equals(input.Driver))) return false;
 
             return true;
         }
@@ -100,6 +108,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.MaxCount != null) hashCode = hashCode * 59 + this.MaxCount.GetHashCode();
                 if (this.ExtendParams != null) hashCode = hashCode * 59 + this.ExtendParams.GetHashCode();
                 if (this.Os != null) hashCode = hashCode * 59 + this.Os.GetHashCode();
+                if (this.Driver != null) hashCode = hashCode * 59 + this.Driver.GetHashCode();
                 return hashCode;
             }
         }

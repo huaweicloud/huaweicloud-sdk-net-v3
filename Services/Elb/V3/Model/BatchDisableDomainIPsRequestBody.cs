@@ -17,7 +17,7 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
     {
 
         /// <summary>
-        /// **参数解释**：需要从负载均衡器域名解析中移除的IP列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        /// **参数解释**： 需要从负载均衡器域名解析中移除的IP列表。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
         /// </summary>
         [JsonProperty("ips", NullValueHandling = NullValueHandling.Ignore)]
         public List<DnsIp> Ips { get; set; }

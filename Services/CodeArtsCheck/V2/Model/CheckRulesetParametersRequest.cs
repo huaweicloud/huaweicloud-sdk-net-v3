@@ -17,6 +17,13 @@ namespace HuaweiCloud.SDK.CodeArtsCheck.V2.Model
     {
 
         /// <summary>
+        /// **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+        /// </summary>
+        [SDKProperty("X-Language", IsHeader = true)]
+        [JsonProperty("X-Language", NullValueHandling = NullValueHandling.Ignore)]
+        public string XLanguage { get; set; }
+
+        /// <summary>
         /// 项目ID
         /// </summary>
         [SDKProperty("project_id", IsPath = true)]
@@ -67,6 +74,7 @@ namespace HuaweiCloud.SDK.CodeArtsCheck.V2.Model
         {
             var sb = new StringBuilder();
             sb.Append("class CheckRulesetParametersRequest {\n");
+            sb.Append("  xLanguage: ").Append(XLanguage).Append("\n");
             sb.Append("  projectId: ").Append(ProjectId).Append("\n");
             sb.Append("  taskId: ").Append(TaskId).Append("\n");
             sb.Append("  rulesetId: ").Append(RulesetId).Append("\n");
@@ -91,6 +99,7 @@ namespace HuaweiCloud.SDK.CodeArtsCheck.V2.Model
         public bool Equals(CheckRulesetParametersRequest input)
         {
             if (input == null) return false;
+            if (this.XLanguage != input.XLanguage || (this.XLanguage != null && !this.XLanguage.Equals(input.XLanguage))) return false;
             if (this.ProjectId != input.ProjectId || (this.ProjectId != null && !this.ProjectId.Equals(input.ProjectId))) return false;
             if (this.TaskId != input.TaskId || (this.TaskId != null && !this.TaskId.Equals(input.TaskId))) return false;
             if (this.RulesetId != input.RulesetId || (this.RulesetId != null && !this.RulesetId.Equals(input.RulesetId))) return false;
@@ -109,6 +118,7 @@ namespace HuaweiCloud.SDK.CodeArtsCheck.V2.Model
             unchecked // Overflow is fine, just wrap
             {
                 var hashCode = 41;
+                if (this.XLanguage != null) hashCode = hashCode * 59 + this.XLanguage.GetHashCode();
                 if (this.ProjectId != null) hashCode = hashCode * 59 + this.ProjectId.GetHashCode();
                 if (this.TaskId != null) hashCode = hashCode * 59 + this.TaskId.GetHashCode();
                 if (this.RulesetId != null) hashCode = hashCode * 59 + this.RulesetId.GetHashCode();

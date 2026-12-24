@@ -584,6 +584,115 @@ namespace HuaweiCloud.SDK.Ecs.V2.Model
             }
         }
 
+        /// <summary>
+        /// 费用分期模式。
+        /// </summary>
+        /// <value>费用分期模式。</value>
+        [JsonConverter(typeof(EnumClassConverter<FeeInstallModeEnum>))]
+        public class FeeInstallModeEnum
+        {
+            /// <summary>
+            /// Enum ZERO_PAY for value: zero_pay
+            /// </summary>
+            public static readonly FeeInstallModeEnum ZERO_PAY = new FeeInstallModeEnum("zero_pay");
+
+            private static readonly Dictionary<string, FeeInstallModeEnum> StaticFields =
+            new Dictionary<string, FeeInstallModeEnum>()
+            {
+                { "zero_pay", ZERO_PAY },
+            };
+
+            private string _value;
+
+            public FeeInstallModeEnum()
+            {
+
+            }
+
+            public FeeInstallModeEnum(string value)
+            {
+                _value = value;
+            }
+
+            public static FeeInstallModeEnum FromValue(string value)
+            {
+                if(value == null){
+                    return null;
+                }
+
+                if (StaticFields.ContainsKey(value))
+                {
+                    return StaticFields[value];
+                }
+
+                return null;
+            }
+
+            public string GetValue()
+            {
+                return _value;
+            }
+
+            public override string ToString()
+            {
+                return $"{_value}";
+            }
+
+            public override int GetHashCode()
+            {
+                return this._value.GetHashCode();
+            }
+
+            public override bool Equals(object obj)
+            {
+                if (obj == null)
+                {
+                    return false;
+                }
+
+                if (ReferenceEquals(this, obj))
+                {
+                    return true;
+                }
+
+                if (this.Equals(obj as FeeInstallModeEnum))
+                {
+                    return true;
+                }
+
+                return false;
+            }
+
+            public bool Equals(FeeInstallModeEnum obj)
+            {
+                if ((object)obj == null)
+                {
+                    return false;
+                }
+                return StringComparer.OrdinalIgnoreCase.Equals(this._value, obj.GetValue());
+            }
+
+            public static bool operator ==(FeeInstallModeEnum a, FeeInstallModeEnum b)
+            {
+                if (ReferenceEquals(a, b))
+                {
+                    return true;
+                }
+
+                if ((object)a == null)
+                {
+                    return false;
+                }
+
+                return a.Equals(b);
+            }
+
+            public static bool operator !=(FeeInstallModeEnum a, FeeInstallModeEnum b)
+            {
+                return !(a == b);
+            }
+        }
+
 
         /// <summary>
         /// 计费模式。  功能说明：付费方式  取值范围：  - prePaid-预付费，即包年包月； - postPaid-后付费，即按需付费； - 默认值是postPaid  &gt; 说明： &gt;  &gt; 当chargingMode为prePaid（即创建包年包月付费的云服务器），且使用SSH秘钥方式登录云服务器时，metadata 中的 op_svc_userid 字段为必选字段。
@@ -670,6 +779,11 @@ namespace HuaweiCloud.SDK.Ecs.V2.Model
         [JsonProperty("spot_duration_count", NullValueHandling = NullValueHandling.Ignore)]
         public int? SpotDurationCount { get; set; }
 
+        /// <summary>
+        /// 费用分期模式。
+        /// </summary>
+        [JsonProperty("fee_install_mode", NullValueHandling = NullValueHandling.Ignore)]
+        public FeeInstallModeEnum FeeInstallMode { get; set; }
 
 
         /// <summary>
@@ -694,6 +808,7 @@ namespace HuaweiCloud.SDK.Ecs.V2.Model
             sb.Append("  interruptionPolicy: ").Append(InterruptionPolicy).Append("\n");
             sb.Append("  cbCsbsBackup: ").Append(CbCsbsBackup).Append("\n");
             sb.Append("  spotDurationCount: ").Append(SpotDurationCount).Append("\n");
+            sb.Append("  feeInstallMode: ").Append(FeeInstallMode).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -727,6 +842,7 @@ namespace HuaweiCloud.SDK.Ecs.V2.Model
             if (this.InterruptionPolicy != input.InterruptionPolicy) return false;
             if (this.CbCsbsBackup != input.CbCsbsBackup || (this.CbCsbsBackup != null && !this.CbCsbsBackup.Equals(input.CbCsbsBackup))) return false;
             if (this.SpotDurationCount != input.SpotDurationCount || (this.SpotDurationCount != null && !this.SpotDurationCount.Equals(input.SpotDurationCount))) return false;
+            if (this.FeeInstallMode != input.FeeInstallMode) return false;
 
             return true;
         }
@@ -754,6 +870,7 @@ namespace HuaweiCloud.SDK.Ecs.V2.Model
                 hashCode = hashCode * 59 + this.InterruptionPolicy.GetHashCode();
                 if (this.CbCsbsBackup != null) hashCode = hashCode * 59 + this.CbCsbsBackup.GetHashCode();
                 if (this.SpotDurationCount != null) hashCode = hashCode * 59 + this.SpotDurationCount.GetHashCode();
+                hashCode = hashCode * 59 + this.FeeInstallMode.GetHashCode();
                 return hashCode;
             }
         }

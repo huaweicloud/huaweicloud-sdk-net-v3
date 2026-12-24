@@ -23,6 +23,13 @@ namespace HuaweiCloud.SDK.Vpcep.V1.Model
         [JsonProperty("vpc_endpoint_service_id", NullValueHandling = NullValueHandling.Ignore)]
         public string VpcEndpointServiceId { get; set; }
 
+        /// <summary>
+        /// 
+        /// </summary>
+        [SDKProperty("body", IsBody = true)]
+        [JsonProperty("body", NullValueHandling = NullValueHandling.Ignore)]
+        public UpgradeEndpointServiceRequestBody Body { get; set; }
+
 
 
         /// <summary>
@@ -33,6 +40,7 @@ namespace HuaweiCloud.SDK.Vpcep.V1.Model
             var sb = new StringBuilder();
             sb.Append("class UpgradeEndpointServiceRequest {\n");
             sb.Append("  vpcEndpointServiceId: ").Append(VpcEndpointServiceId).Append("\n");
+            sb.Append("  body: ").Append(Body).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -52,6 +60,7 @@ namespace HuaweiCloud.SDK.Vpcep.V1.Model
         {
             if (input == null) return false;
             if (this.VpcEndpointServiceId != input.VpcEndpointServiceId || (this.VpcEndpointServiceId != null && !this.VpcEndpointServiceId.Equals(input.VpcEndpointServiceId))) return false;
+            if (this.Body != input.Body || (this.Body != null && !this.Body.Equals(input.Body))) return false;
 
             return true;
         }
@@ -65,6 +74,7 @@ namespace HuaweiCloud.SDK.Vpcep.V1.Model
             {
                 var hashCode = 41;
                 if (this.VpcEndpointServiceId != null) hashCode = hashCode * 59 + this.VpcEndpointServiceId.GetHashCode();
+                if (this.Body != null) hashCode = hashCode * 59 + this.Body.GetHashCode();
                 return hashCode;
             }
         }

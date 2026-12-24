@@ -17,79 +17,79 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
     {
 
         /// <summary>
-        /// **参数解释**：健康检查的管理状态。  **取值范围**： - true：表示开启健康检查。 - false表示关闭健康检查。
+        /// **参数解释**： 健康检查的管理状态。  **取值范围**： - true：表示开启健康检查。 - false：表示关闭健康检查。
         /// </summary>
         [JsonProperty("admin_state_up", NullValueHandling = NullValueHandling.Ignore)]
         public bool? AdminStateUp { get; set; }
 
         /// <summary>
-        /// **参数解释**：健康检查间隔。  **取值范围**：1-50，单位：秒。
+        /// **参数解释**： 健康检查间隔。  **取值范围**： 1-50，单位：秒。
         /// </summary>
         [JsonProperty("delay", NullValueHandling = NullValueHandling.Ignore)]
         public int? Delay { get; set; }
 
         /// <summary>
-        /// **参数解释**：发送健康检查请求的域名。  **取值范围**：以数字或字母开头，只能包含数字、字母、’-’、’.’。
+        /// **参数解释**： 发送健康检查请求的域名。  **取值范围**： 以数字或字母开头，只能包含数字、字母、’-’、’.’。
         /// </summary>
         [JsonProperty("domain_name", NullValueHandling = NullValueHandling.Ignore)]
         public string DomainName { get; set; }
 
         /// <summary>
-        /// **参数解释**：期望响应状态码。  **取值范围**： - 单值：单个返回码，例如200。 - 列表：多个特定返回码，例如200，202。 - 区间：一个返回码区间，例如200-204。
+        /// **参数解释**： 期望响应状态码。  **取值范围**： - 单值：单个返回码，例如200。 - 列表：多个特定返回码，例如200，202。 - 区间：一个返回码区间，例如200-204。
         /// </summary>
         [JsonProperty("expected_codes", NullValueHandling = NullValueHandling.Ignore)]
         public string ExpectedCodes { get; set; }
 
         /// <summary>
-        /// **约束限制**：HTTP请求方法。  **取值范围**：GET、HEAD、POST
+        /// **参数解释**： HTTP请求方法。  **取值范围**： - GET：从服务器获取数据。 - HEAD：只获取响应头，不返回响应体。 - POST：向服务器提交数据。
         /// </summary>
         [JsonProperty("http_method", NullValueHandling = NullValueHandling.Ignore)]
         public string HttpMethod { get; set; }
 
         /// <summary>
-        /// **参数解释**：健康检查ID  **取值范围**：不涉及
+        /// **参数解释**： 健康检查ID  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("id", NullValueHandling = NullValueHandling.Ignore)]
         public string Id { get; set; }
 
         /// <summary>
-        /// **参数解释**：健康检查连续成功多少次后，将后端服务器的健康检查状态由OFFLINE判定为ONLINE。  **取值范围**：1-10
+        /// **参数解释**： 健康检查连续成功多少次后，将后端服务器的健康检查状态由OFFLINE判定为ONLINE。  **取值范围**： 1-10
         /// </summary>
         [JsonProperty("max_retries", NullValueHandling = NullValueHandling.Ignore)]
         public int? MaxRetries { get; set; }
 
         /// <summary>
-        /// **参数解释**：健康检查连续失败多少次后，将后端服务器的健康检查状态由ONLINE判定为OFFLINE。  **取值范围**：1-10
+        /// **参数解释**： 健康检查连续失败多少次后，将后端服务器的健康检查状态由ONLINE判定为OFFLINE。  **取值范围**： 1-10
         /// </summary>
         [JsonProperty("max_retries_down", NullValueHandling = NullValueHandling.Ignore)]
         public int? MaxRetriesDown { get; set; }
 
         /// <summary>
-        /// **参数解释**：健康检查端口号。  **取值范围**：1-65535
+        /// **参数解释**： 健康检查端口号。  **取值范围**： 1-65535
         /// </summary>
         [JsonProperty("monitor_port", NullValueHandling = NullValueHandling.Ignore)]
         public int? MonitorPort { get; set; }
 
         /// <summary>
-        /// **参数解释**：健康检查名称。  **取值范围**：不涉及
+        /// **参数解释**： 健康检查名称。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("name", NullValueHandling = NullValueHandling.Ignore)]
         public string Name { get; set; }
 
         /// <summary>
-        /// **参数解释**：一次健康检查请求的超时时间。  **取值范围**：不涉及
+        /// **参数解释**： 一次健康检查请求的超时时间，单位：秒。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("timeout", NullValueHandling = NullValueHandling.Ignore)]
         public int? Timeout { get; set; }
 
         /// <summary>
-        /// **参数解释**：健康检查请求协议。  **取值范围**：TCP、UDP_CONNECT、HTTP、HTTPS。UDP_CONNECT即UDP协议。
+        /// **参数解释**： 健康检查请求协议。  **取值范围**： TCP、UDP_CONNECT、HTTP、HTTPS。UDP_CONNECT即UDP协议。
         /// </summary>
         [JsonProperty("type", NullValueHandling = NullValueHandling.Ignore)]
         public string Type { get; set; }
 
         /// <summary>
-        /// **参数解释**：健康检查请求的请求路径。以\&quot;/\&quot;开头，默认为\&quot;/\&quot;。  **取值范围**：支持使用字母、数字和短划线（-）、正斜线（/）、半角句号（.）、百分号（%）、半角问号（?）、井号（#）和and（&amp;）以及扩展字符集_;~!()*[]@$^:&#39;,+
+        /// **参数解释**： 健康检查请求的请求路径。以\&quot;/\&quot;开头，默认为\&quot;/\&quot;。  **取值范围**： 长度为1~80个字符。支持使用字母、数字和短划线（-）、正斜线（/）、半角句号（.）、百分号（%）、半角问号（?）、井号（#）、和号（&amp;）以及扩展字符集_;~!()*[]@$^:&#39; ,+
         /// </summary>
         [JsonProperty("url_path", NullValueHandling = NullValueHandling.Ignore)]
         public string UrlPath { get; set; }

@@ -17,7 +17,7 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
     {
 
         /// <summary>
-        /// 待删除的后端服务器组id列表。
+        /// **参数解释**：待删除的后端服务器组id列表。
         /// </summary>
         [JsonProperty("pools", NullValueHandling = NullValueHandling.Ignore)]
         public List<string> Pools { get; set; }

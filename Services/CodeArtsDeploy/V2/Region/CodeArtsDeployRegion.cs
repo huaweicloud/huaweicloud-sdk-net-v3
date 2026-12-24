@@ -25,6 +25,14 @@ namespace HuaweiCloud.SDK.CodeArtsDeploy.V2
             "https://codearts-deploy.la-north-2.myhuaweicloud.com");
         public static readonly Region TR_WEST_1 = new Region("tr-west-1",
             "https://codearts-deploy.tr-west-1.myhuaweicloud.com");
+        public static readonly Region LA_SOUTH_2 = new Region("la-south-2",
+            "https://codearts-deploy.la-south-2.myhuaweicloud.com");
+        public static readonly Region AF_NORTH_1 = new Region("af-north-1",
+            "https://codearts-deploy.af-north-1.myhuaweicloud.com");
+        public static readonly Region AF_SOUTH_1 = new Region("af-south-1",
+            "https://codearts-deploy.af-south-1.myhuaweicloud.com");
+        public static readonly Region ME_EAST_1 = new Region("me-east-1",
+            "https://codearts-deploy.me-east-1.myhuaweicloud.com");
         
         private static readonly IRegionProvider Provider = RegionProviderChain.GetDefault("CODEARTSDEPLOY");
 
@@ -39,6 +47,10 @@ namespace HuaweiCloud.SDK.CodeArtsDeploy.V2
                 { "sa-brazil-1", SA_BRAZIL_1 },
                 { "la-north-2", LA_NORTH_2 },
                 { "tr-west-1", TR_WEST_1 },
+                { "la-south-2", LA_SOUTH_2 },
+                { "af-north-1", AF_NORTH_1 },
+                { "af-south-1", AF_SOUTH_1 },
+                { "me-east-1", ME_EAST_1 },
         };
 
         public static Region ValueOf(string regionId)

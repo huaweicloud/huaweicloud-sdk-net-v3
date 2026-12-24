@@ -541,6 +541,12 @@ namespace HuaweiCloud.SDK.Cce.V3.Model
         /// <summary>
         /// 
         /// </summary>
+        [JsonProperty("oidcProvider", NullValueHandling = NullValueHandling.Ignore)]
+        public ClusterSpecOidcProvider OidcProvider { get; set; }
+
+        /// <summary>
+        /// 
+        /// </summary>
         [JsonProperty("encryptionConfig", NullValueHandling = NullValueHandling.Ignore)]
         public EncryptionConfig EncryptionConfig { get; set; }
 
@@ -594,6 +600,7 @@ namespace HuaweiCloud.SDK.Cce.V3.Model
             sb.Append("  deletionProtection: ").Append(DeletionProtection).Append("\n");
             sb.Append("  configurationsOverride: ").Append(ConfigurationsOverride).Append("\n");
             sb.Append("  clusterOps: ").Append(ClusterOps).Append("\n");
+            sb.Append("  oidcProvider: ").Append(OidcProvider).Append("\n");
             sb.Append("  encryptionConfig: ").Append(EncryptionConfig).Append("\n");
             sb.Append("  certificateAuthority: ").Append(CertificateAuthority).Append("\n");
             sb.Append("  secretConfig: ").Append(SecretConfig).Append("\n");
@@ -644,6 +651,7 @@ namespace HuaweiCloud.SDK.Cce.V3.Model
             if (this.DeletionProtection != input.DeletionProtection || (this.DeletionProtection != null && !this.DeletionProtection.Equals(input.DeletionProtection))) return false;
             if (this.ConfigurationsOverride != input.ConfigurationsOverride || (this.ConfigurationsOverride != null && input.ConfigurationsOverride != null && !this.ConfigurationsOverride.SequenceEqual(input.ConfigurationsOverride))) return false;
             if (this.ClusterOps != input.ClusterOps || (this.ClusterOps != null && !this.ClusterOps.Equals(input.ClusterOps))) return false;
+            if (this.OidcProvider != input.OidcProvider || (this.OidcProvider != null && !this.OidcProvider.Equals(input.OidcProvider))) return false;
             if (this.EncryptionConfig != input.EncryptionConfig || (this.EncryptionConfig != null && !this.EncryptionConfig.Equals(input.EncryptionConfig))) return false;
             if (this.CertificateAuthority != input.CertificateAuthority || (this.CertificateAuthority != null && !this.CertificateAuthority.Equals(input.CertificateAuthority))) return false;
             if (this.SecretConfig != input.SecretConfig || (this.SecretConfig != null && !this.SecretConfig.Equals(input.SecretConfig))) return false;
@@ -688,6 +696,7 @@ namespace HuaweiCloud.SDK.Cce.V3.Model
                 if (this.DeletionProtection != null) hashCode = hashCode * 59 + this.DeletionProtection.GetHashCode();
                 if (this.ConfigurationsOverride != null) hashCode = hashCode * 59 + this.ConfigurationsOverride.GetHashCode();
                 if (this.ClusterOps != null) hashCode = hashCode * 59 + this.ClusterOps.GetHashCode();
+                if (this.OidcProvider != null) hashCode = hashCode * 59 + this.OidcProvider.GetHashCode();
                 if (this.EncryptionConfig != null) hashCode = hashCode * 59 + this.EncryptionConfig.GetHashCode();
                 if (this.CertificateAuthority != null) hashCode = hashCode * 59 + this.CertificateAuthority.GetHashCode();
                 if (this.SecretConfig != null) hashCode = hashCode * 59 + this.SecretConfig.GetHashCode();

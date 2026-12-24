@@ -17,31 +17,31 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
     {
 
         /// <summary>
-        /// **取值范围**：后端服务器组id。  **取值范围**：不涉及
+        /// **参数解释**： 后端服务器组ID。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("id", NullValueHandling = NullValueHandling.Ignore)]
         public string Id { get; set; }
 
         /// <summary>
-        /// **取值范围**：后端服务器组名称。  **取值范围**：不涉及
+        /// **参数解释**： 后端服务器组名称。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("name", NullValueHandling = NullValueHandling.Ignore)]
         public string Name { get; set; }
 
         /// <summary>
-        /// **取值范围**：后端服务器组协议。  **取值范围**：不涉及
+        /// **参数解释**： 后端服务器组协议。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("protocol", NullValueHandling = NullValueHandling.Ignore)]
         public string Protocol { get; set; }
 
         /// <summary>
-        /// **取值范围**：后端服务器组类型。  **取值范围**：不涉及
+        /// **参数解释**： 后端服务器组类型。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("type", NullValueHandling = NullValueHandling.Ignore)]
         public string Type { get; set; }
 
         /// <summary>
-        /// **取值范围**：后端服务器组负载均衡算法。  **取值范围**：不涉及
+        /// **参数解释**： 后端服务器组负载均衡算法。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("lb_algorithm", NullValueHandling = NullValueHandling.Ignore)]
         public string LbAlgorithm { get; set; }

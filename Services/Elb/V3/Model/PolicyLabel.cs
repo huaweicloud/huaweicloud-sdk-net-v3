@@ -17,31 +17,31 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
     {
 
         /// <summary>
-        /// **参数解释**：转发策略id。  **取值范围**：不涉及
+        /// **参数解释**： 转发策略ID。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("id", NullValueHandling = NullValueHandling.Ignore)]
         public string Id { get; set; }
 
         /// <summary>
-        /// **参数解释**：转发策略名称。  **取值范围**：不涉及
+        /// **参数解释**： 转发策略名称。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("name", NullValueHandling = NullValueHandling.Ignore)]
         public string Name { get; set; }
 
         /// <summary>
-        /// **参数解释**：转发策略优先级。  **取值范围**：不涉及
+        /// **参数解释**： 转发策略优先级。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("priority", NullValueHandling = NullValueHandling.Ignore)]
         public int? Priority { get; set; }
 
         /// <summary>
-        /// **参数解释**：转发策略action。  **取值范围**：不涉及
+        /// **参数解释**： 转发策略动作，如转发至后端服务器组、重定向至监听器、重定向至URL、重定向至域名、写固定响应报文等。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("action", NullValueHandling = NullValueHandling.Ignore)]
         public string Action { get; set; }
 
         /// <summary>
-        /// **参数解释**：转发策略是否启用。  **取值范围**：不涉及
+        /// **参数解释**： 转发策略是否启用。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("admin_state_up", NullValueHandling = NullValueHandling.Ignore)]
         public bool? AdminStateUp { get; set; }

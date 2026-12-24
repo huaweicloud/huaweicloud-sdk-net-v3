@@ -17,19 +17,19 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
     {
 
         /// <summary>
-        /// **参数解释**：转发策略qps限速。  **取值范围**：0-100000，单位：个/秒。0表示不限速。
+        /// **参数解释**： 转发策略qps限速。  **取值范围**： 0-100000，单位：个/秒。0表示不限速。
         /// </summary>
         [JsonProperty("qps", NullValueHandling = NullValueHandling.Ignore)]
         public int? Qps { get; set; }
 
         /// <summary>
-        /// **参数解释**：对转发策略单源(单个客户端IP)进行限速。  **取值范围**：0-100000，单位：个/秒。0表示不限速。
+        /// **参数解释**： 对转发策略单源(单个客户端IP)进行限速。  **取值范围**： 0-100000，单位：个/秒。0表示不限速。
         /// </summary>
         [JsonProperty("per_source_ip_qps", NullValueHandling = NullValueHandling.Ignore)]
         public int? PerSourceIpQps { get; set; }
 
         /// <summary>
-        /// **参数解释**：设置当单源qps超限时，允许的局部突增请求数量。超出该限制的请求将返回503。  **取值范围**：0-100000，单位：个/秒。
+        /// **参数解释**： 设置当单源qps超限时，允许的局部突增请求数量。超出该限制的请求将返回503。  **取值范围**： 0-100000，单位：个。
         /// </summary>
         [JsonProperty("burst", NullValueHandling = NullValueHandling.Ignore)]
         public int? Burst { get; set; }

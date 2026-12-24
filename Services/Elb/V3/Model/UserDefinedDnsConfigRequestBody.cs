@@ -17,43 +17,43 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
     {
 
         /// <summary>
-        /// **参数解释**：是否启用公网域名解析。  **约束限制**：不涉及  **取值范围**： - true：开启公网域名解析。 - false：关闭公网域名解析。  **默认取值**：false
+        /// **参数解释**： 是否启用公网域名解析。  **约束限制**： 不涉及  **取值范围**： - true：开启公网域名解析。 - false：关闭公网域名解析。  **默认取值**： false
         /// </summary>
         [JsonProperty("public_domain_name_enable", NullValueHandling = NullValueHandling.Ignore)]
         public bool? PublicDomainNameEnable { get; set; }
 
         /// <summary>
-        /// **参数解释**：公网域名解析所使用的根域名。  **约束限制**： - 公网域名解析只能选择公网类型的根域名。 - 若启用公网域名解析（public_domain_name_enable&#x3D;true），则公网根域名不能为空，且必须在云解析服务已注册。  **取值范围**：不涉及  **默认取值**：不涉及
+        /// **参数解释**： 公网域名解析所使用的根域名。  **约束限制**： - 公网域名解析只能选择公网类型的根域名。 - 若启用公网域名解析（public_domain_name_enable&#x3D;true），则公网根域名不能为空，且必须在云解析服务已注册。  **取值范围**： 不涉及  **默认取值**： 不涉及
         /// </summary>
         [JsonProperty("public_dns_zone_name", NullValueHandling = NullValueHandling.Ignore)]
         public string PublicDnsZoneName { get; set; }
 
         /// <summary>
-        /// **参数解释**：公网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**：不涉及  **取值范围**：1-2147483647  **默认取值**：300
+        /// **参数解释**： 公网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**： 不涉及  **取值范围**： 1-2147483647  **默认取值**： 300
         /// </summary>
         [JsonProperty("public_dns_record_set_ttl", NullValueHandling = NullValueHandling.Ignore)]
         public int? PublicDnsRecordSetTtl { get; set; }
 
         /// <summary>
-        /// **参数解释**：是否启用私网域名解析。  **约束限制**：不涉及  **取值范围**： true：开启私网域名 false：关闭私网域名  **默认取值**：false
+        /// **参数解释**： 是否启用私网域名解析。  **约束限制**： 不涉及  **取值范围**： true：开启私网域名 false：关闭私网域名  **默认取值**： false
         /// </summary>
         [JsonProperty("private_domain_name_enable", NullValueHandling = NullValueHandling.Ignore)]
         public bool? PrivateDomainNameEnable { get; set; }
 
         /// <summary>
-        /// **参数解释**：私网域名解析所使用的根域名。  **约束限制**： - 私网域名解析可以选择私网类型的根域名，也可以选择公网类型的根域名。需要在private_dns_zone_type字段中明确指定。 - 若启用私网域名解析（private_domain_name_enable&#x3D;true），则私网根域名不能为空，且必须在云解析服务已注册。  **取值范围**：不涉及  **默认取值**：不涉及
+        /// **参数解释**： 私网域名解析所使用的根域名。  **约束限制**： - 私网域名解析可以选择私网类型的根域名，也可以选择公网类型的根域名。需要在private_dns_zone_type字段中明确指定。 - 若启用私网域名解析（private_domain_name_enable&#x3D;true），则私网根域名不能为空，且必须在云解析服务已注册。  **取值范围**： 不涉及  **默认取值**： 不涉及
         /// </summary>
         [JsonProperty("private_dns_zone_name", NullValueHandling = NullValueHandling.Ignore)]
         public string PrivateDnsZoneName { get; set; }
 
         /// <summary>
-        /// **参数解释**：私网域名解析所使用的根域名的类型。  **约束限制**：不涉及  **取值范围**： - private: 私网根域名。 - public: 公网根域名。  **默认取值**：private
+        /// **参数解释**： 私网域名解析所使用的根域名的类型。  **约束限制**： 不涉及  **取值范围**： - private: 私网根域名。 - public: 公网根域名。  **默认取值**： private
         /// </summary>
         [JsonProperty("private_dns_zone_type", NullValueHandling = NullValueHandling.Ignore)]
         public string PrivateDnsZoneType { get; set; }
 
         /// <summary>
-        /// **参数解释**：私网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**：不涉及  **取值范围**：1-2147483647  **默认取值**：300
+        /// **参数解释**： 私网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**： 不涉及  **取值范围**： 1-2147483647  **默认取值**： 300
         /// </summary>
         [JsonProperty("private_dns_record_set_ttl", NullValueHandling = NullValueHandling.Ignore)]
         public int? PrivateDnsRecordSetTtl { get; set; }

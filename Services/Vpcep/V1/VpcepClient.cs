@@ -760,7 +760,7 @@ namespace HuaweiCloud.SDK.Vpcep.V1
             var urlParam = new Dictionary<string, string>();
             if (StringUtils.TryConvertToNonEmptyString(upgradeEndpointServiceRequest.VpcEndpointServiceId, out var valueOfVpcEndpointServiceId)) urlParam.Add("vpc_endpoint_service_id", valueOfVpcEndpointServiceId);
             var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/vpc-endpoint-services/{vpc_endpoint_service_id}/upgrade", urlParam);
-            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", upgradeEndpointServiceRequest);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json;charset=UTF-8", upgradeEndpointServiceRequest);
             var response = DoHttpRequestSync("POST", request);
             return JsonUtils.DeSerializeNull<UpgradeEndpointServiceResponse>(response);
         }
@@ -770,7 +770,7 @@ namespace HuaweiCloud.SDK.Vpcep.V1
             var urlParam = new Dictionary<string, string>();
             if (StringUtils.TryConvertToNonEmptyString(upgradeEndpointServiceRequest.VpcEndpointServiceId, out var valueOfVpcEndpointServiceId)) urlParam.Add("vpc_endpoint_service_id", valueOfVpcEndpointServiceId);
             var urlPath = HttpUtils.AddUrlPath("/v2/{project_id}/vpc-endpoint-services/{vpc_endpoint_service_id}/upgrade", urlParam);
-            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", upgradeEndpointServiceRequest);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json;charset=UTF-8", upgradeEndpointServiceRequest);
             return new SyncInvoker<UpgradeEndpointServiceResponse>(this, "POST", request, JsonUtils.DeSerializeNull<UpgradeEndpointServiceResponse>);
         }
         

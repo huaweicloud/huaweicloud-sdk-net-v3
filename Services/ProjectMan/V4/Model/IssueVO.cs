@@ -356,7 +356,7 @@ namespace HuaweiCloud.SDK.ProjectMan.V4.Model
         /// **参数解释：**  子工作项列表。 **取值范围：**  不涉及。
         /// </summary>
         [JsonProperty("child_issues", NullValueHandling = NullValueHandling.Ignore)]
-        public Dictionary<string, IssueVO> ChildIssues { get; set; }
+        public List<IssueVO> ChildIssues { get; set; }
 
         /// <summary>
         /// **参数解释：**  激活次数。Bug激活时自动赋值。 **取值范围：**  不涉及。

@@ -17,7 +17,7 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
     {
 
         /// <summary>
-        /// **参数解释**：待删除的监听器id列表。 **约束限制**：一次最多删除10个监听器。 **取值范围**：不涉及 **默认取值**：不涉及
+        /// **参数解释**： 待删除的监听器ID列表。 **约束限制**： 一次最多删除10个监听器。 **取值范围**： 不涉及 **默认取值**： 不涉及
         /// </summary>
         [JsonProperty("listener_ids", NullValueHandling = NullValueHandling.Ignore)]
         public List<string> ListenerIds { get; set; }

@@ -17,6 +17,13 @@ namespace HuaweiCloud.SDK.CodeArtsCheck.V2.Model
     {
 
         /// <summary>
+        /// **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+        /// </summary>
+        [SDKProperty("X-Language", IsHeader = true)]
+        [JsonProperty("X-Language", NullValueHandling = NullValueHandling.Ignore)]
+        public string XLanguage { get; set; }
+
+        /// <summary>
         /// 规则对应的语言
         /// </summary>
         [SDKProperty("rule_languages", IsQuery = true)]
@@ -53,6 +60,7 @@ namespace HuaweiCloud.SDK.CodeArtsCheck.V2.Model
         {
             var sb = new StringBuilder();
             sb.Append("class ListRulesRequest {\n");
+            sb.Append("  xLanguage: ").Append(XLanguage).Append("\n");
             sb.Append("  ruleLanguages: ").Append(RuleLanguages).Append("\n");
             sb.Append("  ruleSeverity: ").Append(RuleSeverity).Append("\n");
             sb.Append("  offset: ").Append(Offset).Append("\n");
@@ -75,6 +83,7 @@ namespace HuaweiCloud.SDK.CodeArtsCheck.V2.Model
         public bool Equals(ListRulesRequest input)
         {
             if (input == null) return false;
+            if (this.XLanguage != input.XLanguage || (this.XLanguage != null && !this.XLanguage.Equals(input.XLanguage))) return false;
             if (this.RuleLanguages != input.RuleLanguages || (this.RuleLanguages != null && !this.RuleLanguages.Equals(input.RuleLanguages))) return false;
             if (this.RuleSeverity != input.RuleSeverity || (this.RuleSeverity != null && !this.RuleSeverity.Equals(input.RuleSeverity))) return false;
             if (this.Offset != input.Offset || (this.Offset != null && !this.Offset.Equals(input.Offset))) return false;
@@ -91,6 +100,7 @@ namespace HuaweiCloud.SDK.CodeArtsCheck.V2.Model
             unchecked // Overflow is fine, just wrap
             {
                 var hashCode = 41;
+                if (this.XLanguage != null) hashCode = hashCode * 59 + this.XLanguage.GetHashCode();
                 if (this.RuleLanguages != null) hashCode = hashCode * 59 + this.RuleLanguages.GetHashCode();
                 if (this.RuleSeverity != null) hashCode = hashCode * 59 + this.RuleSeverity.GetHashCode();
                 if (this.Offset != null) hashCode = hashCode * 59 + this.Offset.GetHashCode();

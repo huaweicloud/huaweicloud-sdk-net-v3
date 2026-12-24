@@ -166,6 +166,12 @@ namespace HuaweiCloud.SDK.Cce.V3.Model
         [JsonProperty("alpha.cce/NodeImageID", NullValueHandling = NullValueHandling.Ignore)]
         public string AlphaCceNodeImageID { get; set; }
 
+        /// <summary>
+        /// **参数解释**： 是否开启云监控（CES）。开启后，节点安装完成时将自动安装 CES Agent，用户可在 CES 控制台查看主机监控指标和告警。  **约束限制**： - 该配置仅在镜像已内置 UniAgent 时生效。部分公共镜像已内置，[例如 Huawei Cloud EulerOS 2.0、Ubuntu 22.04 等，](tag:hws,hws_hk)私有镜像需用户自行内置。 - 更新节点池时，该配置仅对新扩容的节点生效；存量节点需通过重置或滚动升级方式生效。  **取值范围**： - true：开启 CES 监控 - false：关闭 CES 监控  **默认取值**： false
+        /// </summary>
+        [JsonProperty("enabledCESMonitoring", NullValueHandling = NullValueHandling.Ignore)]
+        public bool? EnabledCESMonitoring { get; set; }
+
 
 
         /// <summary>
@@ -181,6 +187,7 @@ namespace HuaweiCloud.SDK.Cce.V3.Model
             sb.Append("  spotPrice: ").Append(SpotPrice).Append("\n");
             sb.Append("  securityReinforcementType: ").Append(SecurityReinforcementType).Append("\n");
             sb.Append("  alphaCceNodeImageID: ").Append(AlphaCceNodeImageID).Append("\n");
+            sb.Append("  enabledCESMonitoring: ").Append(EnabledCESMonitoring).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -205,6 +212,7 @@ namespace HuaweiCloud.SDK.Cce.V3.Model
             if (this.SpotPrice != input.SpotPrice || (this.SpotPrice != null && !this.SpotPrice.Equals(input.SpotPrice))) return false;
             if (this.SecurityReinforcementType != input.SecurityReinforcementType) return false;
             if (this.AlphaCceNodeImageID != input.AlphaCceNodeImageID || (this.AlphaCceNodeImageID != null && !this.AlphaCceNodeImageID.Equals(input.AlphaCceNodeImageID))) return false;
+            if (this.EnabledCESMonitoring != input.EnabledCESMonitoring || (this.EnabledCESMonitoring != null && !this.EnabledCESMonitoring.Equals(input.EnabledCESMonitoring))) return false;
 
             return true;
         }
@@ -223,6 +231,7 @@ namespace HuaweiCloud.SDK.Cce.V3.Model
                 if (this.SpotPrice != null) hashCode = hashCode * 59 + this.SpotPrice.GetHashCode();
                 hashCode = hashCode * 59 + this.SecurityReinforcementType.GetHashCode();
                 if (this.AlphaCceNodeImageID != null) hashCode = hashCode * 59 + this.AlphaCceNodeImageID.GetHashCode();
+                if (this.EnabledCESMonitoring != null) hashCode = hashCode * 59 + this.EnabledCESMonitoring.GetHashCode();
                 return hashCode;
             }
         }

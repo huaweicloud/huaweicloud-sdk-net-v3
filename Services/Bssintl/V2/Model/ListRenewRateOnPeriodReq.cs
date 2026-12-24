@@ -29,7 +29,7 @@ namespace HuaweiCloud.SDK.Bssintl.V2.Model
         public int? PeriodType { get; set; }
 
         /// <summary>
-        /// 周期数目。如果是月，目前支持1-11 如果是年，目前支持1-3
+        /// 周期数目。如果是月，目前支持1-11 如果是年，目前支持1-5
         /// </summary>
         [JsonProperty("period_num", NullValueHandling = NullValueHandling.Ignore)]
         public int? PeriodNum { get; set; }

@@ -17,37 +17,37 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
     {
 
         /// <summary>
-        /// **参数解释**：边起点id。  **取值范围**：不涉及
+        /// **参数解释**： 边起点ID。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("source", NullValueHandling = NullValueHandling.Ignore)]
         public string Source { get; set; }
 
         /// <summary>
-        /// **参数解释**：边终点id。  **取值范围**：不涉及
+        /// **参数解释**： 边终点ID。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("target", NullValueHandling = NullValueHandling.Ignore)]
         public string Target { get; set; }
 
         /// <summary>
-        /// **参数解释**：边起点类型。  **取值范围**：不涉及
+        /// **参数解释**： 边起点类型。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("source_type", NullValueHandling = NullValueHandling.Ignore)]
         public string SourceType { get; set; }
 
         /// <summary>
-        /// **参数解释**：边终点类型。  **取值范围**：不涉及
+        /// **参数解释**： 边终点类型。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("target_type", NullValueHandling = NullValueHandling.Ignore)]
         public string TargetType { get; set; }
 
         /// <summary>
-        /// **参数解释**：边label信息。  **取值范围**：不涉及
+        /// **参数解释**： 边标签信息。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("label", NullValueHandling = NullValueHandling.Ignore)]
         public string Label { get; set; }
 
         /// <summary>
-        /// **参数解释**：label id。  **取值范围**：不涉及
+        /// **参数解释**： 标签ID。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("label_id", NullValueHandling = NullValueHandling.Ignore)]
         public string LabelId { get; set; }

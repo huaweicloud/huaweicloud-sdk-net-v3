@@ -487,6 +487,31 @@ namespace HuaweiCloud.SDK.Ecs.V2
         }
         
         /// <summary>
+        /// 取消计划事件操作
+        ///
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<CancelScheduledEventResponse> CancelScheduledEventAsync(CancelScheduledEventRequest cancelScheduledEventRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(cancelScheduledEventRequest.Id, out var valueOfId)) urlParam.Add("id", valueOfId);
+            var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/instance-scheduled-events/{id}/actions/cancel", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", cancelScheduledEventRequest);
+            var response = await DoHttpRequestAsync("POST", request);
+            return JsonUtils.DeSerializeNull<CancelScheduledEventResponse>(response);
+        }
+
+        public AsyncInvoker<CancelScheduledEventResponse> CancelScheduledEventAsyncInvoker(CancelScheduledEventRequest cancelScheduledEventRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(cancelScheduledEventRequest.Id, out var valueOfId)) urlParam.Add("id", valueOfId);
+            var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/instance-scheduled-events/{id}/actions/cancel", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", cancelScheduledEventRequest);
+            return new AsyncInvoker<CancelScheduledEventResponse>(this, "POST", request, JsonUtils.DeSerializeNull<CancelScheduledEventResponse>);
+        }
+        
+        /// <summary>
         /// 更换云服务器计费模式
         ///
         /// 更换云服务器的计费模式
@@ -645,6 +670,30 @@ namespace HuaweiCloud.SDK.Ecs.V2
         }
         
         /// <summary>
+        /// 创建模板版本
+        ///
+        /// 创建启动模板版本。将在指定的一个模板下创建一个全新的版本，版本号自动递增。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<CreateLaunchTemplateVersionResponse> CreateLaunchTemplateVersionAsync(CreateLaunchTemplateVersionRequest createLaunchTemplateVersionRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/launch-template-versions", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json;charset=UTF-8", createLaunchTemplateVersionRequest);
+            var response = await DoHttpRequestAsync("POST", request);
+            return JsonUtils.DeSerialize<CreateLaunchTemplateVersionResponse>(response);
+        }
+
+        public AsyncInvoker<CreateLaunchTemplateVersionResponse> CreateLaunchTemplateVersionAsyncInvoker(CreateLaunchTemplateVersionRequest createLaunchTemplateVersionRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/launch-template-versions", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json;charset=UTF-8", createLaunchTemplateVersionRequest);
+            return new AsyncInvoker<CreateLaunchTemplateVersionResponse>(this, "POST", request, JsonUtils.DeSerialize<CreateLaunchTemplateVersionResponse>);
+        }
+        
+        /// <summary>
         /// 创建云服务器(按需)
         ///
         /// 创建一台或多台[按需付费](https://support.huaweicloud.com/productdesc-ecs/ecs_01_0065.html)方式的云服务器。
@@ -679,6 +728,32 @@ namespace HuaweiCloud.SDK.Ecs.V2
             var urlPath = HttpUtils.AddUrlPath("/v1/{project_id}/cloudservers", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json;charset=UTF-8", createPostPaidServersRequest);
             return new AsyncInvoker<CreatePostPaidServersResponse>(this, "POST", request, JsonUtils.DeSerialize<CreatePostPaidServersResponse>);
+        }
+        
+        /// <summary>
+        /// 创建计划事件
+        ///
+        /// 创建计划事件
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<CreateScheduledEventResponse> CreateScheduledEventAsync(CreateScheduledEventRequest createScheduledEventRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(createScheduledEventRequest.InstanceId, out var valueOfInstanceId)) urlParam.Add("instance_id", valueOfInstanceId);
+            var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/instances/{instance_id}/scheduled-events", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json;charset=UTF-8", createScheduledEventRequest);
+            var response = await DoHttpRequestAsync("POST", request);
+            return JsonUtils.DeSerializeNull<CreateScheduledEventResponse>(response);
+        }
+
+        public AsyncInvoker<CreateScheduledEventResponse> CreateScheduledEventAsyncInvoker(CreateScheduledEventRequest createScheduledEventRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(createScheduledEventRequest.InstanceId, out var valueOfInstanceId)) urlParam.Add("instance_id", valueOfInstanceId);
+            var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/instances/{instance_id}/scheduled-events", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json;charset=UTF-8", createScheduledEventRequest);
+            return new AsyncInvoker<CreateScheduledEventResponse>(this, "POST", request, JsonUtils.DeSerializeNull<CreateScheduledEventResponse>);
         }
         
         /// <summary>
@@ -751,6 +826,32 @@ namespace HuaweiCloud.SDK.Ecs.V2
             var urlPath = HttpUtils.AddUrlPath("/v1.1/{project_id}/cloudservers", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json;charset=UTF-8", createServersRequest);
             return new AsyncInvoker<CreateServersResponse>(this, "POST", request, JsonUtils.DeSerialize<CreateServersResponse>);
+        }
+        
+        /// <summary>
+        /// 删除模板版本
+        ///
+        /// 删除一个指定的启动模板下的一个指定版本。不能删除默认版本
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<DeleteLaunchTemplateVersionsResponse> DeleteLaunchTemplateVersionsAsync(DeleteLaunchTemplateVersionsRequest deleteLaunchTemplateVersionsRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(deleteLaunchTemplateVersionsRequest.TemplateVersionId, out var valueOfTemplateVersionId)) urlParam.Add("template_version_id", valueOfTemplateVersionId);
+            var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/launch-template-versions/{template_version_id}", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", deleteLaunchTemplateVersionsRequest);
+            var response = await DoHttpRequestAsync("DELETE", request);
+            return JsonUtils.DeSerializeNull<DeleteLaunchTemplateVersionsResponse>(response);
+        }
+
+        public AsyncInvoker<DeleteLaunchTemplateVersionsResponse> DeleteLaunchTemplateVersionsAsyncInvoker(DeleteLaunchTemplateVersionsRequest deleteLaunchTemplateVersionsRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(deleteLaunchTemplateVersionsRequest.TemplateVersionId, out var valueOfTemplateVersionId)) urlParam.Add("template_version_id", valueOfTemplateVersionId);
+            var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/launch-template-versions/{template_version_id}", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", deleteLaunchTemplateVersionsRequest);
+            return new AsyncInvoker<DeleteLaunchTemplateVersionsResponse>(this, "DELETE", request, JsonUtils.DeSerializeNull<DeleteLaunchTemplateVersionsResponse>);
         }
         
         /// <summary>
@@ -2514,6 +2615,32 @@ namespace HuaweiCloud.SDK.Ecs.V2
             var urlPath = HttpUtils.AddUrlPath("/v1/{project_id}/cloudservers/{server_id}/tags", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", showServerTagsRequest);
             return new AsyncInvoker<ShowServerTagsResponse>(this, "GET", request, JsonUtils.DeSerialize<ShowServerTagsResponse>);
+        }
+        
+        /// <summary>
+        /// 修改模板默认版本
+        ///
+        /// 修改启动模板默认版本。通过该接口，可以将指定模板下的某个版本指定为默认版本。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<UpdateLaunchTemplateDefaultVersionResponse> UpdateLaunchTemplateDefaultVersionAsync(UpdateLaunchTemplateDefaultVersionRequest updateLaunchTemplateDefaultVersionRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(updateLaunchTemplateDefaultVersionRequest.LaunchTemplateId, out var valueOfLaunchTemplateId)) urlParam.Add("launch_template_id", valueOfLaunchTemplateId);
+            var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/launch-templates/{launch_template_id}", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json;charset=UTF-8", updateLaunchTemplateDefaultVersionRequest);
+            var response = await DoHttpRequestAsync("PUT", request);
+            return JsonUtils.DeSerializeNull<UpdateLaunchTemplateDefaultVersionResponse>(response);
+        }
+
+        public AsyncInvoker<UpdateLaunchTemplateDefaultVersionResponse> UpdateLaunchTemplateDefaultVersionAsyncInvoker(UpdateLaunchTemplateDefaultVersionRequest updateLaunchTemplateDefaultVersionRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(updateLaunchTemplateDefaultVersionRequest.LaunchTemplateId, out var valueOfLaunchTemplateId)) urlParam.Add("launch_template_id", valueOfLaunchTemplateId);
+            var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/launch-templates/{launch_template_id}", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json;charset=UTF-8", updateLaunchTemplateDefaultVersionRequest);
+            return new AsyncInvoker<UpdateLaunchTemplateDefaultVersionResponse>(this, "PUT", request, JsonUtils.DeSerializeNull<UpdateLaunchTemplateDefaultVersionResponse>);
         }
         
         /// <summary>

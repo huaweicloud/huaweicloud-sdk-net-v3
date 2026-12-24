@@ -160,6 +160,12 @@ namespace HuaweiCloud.SDK.Rds.V3.Model
         [JsonProperty("step_percent", NullValueHandling = NullValueHandling.Ignore)]
         public int? StepPercent { get; set; }
 
+        /// <summary>
+        /// 备机磁盘使用率达到trigger_threshold字段配置的阈值时，是否触发实例扩容，仅RDS for MySQL的主备实例支持。
+        /// </summary>
+        [JsonProperty("consider_standby_disk", NullValueHandling = NullValueHandling.Ignore)]
+        public bool? ConsiderStandbyDisk { get; set; }
+
 
 
         /// <summary>
@@ -173,6 +179,7 @@ namespace HuaweiCloud.SDK.Rds.V3.Model
             sb.Append("  limitSize: ").Append(LimitSize).Append("\n");
             sb.Append("  triggerThreshold: ").Append(TriggerThreshold).Append("\n");
             sb.Append("  stepPercent: ").Append(StepPercent).Append("\n");
+            sb.Append("  considerStandbyDisk: ").Append(ConsiderStandbyDisk).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -195,6 +202,7 @@ namespace HuaweiCloud.SDK.Rds.V3.Model
             if (this.LimitSize != input.LimitSize || (this.LimitSize != null && !this.LimitSize.Equals(input.LimitSize))) return false;
             if (this.TriggerThreshold != input.TriggerThreshold) return false;
             if (this.StepPercent != input.StepPercent || (this.StepPercent != null && !this.StepPercent.Equals(input.StepPercent))) return false;
+            if (this.ConsiderStandbyDisk != input.ConsiderStandbyDisk || (this.ConsiderStandbyDisk != null && !this.ConsiderStandbyDisk.Equals(input.ConsiderStandbyDisk))) return false;
 
             return true;
         }
@@ -211,6 +219,7 @@ namespace HuaweiCloud.SDK.Rds.V3.Model
                 if (this.LimitSize != null) hashCode = hashCode * 59 + this.LimitSize.GetHashCode();
                 hashCode = hashCode * 59 + this.TriggerThreshold.GetHashCode();
                 if (this.StepPercent != null) hashCode = hashCode * 59 + this.StepPercent.GetHashCode();
+                if (this.ConsiderStandbyDisk != null) hashCode = hashCode * 59 + this.ConsiderStandbyDisk.GetHashCode();
                 return hashCode;
             }
         }

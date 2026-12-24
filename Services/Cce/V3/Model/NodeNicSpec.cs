@@ -23,7 +23,7 @@ namespace HuaweiCloud.SDK.Cce.V3.Model
         public NicSpec PrimaryNic { get; set; }
 
         /// <summary>
-        /// 扩展网卡 &gt;创建节点池添加节点时不支持该参数。
+        /// 扩展网卡 &gt;创建节点池添加节点时不支持该参数。 &gt;若已配置spec.provisionOptions参数，则该参数不允许配置。
         /// </summary>
         [JsonProperty("extNics", NullValueHandling = NullValueHandling.Ignore)]
         public List<NicSpec> ExtNics { get; set; }

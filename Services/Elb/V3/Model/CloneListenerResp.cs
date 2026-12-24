@@ -17,25 +17,25 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
     {
 
         /// <summary>
-        /// **参数解释**：新监听器ID。 **取值范围**：标准的UUID格式，长度为36个字符。
+        /// **参数解释**： 新监听器ID。 **取值范围**： 标准的UUID格式，长度为36个字符。
         /// </summary>
         [JsonProperty("id", NullValueHandling = NullValueHandling.Ignore)]
         public string Id { get; set; }
 
         /// <summary>
-        /// **参数解释**：目的负载均衡器ID。 **取值范围**：标准的UUID格式，长度为36个字符。
+        /// **参数解释**： 目的负载均衡器ID。 **取值范围**： 标准的UUID格式，长度为36个字符。
         /// </summary>
         [JsonProperty("loadbalancer_id", NullValueHandling = NullValueHandling.Ignore)]
         public string LoadbalancerId { get; set; }
 
         /// <summary>
-        /// **参数解释**：新监听器监听端口。 **取值范围**：1-65535
+        /// **参数解释**： 新监听器监听端口。 **取值范围**： 1-65535
         /// </summary>
         [JsonProperty("protocol_port", NullValueHandling = NullValueHandling.Ignore)]
         public int? ProtocolPort { get; set; }
 
         /// <summary>
-        /// **参数解释**：端口监听范围（闭区间)。
+        /// **参数解释**：端口监听范围（闭区间）。
         /// </summary>
         [JsonProperty("port_ranges", NullValueHandling = NullValueHandling.Ignore)]
         public List<ResPortRange> PortRanges { get; set; }

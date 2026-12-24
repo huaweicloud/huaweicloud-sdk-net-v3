@@ -17,7 +17,7 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
     {
 
         /// <summary>
-        /// **参数解释**：待更新的IP地址组的ID。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        /// **参数解释**： 待更新的IP地址组的ID。获取方式请参见[查询IP地址组列表](ListIpGroups.xml)。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
         /// </summary>
         [SDKProperty("ipgroup_id", IsPath = true)]
         [JsonProperty("ipgroup_id", NullValueHandling = NullValueHandling.Ignore)]

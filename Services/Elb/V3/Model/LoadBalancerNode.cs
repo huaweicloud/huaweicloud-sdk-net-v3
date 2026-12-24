@@ -17,49 +17,49 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
     {
 
         /// <summary>
-        /// **参数解释**：负载均衡器id。  **取值范围**：不涉及
+        /// **参数解释**： 负载均衡器ID。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("id", NullValueHandling = NullValueHandling.Ignore)]
         public string Id { get; set; }
 
         /// <summary>
-        /// **参数解释**：负载均衡器名称。  **取值范围**：不涉及
+        /// **参数解释**： 负载均衡器名称。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("name", NullValueHandling = NullValueHandling.Ignore)]
         public string Name { get; set; }
 
         /// <summary>
-        /// **参数解释**：是否独享型LB。  **取值范围**： - false：共享型。 - true：独享型。
+        /// **参数解释**： 是否独享型LB。  **取值范围**： - false：共享型。 - true：独享型。
         /// </summary>
         [JsonProperty("guaranteed", NullValueHandling = NullValueHandling.Ignore)]
         public bool? Guaranteed { get; set; }
 
         /// <summary>
-        /// **参数解释**：网络型规格ID。  **取值范围**：不涉及
+        /// **参数解释**： 网络型规格ID。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("l4_flavor_id", NullValueHandling = NullValueHandling.Ignore)]
         public string L4FlavorId { get; set; }
 
         /// <summary>
-        /// **参数解释**：应用型规格ID。  **取值范围**：不涉及
+        /// **参数解释**： 应用型规格ID。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("l7_flavor_id", NullValueHandling = NullValueHandling.Ignore)]
         public string L7FlavorId { get; set; }
 
         /// <summary>
-        /// **参数解释**：ipv4地址。  **取值范围**：不涉及
+        /// **参数解释**： IPv4地址。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("vip_address", NullValueHandling = NullValueHandling.Ignore)]
         public string VipAddress { get; set; }
 
         /// <summary>
-        /// **参数解释**：ipv6地址。  **取值范围**：不涉及
+        /// **参数解释**： IPv6地址。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("ipv6_vip_address", NullValueHandling = NullValueHandling.Ignore)]
         public string Ipv6VipAddress { get; set; }
 
         /// <summary>
-        /// **参数解释**：负载均衡器所在的可用区列表。  **取值范围**：不涉及
+        /// **参数解释**： 负载均衡器所在的可用区列表。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("availability_zone_list", NullValueHandling = NullValueHandling.Ignore)]
         public List<string> AvailabilityZoneList { get; set; }

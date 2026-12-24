@@ -11,19 +11,19 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Elb.V3.Model
 {
     /// <summary>
-    /// **参数解释**：要添加或删除的资源标签。  **约束限制**：不涉及
+    /// **参数解释**： 要添加或删除的资源标签。  **约束限制**： 不涉及
     /// </summary>
     public class ChangeResourceTagOption 
     {
 
         /// <summary>
-        /// **参数解释**：标签的键。  **约束限制**：不能传入空值。  **取值范围**：最大长度36个unicode字符。 不能包含非打印字符\&quot;&#x3D;\&quot;，“*”，“&lt;”，“&gt;”，“\\”，“,”，\&quot;|\&quot;，“/”。  **默认取值**：不涉及
+        /// **参数解释**： 标签的键。  **约束限制**： 不能传入空值。  **取值范围**： 最大长度36个unicode字符。 不能包含非打印字符\&quot;&#x3D;\&quot;，“*”，“&lt;”，“&gt;”，“\\”，“,”，\&quot;|\&quot;，“/”。  **默认取值**： 不涉及
         /// </summary>
         [JsonProperty("key", NullValueHandling = NullValueHandling.Ignore)]
         public string Key { get; set; }
 
         /// <summary>
-        /// **参数解释**：标签的值，可以传入空字符串，表示任何值。  **约束限制**：注意删除标签也需要同时传入标签键值。  **取值范围**：最大长度255个unicode字符。 不能包含非打印字符\&quot;&#x3D;\&quot;，“*”，“&lt;”，“&gt;”，“\\”，“,”，\&quot;|\&quot;，“/”。  **默认取值**：不涉及
+        /// **参数解释**： 标签的值，传入空字符串表示不限制标签值，即匹配任意标签值。  **约束限制**： 注意删除标签也需要同时传入标签键值。  **取值范围**： 最大长度255个unicode字符。 不能包含非打印字符\&quot;&#x3D;\&quot;，“*”，“&lt;”，“&gt;”，“\\”，“,”，\&quot;|\&quot;，“/”。  **默认取值**： 不涉及
         /// </summary>
         [JsonProperty("value", NullValueHandling = NullValueHandling.Ignore)]
         public string Value { get; set; }

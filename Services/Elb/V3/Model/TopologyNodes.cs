@@ -17,25 +17,25 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
     {
 
         /// <summary>
-        /// **取值范围**：拓扑LB节点信息。
+        /// **参数解释**：拓扑LB节点信息。
         /// </summary>
         [JsonProperty("loadbalancers", NullValueHandling = NullValueHandling.Ignore)]
         public List<LoadBalancerNode> Loadbalancers { get; set; }
 
         /// <summary>
-        /// **取值范围**：拓扑EIP节点信息。
+        /// **参数解释**：拓扑EIP节点信息。
         /// </summary>
         [JsonProperty("eips", NullValueHandling = NullValueHandling.Ignore)]
         public List<EipNode> Eips { get; set; }
 
         /// <summary>
-        /// **取值范围**：拓扑监听器节点信息。
+        /// **参数解释**：拓扑监听器节点信息。
         /// </summary>
         [JsonProperty("listeners", NullValueHandling = NullValueHandling.Ignore)]
         public List<ListenerNode> Listeners { get; set; }
 
         /// <summary>
-        /// **取值范围**：拓扑后端服务器组节点信息。
+        /// **参数解释**：拓扑后端服务器组节点信息。
         /// </summary>
         [JsonProperty("pools", NullValueHandling = NullValueHandling.Ignore)]
         public List<PoolNode> Pools { get; set; }

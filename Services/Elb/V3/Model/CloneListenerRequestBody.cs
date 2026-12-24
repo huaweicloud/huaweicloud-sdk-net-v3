@@ -17,7 +17,7 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
     {
 
         /// <summary>
-        /// **参数解释**：复制后的新监听器相关配置。 **约束限制**：不涉及
+        /// **参数解释**： 复制后的新监听器相关配置。 **约束限制**： 不涉及
         /// </summary>
         [JsonProperty("target_listener_params", NullValueHandling = NullValueHandling.Ignore)]
         public List<CloneListenerOption> TargetListenerParams { get; set; }

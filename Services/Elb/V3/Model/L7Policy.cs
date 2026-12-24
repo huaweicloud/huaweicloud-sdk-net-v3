@@ -17,79 +17,79 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
     {
 
         /// <summary>
-        /// **参数解释**：转发策略的转发动作。  **取值范围**： - REDIRECT_TO_POOL：转发到后端服务器组； - REDIRECT_TO_LISTENER：重定向到监听器； - REDIRECT_TO_URL：重定向到URL； - FIXED_RESPONSE：返回固定响应体。  [不支持REDIRECT_TO_URL和FIXED_RESPONSE](tag:hcso_dt)
+        /// **参数解释**： 转发策略的转发动作。  **取值范围**： - REDIRECT_TO_POOL：转发到后端服务器组； - REDIRECT_TO_LISTENER：重定向到监听器； - REDIRECT_TO_URL：重定向到URL； - FIXED_RESPONSE：返回固定响应体。  [不支持REDIRECT_TO_URL和FIXED_RESPONSE](tag:hcso_dt)
         /// </summary>
         [JsonProperty("action", NullValueHandling = NullValueHandling.Ignore)]
         public string Action { get; set; }
 
         /// <summary>
-        /// **参数解释**：转发策略的管理状态。  **取值范围**：只支持设置为true。
+        /// **参数解释**： 转发策略的管理状态，当前只支持设置为true。  **取值范围**： - true：启用管理状态。 - false：关闭管理状态。
         /// </summary>
         [JsonProperty("admin_state_up", NullValueHandling = NullValueHandling.Ignore)]
         public bool? AdminStateUp { get; set; }
 
         /// <summary>
-        /// **参数解释**：转发策略描述信息。  **取值范围**：不涉及
+        /// **参数解释**： 转发策略描述信息。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("description", NullValueHandling = NullValueHandling.Ignore)]
         public string Description { get; set; }
 
         /// <summary>
-        /// **参数解释**：转发策略ID。  **取值范围**：不涉及
+        /// **参数解释**： 转发策略ID。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("id", NullValueHandling = NullValueHandling.Ignore)]
         public string Id { get; set; }
 
         /// <summary>
-        /// **参数解释**：转发策略所属的监听器ID。  **取值范围**：不涉及
+        /// **参数解释**： 转发策略所属的监听器ID。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("listener_id", NullValueHandling = NullValueHandling.Ignore)]
         public string ListenerId { get; set; }
 
         /// <summary>
-        /// **参数解释**：转发策略名称  **取值范围**：不涉及
+        /// **参数解释**： 转发策略名称  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("name", NullValueHandling = NullValueHandling.Ignore)]
         public string Name { get; set; }
 
         /// <summary>
-        /// **参数解释**：转发策略的优先级，不支持更新。  不支持该字段，请勿使用。
+        /// **参数解释**： 转发策略的优先级，不支持更新。  **取值范围**： 不涉及。  不支持该字段，请勿使用。
         /// </summary>
         [JsonProperty("position", NullValueHandling = NullValueHandling.Ignore)]
         public int? Position { get; set; }
 
         /// <summary>
-        /// **参数解释**：转发策略的优先级。数字越小表示优先级越高。  **取值范围**： - 当action为REDIRECT_TO_LISTENER时，支持指定为0-10000。 - 其它action取值，支持指定为1-10000。  [不支持该字段，请勿使用。](tag:hcso_dt)  [荷兰region不支持该字段，请勿使用。](tag:dt)
+        /// **参数解释**： 转发策略的优先级。数字越小表示优先级越高。  **取值范围**： - 当action为REDIRECT_TO_LISTENER时，支持指定为0-10000。 - 其它action取值，支持指定为1-10000。  [不支持该字段，请勿使用。](tag:hcso_dt)  [荷兰region不支持该字段，请勿使用。](tag:dt)
         /// </summary>
         [JsonProperty("priority", NullValueHandling = NullValueHandling.Ignore)]
         public int? Priority { get; set; }
 
         /// <summary>
-        /// **参数解释**：转发策略所在的项目ID。  **取值范围**：不涉及
+        /// **参数解释**： 转发策略所在的项目ID。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("project_id", NullValueHandling = NullValueHandling.Ignore)]
         public string ProjectId { get; set; }
 
         /// <summary>
-        /// **参数解释**：转发策略的配置状态。  **取值范围**： - ACTIVE: 默认值，表示正常。 [- ERROR: 表示当前策略与同一监听器下的其他策略存在相同的规则配置。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs)
+        /// **参数解释**： 转发策略的配置状态。  **取值范围**： - ACTIVE: 默认值，表示正常。 [- ERROR: 表示当前策略与同一监听器下的其他策略存在相同的规则配置。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs)
         /// </summary>
         [JsonProperty("provisioning_status", NullValueHandling = NullValueHandling.Ignore)]
         public string ProvisioningStatus { get; set; }
 
         /// <summary>
-        /// **参数解释**：转发到pool的ID。  **取值范围**：不涉及
+        /// **参数解释**： 转发到的后端服务器组ID。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("redirect_pool_id", NullValueHandling = NullValueHandling.Ignore)]
         public string RedirectPoolId { get; set; }
 
         /// <summary>
-        /// **参数解释**：转发到的listener的ID。  **取值范围**：不涉及
+        /// **参数解释**： 转发到的监听器ID。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("redirect_listener_id", NullValueHandling = NullValueHandling.Ignore)]
         public string RedirectListenerId { get; set; }
 
         /// <summary>
-        /// **参数解释**：转发到的url。  **取值范围**：必须满足格式: protocol://host:port/path?query。  不支持该字段，请勿使用。
+        /// **参数解释**： 转发到的url，不支持该字段，请勿使用。  **取值范围**： 必须满足格式: protocol://host:port/path?query。
         /// </summary>
         [JsonProperty("redirect_url", NullValueHandling = NullValueHandling.Ignore)]
         public string RedirectUrl { get; set; }
@@ -107,7 +107,7 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
         public RedirectUrlConfig RedirectUrlConfig { get; set; }
 
         /// <summary>
-        /// **参数解释**：转发策略服务器组的权重配置。当监听器的高级转发策略功能（enhance_l7policy_enable）开启后才会生效，未开启传入该字段会报错。
+        /// **参数解释**：转发策略服务器组的权重配置。
         /// </summary>
         [JsonProperty("redirect_pools_config", NullValueHandling = NullValueHandling.Ignore)]
         public List<RedirectPoolsConfig> RedirectPoolsConfig { get; set; }
@@ -131,19 +131,19 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
         public FixtedResponseConfig FixedResponseConfig { get; set; }
 
         /// <summary>
-        /// **参数解释**：创建时间。  **取值范围**：格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss&#39;Z&#39;，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
+        /// **参数解释**： 创建时间。  **取值范围**： 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss&#39;Z&#39;，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
         /// </summary>
         [JsonProperty("created_at", NullValueHandling = NullValueHandling.Ignore)]
         public string CreatedAt { get; set; }
 
         /// <summary>
-        /// **参数解释**：更新时间。  **取值范围**：格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss&#39;Z&#39;，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
+        /// **参数解释**： 更新时间。  **取值范围**： 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss&#39;Z&#39;，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
         /// </summary>
         [JsonProperty("updated_at", NullValueHandling = NullValueHandling.Ignore)]
         public string UpdatedAt { get; set; }
 
         /// <summary>
-        /// **参数解释**：企业项目ID。  **取值范围**：不涉及
+        /// **参数解释**： 企业项目ID。获取方式请参见[获取企业项目ID](elb_fl_0008.xml)。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("enterprise_project_id", NullValueHandling = NullValueHandling.Ignore)]
         public string EnterpriseProjectId { get; set; }

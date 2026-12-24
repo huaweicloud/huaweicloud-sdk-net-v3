@@ -22,6 +22,7 @@ namespace HuaweiCloud.SDK.Cc.V2
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
+        [Obsolete("This method is deprecated and will be removed in the future versions")]
         public async Task<BatchCreateDeleteTagsResponse> BatchCreateDeleteTagsAsync(BatchCreateDeleteTagsRequest batchCreateDeleteTagsRequest)
         {
             var urlParam = new Dictionary<string, string>();
@@ -33,6 +34,7 @@ namespace HuaweiCloud.SDK.Cc.V2
             return JsonUtils.DeSerializeNull<BatchCreateDeleteTagsResponse>(response);
         }
 
+        [Obsolete("This method is deprecated and will be removed in the future versions")]
         public AsyncInvoker<BatchCreateDeleteTagsResponse> BatchCreateDeleteTagsAsyncInvoker(BatchCreateDeleteTagsRequest batchCreateDeleteTagsRequest)
         {
             var urlParam = new Dictionary<string, string>();
@@ -50,6 +52,7 @@ namespace HuaweiCloud.SDK.Cc.V2
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
+        [Obsolete("This method is deprecated and will be removed in the future versions")]
         public async Task<CreateTagResponse> CreateTagAsync(CreateTagRequest createTagRequest)
         {
             var urlParam = new Dictionary<string, string>();
@@ -61,6 +64,7 @@ namespace HuaweiCloud.SDK.Cc.V2
             return JsonUtils.DeSerializeNull<CreateTagResponse>(response);
         }
 
+        [Obsolete("This method is deprecated and will be removed in the future versions")]
         public AsyncInvoker<CreateTagResponse> CreateTagAsyncInvoker(CreateTagRequest createTagRequest)
         {
             var urlParam = new Dictionary<string, string>();
@@ -78,6 +82,7 @@ namespace HuaweiCloud.SDK.Cc.V2
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
+        [Obsolete("This method is deprecated and will be removed in the future versions")]
         public async Task<DeleteTagResponse> DeleteTagAsync(DeleteTagRequest deleteTagRequest)
         {
             var urlParam = new Dictionary<string, string>();
@@ -90,6 +95,7 @@ namespace HuaweiCloud.SDK.Cc.V2
             return JsonUtils.DeSerializeNull<DeleteTagResponse>(response);
         }
 
+        [Obsolete("This method is deprecated and will be removed in the future versions")]
         public AsyncInvoker<DeleteTagResponse> DeleteTagAsyncInvoker(DeleteTagRequest deleteTagRequest)
         {
             var urlParam = new Dictionary<string, string>();
@@ -108,6 +114,7 @@ namespace HuaweiCloud.SDK.Cc.V2
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
+        [Obsolete("This method is deprecated and will be removed in the future versions")]
         public async Task<ListDomainTagsResponse> ListDomainTagsAsync(ListDomainTagsRequest listDomainTagsRequest)
         {
             var urlParam = new Dictionary<string, string>();
@@ -118,6 +125,7 @@ namespace HuaweiCloud.SDK.Cc.V2
             return JsonUtils.DeSerialize<ListDomainTagsResponse>(response);
         }
 
+        [Obsolete("This method is deprecated and will be removed in the future versions")]
         public AsyncInvoker<ListDomainTagsResponse> ListDomainTagsAsyncInvoker(ListDomainTagsRequest listDomainTagsRequest)
         {
             var urlParam = new Dictionary<string, string>();
@@ -134,6 +142,7 @@ namespace HuaweiCloud.SDK.Cc.V2
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
+        [Obsolete("This method is deprecated and will be removed in the future versions")]
         public async Task<ListResourceByFilterTagResponse> ListResourceByFilterTagAsync(ListResourceByFilterTagRequest listResourceByFilterTagRequest)
         {
             var urlParam = new Dictionary<string, string>();
@@ -144,6 +153,7 @@ namespace HuaweiCloud.SDK.Cc.V2
             return JsonUtils.DeSerialize<ListResourceByFilterTagResponse>(response);
         }
 
+        [Obsolete("This method is deprecated and will be removed in the future versions")]
         public AsyncInvoker<ListResourceByFilterTagResponse> ListResourceByFilterTagAsyncInvoker(ListResourceByFilterTagRequest listResourceByFilterTagRequest)
         {
             var urlParam = new Dictionary<string, string>();
@@ -160,6 +170,7 @@ namespace HuaweiCloud.SDK.Cc.V2
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
+        [Obsolete("This method is deprecated and will be removed in the future versions")]
         public async Task<ListTagsResponse> ListTagsAsync(ListTagsRequest listTagsRequest)
         {
             var urlParam = new Dictionary<string, string>();
@@ -171,6 +182,7 @@ namespace HuaweiCloud.SDK.Cc.V2
             return JsonUtils.DeSerialize<ListTagsResponse>(response);
         }
 
+        [Obsolete("This method is deprecated and will be removed in the future versions")]
         public AsyncInvoker<ListTagsResponse> ListTagsAsyncInvoker(ListTagsRequest listTagsRequest)
         {
             var urlParam = new Dictionary<string, string>();

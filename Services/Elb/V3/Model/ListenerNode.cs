@@ -17,31 +17,31 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
     {
 
         /// <summary>
-        /// **参数解释**：监听器id。  **取值范围**：不涉及
+        /// **参数解释**： 监听器ID。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("id", NullValueHandling = NullValueHandling.Ignore)]
         public string Id { get; set; }
 
         /// <summary>
-        /// **参数解释**：监听器名称。  **取值范围**：不涉及
+        /// **参数解释**： 监听器名称。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("name", NullValueHandling = NullValueHandling.Ignore)]
         public string Name { get; set; }
 
         /// <summary>
-        /// **参数解释**：监听器协议。  **取值范围**：不涉及
+        /// **参数解释**： 监听器协议。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("protocol", NullValueHandling = NullValueHandling.Ignore)]
         public string Protocol { get; set; }
 
         /// <summary>
-        /// **参数解释**：监听器监听端口。  **取值范围**：不涉及
+        /// **参数解释**： 监听器监听端口。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("protocol_port", NullValueHandling = NullValueHandling.Ignore)]
         public int? ProtocolPort { get; set; }
 
         /// <summary>
-        /// **参数解释**：全端口监听，指定端口监听范围（闭区间)，最多指定10个端口组，每个组范围不可有重叠部分 &gt;仅当protocol_port为0时可以传入。
+        /// **参数解释**： 全端口监听，指定端口监听范围（闭区间），最多指定10个端口组，每个组范围不可有重叠部分。 &gt;仅当protocol_port为0时返回该字段。
         /// </summary>
         [JsonProperty("port_ranges", NullValueHandling = NullValueHandling.Ignore)]
         public List<PortRange> PortRanges { get; set; }

@@ -9285,6 +9285,32 @@ namespace HuaweiCloud.SDK.Rds.V3
         }
         
         /// <summary>
+        /// 关闭自治限流
+        ///
+        /// 关闭指定实例的自治限流功能。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<CloseAutoSqlLimitingResponse> CloseAutoSqlLimitingAsync(CloseAutoSqlLimitingRequest closeAutoSqlLimitingRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(closeAutoSqlLimitingRequest.InstanceId, out var valueOfInstanceId)) urlParam.Add("instance_id", valueOfInstanceId);
+            var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/instances/{instance_id}/ops/auto-sql-limiting", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", closeAutoSqlLimitingRequest);
+            var response = await DoHttpRequestAsync("DELETE", request);
+            return JsonUtils.DeSerialize<CloseAutoSqlLimitingResponse>(response);
+        }
+
+        public AsyncInvoker<CloseAutoSqlLimitingResponse> CloseAutoSqlLimitingAsyncInvoker(CloseAutoSqlLimitingRequest closeAutoSqlLimitingRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(closeAutoSqlLimitingRequest.InstanceId, out var valueOfInstanceId)) urlParam.Add("instance_id", valueOfInstanceId);
+            var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/instances/{instance_id}/ops/auto-sql-limiting", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", closeAutoSqlLimitingRequest);
+            return new AsyncInvoker<CloseAutoSqlLimitingResponse>(this, "DELETE", request, JsonUtils.DeSerialize<CloseAutoSqlLimitingResponse>);
+        }
+        
+        /// <summary>
         /// 查询sql统计列表
         ///
         /// 查询sql统计列表
@@ -9308,6 +9334,32 @@ namespace HuaweiCloud.SDK.Rds.V3
             var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/instances/{instance_id}/sql-statistics", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listSqlStatisticsRequest);
             return new AsyncInvoker<ListSqlStatisticsResponse>(this, "GET", request, JsonUtils.DeSerialize<ListSqlStatisticsResponse>);
+        }
+        
+        /// <summary>
+        /// 设置自治限流
+        ///
+        /// 设置指定实例的自治限流功能。
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public async Task<OpenAutoSqlLimitingResponse> OpenAutoSqlLimitingAsync(OpenAutoSqlLimitingRequest openAutoSqlLimitingRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(openAutoSqlLimitingRequest.InstanceId, out var valueOfInstanceId)) urlParam.Add("instance_id", valueOfInstanceId);
+            var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/instances/{instance_id}/ops/auto-sql-limiting", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", openAutoSqlLimitingRequest);
+            var response = await DoHttpRequestAsync("PUT", request);
+            return JsonUtils.DeSerialize<OpenAutoSqlLimitingResponse>(response);
+        }
+
+        public AsyncInvoker<OpenAutoSqlLimitingResponse> OpenAutoSqlLimitingAsyncInvoker(OpenAutoSqlLimitingRequest openAutoSqlLimitingRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            if (StringUtils.TryConvertToNonEmptyString(openAutoSqlLimitingRequest.InstanceId, out var valueOfInstanceId)) urlParam.Add("instance_id", valueOfInstanceId);
+            var urlPath = HttpUtils.AddUrlPath("/v3/{project_id}/instances/{instance_id}/ops/auto-sql-limiting", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", openAutoSqlLimitingRequest);
+            return new AsyncInvoker<OpenAutoSqlLimitingResponse>(this, "PUT", request, JsonUtils.DeSerialize<OpenAutoSqlLimitingResponse>);
         }
         
         /// <summary>

@@ -17,7 +17,7 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
     {
 
         /// <summary>
-        /// 待删除的证书id列表。
+        /// 待删除的证书ID列表。
         /// </summary>
         [JsonProperty("certificates", NullValueHandling = NullValueHandling.Ignore)]
         public List<string> Certificates { get; set; }

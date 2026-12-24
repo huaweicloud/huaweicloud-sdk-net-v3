@@ -17,13 +17,13 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
     {
 
         /// <summary>
-        /// 批量删除任务id
+        /// **参数解释**： 批量删除任务ID。  **取值范围**： 不涉及。
         /// </summary>
         [JsonProperty("job_id", NullValueHandling = NullValueHandling.Ignore)]
         public string JobId { get; set; }
 
         /// <summary>
-        /// 待删除的监听器id列表。
+        /// **参数解释**： 待删除的监听器ID列表。  **取值范围**： 不涉及。
         /// </summary>
         [JsonProperty("listener_ids", NullValueHandling = NullValueHandling.Ignore)]
         public List<string> ListenerIds { get; set; }

@@ -11,19 +11,19 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Elb.V3.Model
 {
     /// <summary>
-    /// **参数解释**：子任务关联的资源列表
+    /// **参数解释**： 子任务关联的资源列表。 **取值范围**： 不涉及
     /// </summary>
     public class JobEntities 
     {
 
         /// <summary>
-        /// **参数解释**：子任务关联的资源ID。  **取值范围**：不涉及
+        /// **参数解释**： 子任务关联的资源ID。  **取值范围**： 不涉及
         /// </summary>
         [JsonProperty("resource_id", NullValueHandling = NullValueHandling.Ignore)]
         public string ResourceId { get; set; }
 
         /// <summary>
-        /// **参数解释**：子任务关联的资源类型。  **取值范围**： - loadbalancer：弹性负载均衡器。 - listener：监听器。
+        /// **参数解释**： 子任务关联的资源类型。  **取值范围**： - loadbalancer：弹性负载均衡器。 - listener：监听器。
         /// </summary>
         [JsonProperty("resource_type", NullValueHandling = NullValueHandling.Ignore)]
         public string ResourceType { get; set; }

@@ -23,7 +23,7 @@ namespace HuaweiCloud.SDK.Bss.V2.Model
         public string DiscountId { get; set; }
 
         /// <summary>
-        /// 总额，即最终优惠后的金额。 amount&#x3D; official_website_amount - discountAmount。
+        /// 总额，即最终优惠后的金额。 amount&#x3D; official_website_amount - discount_amount。
         /// </summary>
         [JsonProperty("amount", NullValueHandling = NullValueHandling.Ignore)]
         public decimal? Amount { get; set; }
@@ -71,28 +71,34 @@ namespace HuaweiCloud.SDK.Bss.V2.Model
         public List<PeriodProductRatingResult> ProductRatingResults { get; set; }
 
         /// <summary>
-        /// 分期金额的官网价。  说明： 暂只支持CloudPond产品。
+        /// 固定分期价格场景下，分期金额的官网价。
         /// </summary>
         [JsonProperty("installment_official_website_amount", NullValueHandling = NullValueHandling.Ignore)]
         public string InstallmentOfficialWebsiteAmount { get; set; }
 
         /// <summary>
-        /// 分期金额的折扣价。  说明： 暂只支持CloudPond产品。
+        /// 固定分期价格场景下，分期金额的折扣价。
         /// </summary>
         [JsonProperty("installment_official_discount_amount", NullValueHandling = NullValueHandling.Ignore)]
         public string InstallmentOfficialDiscountAmount { get; set; }
 
         /// <summary>
-        /// 分期金额的成交价。  说明： 分期金额的成交价&#x3D;分期金额的官网价-分期金额的折扣价。暂只支持CloudPond产品。
+        /// 固定分期价格场景下，分期金额的成交价。 说明：分期金额的成交价&#x3D;分期金额的官网价-分期金额的折扣价。
         /// </summary>
         [JsonProperty("installment_amount", NullValueHandling = NullValueHandling.Ignore)]
         public string InstallmentAmount { get; set; }
 
         /// <summary>
-        /// 分期付款的周期类型。 2：月 3：年 说明： 暂只支持CloudPond产品。
+        /// 分期付款的周期类型。 2：月 3：年
         /// </summary>
         [JsonProperty("installment_period_type", NullValueHandling = NullValueHandling.Ignore)]
         public int? InstallmentPeriodType { get; set; }
+
+        /// <summary>
+        /// 不固定分期价格场景下，分期金额信息，具体参见表SegmentInstallmentAmount。
+        /// </summary>
+        [JsonProperty("segment_installment_amounts", NullValueHandling = NullValueHandling.Ignore)]
+        public List<SegmentInstallmentAmount> SegmentInstallmentAmounts { get; set; }
 
 
 
@@ -116,6 +122,7 @@ namespace HuaweiCloud.SDK.Bss.V2.Model
             sb.Append("  installmentOfficialDiscountAmount: ").Append(InstallmentOfficialDiscountAmount).Append("\n");
             sb.Append("  installmentAmount: ").Append(InstallmentAmount).Append("\n");
             sb.Append("  installmentPeriodType: ").Append(InstallmentPeriodType).Append("\n");
+            sb.Append("  segmentInstallmentAmounts: ").Append(SegmentInstallmentAmounts).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -147,6 +154,7 @@ namespace HuaweiCloud.SDK.Bss.V2.Model
             if (this.InstallmentOfficialDiscountAmount != input.InstallmentOfficialDiscountAmount || (this.InstallmentOfficialDiscountAmount != null && !this.InstallmentOfficialDiscountAmount.Equals(input.InstallmentOfficialDiscountAmount))) return false;
             if (this.InstallmentAmount != input.InstallmentAmount || (this.InstallmentAmount != null && !this.InstallmentAmount.Equals(input.InstallmentAmount))) return false;
             if (this.InstallmentPeriodType != input.InstallmentPeriodType || (this.InstallmentPeriodType != null && !this.InstallmentPeriodType.Equals(input.InstallmentPeriodType))) return false;
+            if (this.SegmentInstallmentAmounts != input.SegmentInstallmentAmounts || (this.SegmentInstallmentAmounts != null && input.SegmentInstallmentAmounts != null && !this.SegmentInstallmentAmounts.SequenceEqual(input.SegmentInstallmentAmounts))) return false;
 
             return true;
         }
@@ -172,6 +180,7 @@ namespace HuaweiCloud.SDK.Bss.V2.Model
                 if (this.InstallmentOfficialDiscountAmount != null) hashCode = hashCode * 59 + this.InstallmentOfficialDiscountAmount.GetHashCode();
                 if (this.InstallmentAmount != null) hashCode = hashCode * 59 + this.InstallmentAmount.GetHashCode();
                 if (this.InstallmentPeriodType != null) hashCode = hashCode * 59 + this.InstallmentPeriodType.GetHashCode();
+                if (this.SegmentInstallmentAmounts != null) hashCode = hashCode * 59 + this.SegmentInstallmentAmounts.GetHashCode();
                 return hashCode;
             }
         }

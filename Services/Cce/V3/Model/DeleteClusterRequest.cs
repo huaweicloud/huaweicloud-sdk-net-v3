@@ -1424,6 +1424,139 @@ namespace HuaweiCloud.SDK.Cce.V3.Model
             }
         }
 
+        /// <summary>
+        /// **参数解释：** 是否删除集群备份仓库中存储的备份数据。 **约束限制：** 不涉及 **取值范围：** - true或block：执行删除流程，失败则阻塞后续流程。 - try：执行删除流程，失败则忽略，并继续执行后续流程。 - false或skip：跳过删除流程，默认选项。  **默认取值：** false
+        /// </summary>
+        /// <value>**参数解释：** 是否删除集群备份仓库中存储的备份数据。 **约束限制：** 不涉及 **取值范围：** - true或block：执行删除流程，失败则阻塞后续流程。 - try：执行删除流程，失败则忽略，并继续执行后续流程。 - false或skip：跳过删除流程，默认选项。  **默认取值：** false</value>
+        [JsonConverter(typeof(EnumClassConverter<DeleteBackupsEnum>))]
+        public class DeleteBackupsEnum
+        {
+            /// <summary>
+            /// Enum TRUE for value: true
+            /// </summary>
+            public static readonly DeleteBackupsEnum TRUE = new DeleteBackupsEnum("true");
+
+            /// <summary>
+            /// Enum BLOCK for value: block
+            /// </summary>
+            public static readonly DeleteBackupsEnum BLOCK = new DeleteBackupsEnum("block");
+
+            /// <summary>
+            /// Enum TRY for value: try
+            /// </summary>
+            public static readonly DeleteBackupsEnum TRY = new DeleteBackupsEnum("try");
+
+            /// <summary>
+            /// Enum FALSE for value: false
+            /// </summary>
+            public static readonly DeleteBackupsEnum FALSE = new DeleteBackupsEnum("false");
+
+            /// <summary>
+            /// Enum SKIP for value: skip
+            /// </summary>
+            public static readonly DeleteBackupsEnum SKIP = new DeleteBackupsEnum("skip");
+
+            private static readonly Dictionary<string, DeleteBackupsEnum> StaticFields =
+            new Dictionary<string, DeleteBackupsEnum>()
+            {
+                { "true", TRUE },
+                { "block", BLOCK },
+                { "try", TRY },
+                { "false", FALSE },
+                { "skip", SKIP },
+            };
+
+            private string _value;
+
+            public DeleteBackupsEnum()
+            {
+
+            }
+
+            public DeleteBackupsEnum(string value)
+            {
+                _value = value;
+            }
+
+            public static DeleteBackupsEnum FromValue(string value)
+            {
+                if(value == null){
+                    return null;
+                }
+
+                if (StaticFields.ContainsKey(value))
+                {
+                    return StaticFields[value];
+                }
+
+                return null;
+            }
+
+            public string GetValue()
+            {
+                return _value;
+            }
+
+            public override string ToString()
+            {
+                return $"{_value}";
+            }
+
+            public override int GetHashCode()
+            {
+                return this._value.GetHashCode();
+            }
+
+            public override bool Equals(object obj)
+            {
+                if (obj == null)
+                {
+                    return false;
+                }
+
+                if (ReferenceEquals(this, obj))
+                {
+                    return true;
+                }
+
+                if (this.Equals(obj as DeleteBackupsEnum))
+                {
+                    return true;
+                }
+
+                return false;
+            }
+
+            public bool Equals(DeleteBackupsEnum obj)
+            {
+                if ((object)obj == null)
+                {
+                    return false;
+                }
+                return StringComparer.OrdinalIgnoreCase.Equals(this._value, obj.GetValue());
+            }
+
+            public static bool operator ==(DeleteBackupsEnum a, DeleteBackupsEnum b)
+            {
+                if (ReferenceEquals(a, b))
+                {
+                    return true;
+                }
+
+                if ((object)a == null)
+                {
+                    return false;
+                }
+
+                return a.Equals(b);
+            }
+
+            public static bool operator !=(DeleteBackupsEnum a, DeleteBackupsEnum b)
+            {
+                return !(a == b);
+            }
+        }
+
 
         /// <summary>
         /// 集群ID，获取方式请参见[如何获取接口URI中参数](cce_02_0271.xml)。
@@ -1498,6 +1631,12 @@ namespace HuaweiCloud.SDK.Cce.V3.Model
         [SDKProperty("periodic_node_policy", IsQuery = true)]
         [JsonProperty("periodic_node_policy", NullValueHandling = NullValueHandling.Ignore)]
         public PeriodicNodePolicyEnum PeriodicNodePolicy { get; set; }
+        /// <summary>
+        /// **参数解释：** 是否删除集群备份仓库中存储的备份数据。 **约束限制：** 不涉及 **取值范围：** - true或block：执行删除流程，失败则阻塞后续流程。 - try：执行删除流程，失败则忽略，并继续执行后续流程。 - false或skip：跳过删除流程，默认选项。  **默认取值：** false
+        /// </summary>
+        [SDKProperty("delete_backups", IsQuery = true)]
+        [JsonProperty("delete_backups", NullValueHandling = NullValueHandling.Ignore)]
+        public DeleteBackupsEnum DeleteBackups { get; set; }
 
 
         /// <summary>
@@ -1519,6 +1658,7 @@ namespace HuaweiCloud.SDK.Cce.V3.Model
             sb.Append("  tobedeleted: ").Append(Tobedeleted).Append("\n");
             sb.Append("  ondemandNodePolicy: ").Append(OndemandNodePolicy).Append("\n");
             sb.Append("  periodicNodePolicy: ").Append(PeriodicNodePolicy).Append("\n");
+            sb.Append("  deleteBackups: ").Append(DeleteBackups).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -1549,6 +1689,7 @@ namespace HuaweiCloud.SDK.Cce.V3.Model
             if (this.Tobedeleted != input.Tobedeleted) return false;
             if (this.OndemandNodePolicy != input.OndemandNodePolicy) return false;
             if (this.PeriodicNodePolicy != input.PeriodicNodePolicy) return false;
+            if (this.DeleteBackups != input.DeleteBackups) return false;
 
             return true;
         }
@@ -1573,6 +1714,7 @@ namespace HuaweiCloud.SDK.Cce.V3.Model
                 hashCode = hashCode * 59 + this.Tobedeleted.GetHashCode();
                 hashCode = hashCode * 59 + this.OndemandNodePolicy.GetHashCode();
                 hashCode = hashCode * 59 + this.PeriodicNodePolicy.GetHashCode();
+                hashCode = hashCode * 59 + this.DeleteBackups.GetHashCode();
                 return hashCode;
             }
         }

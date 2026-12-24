@@ -17,19 +17,19 @@ namespace HuaweiCloud.SDK.Elb.V3.Model
     {
 
         /// <summary>
-        /// **参数解释**：请求ID。  **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
+        /// **参数解释**： 请求ID。  **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
         /// </summary>
         [JsonProperty("request_id", NullValueHandling = NullValueHandling.Ignore)]
         public string RequestId { get; set; }
 
         /// <summary>
-        /// 批量删除任务id
+        /// **参数解释**： 批量删除任务ID。  **取值范围**： 不涉及。
         /// </summary>
         [JsonProperty("job_id", NullValueHandling = NullValueHandling.Ignore)]
         public string JobId { get; set; }
 
         /// <summary>
-        /// 待删除的负载均衡器id列表。
+        /// **参数解释**： 待删除的负载均衡器id列表。  **取值范围**： 不涉及。
         /// </summary>
         [JsonProperty("loadbalancer_ids", NullValueHandling = NullValueHandling.Ignore)]
         public List<string> LoadbalancerIds { get; set; }

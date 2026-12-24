@@ -11,7 +11,7 @@ using HuaweiCloud.SDK.Core;
 namespace HuaweiCloud.SDK.Elb.V3.Model
 {
     /// <summary>
-    /// **参数解释**：更新回收站配置的请求体。
+    /// **参数解释**： 更新回收站配置的请求体。 **约束限制**： 不涉及。
     /// </summary>
     public class RecycleBinPolicyRequestBody 
     {
