@@ -21,21 +21,21 @@ namespace HuaweiCloud.SDK.Vpc.V3.Model
         /// </summary>
         [SDKProperty("id", IsQuery = true)]
         [JsonProperty("id", NullValueHandling = NullValueHandling.Ignore)]
-        public string Id { get; set; }
+        public List<string> Id { get; set; }
 
         /// <summary>
         /// 使用name过滤或排序
         /// </summary>
         [SDKProperty("name", IsQuery = true)]
         [JsonProperty("name", NullValueHandling = NullValueHandling.Ignore)]
-        public string Name { get; set; }
+        public List<string> Name { get; set; }
 
         /// <summary>
         /// 使用description过滤查询
         /// </summary>
         [SDKProperty("description", IsQuery = true)]
         [JsonProperty("description", NullValueHandling = NullValueHandling.Ignore)]
-        public string Description { get; set; }
+        public List<string> Description { get; set; }
 
         /// <summary>
         /// 功能说明：每页返回的个数 取值范围：0-2000
@@ -51,6 +51,13 @@ namespace HuaweiCloud.SDK.Vpc.V3.Model
         [JsonProperty("marker", NullValueHandling = NullValueHandling.Ignore)]
         public string Marker { get; set; }
 
+        /// <summary>
+        /// **参数解释**： 流量镜像筛选条件的镜像源类型，可以通过此字段过滤流量镜像筛选条件，支持传入多个类型过滤。 **约束限制**： 不涉及。 **取值范围**： - eni：弹性网卡  **默认取值**： 不涉及。
+        /// </summary>
+        [SDKProperty("type", IsQuery = true)]
+        [JsonProperty("type", NullValueHandling = NullValueHandling.Ignore)]
+        public List<string> Type { get; set; }
+
 
 
         /// <summary>
@@ -65,6 +72,7 @@ namespace HuaweiCloud.SDK.Vpc.V3.Model
             sb.Append("  description: ").Append(Description).Append("\n");
             sb.Append("  limit: ").Append(Limit).Append("\n");
             sb.Append("  marker: ").Append(Marker).Append("\n");
+            sb.Append("  type: ").Append(Type).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -83,11 +91,12 @@ namespace HuaweiCloud.SDK.Vpc.V3.Model
         public bool Equals(ListTrafficMirrorFiltersRequest input)
         {
             if (input == null) return false;
-            if (this.Id != input.Id || (this.Id != null && !this.Id.Equals(input.Id))) return false;
-            if (this.Name != input.Name || (this.Name != null && !this.Name.Equals(input.Name))) return false;
-            if (this.Description != input.Description || (this.Description != null && !this.Description.Equals(input.Description))) return false;
+            if (this.Id != input.Id || (this.Id != null && input.Id != null && !this.Id.SequenceEqual(input.Id))) return false;
+            if (this.Name != input.Name || (this.Name != null && input.Name != null && !this.Name.SequenceEqual(input.Name))) return false;
+            if (this.Description != input.Description || (this.Description != null && input.Description != null && !this.Description.SequenceEqual(input.Description))) return false;
             if (this.Limit != input.Limit || (this.Limit != null && !this.Limit.Equals(input.Limit))) return false;
             if (this.Marker != input.Marker || (this.Marker != null && !this.Marker.Equals(input.Marker))) return false;
+            if (this.Type != input.Type || (this.Type != null && input.Type != null && !this.Type.SequenceEqual(input.Type))) return false;
 
             return true;
         }
@@ -105,6 +114,7 @@ namespace HuaweiCloud.SDK.Vpc.V3.Model
                 if (this.Description != null) hashCode = hashCode * 59 + this.Description.GetHashCode();
                 if (this.Limit != null) hashCode = hashCode * 59 + this.Limit.GetHashCode();
                 if (this.Marker != null) hashCode = hashCode * 59 + this.Marker.GetHashCode();
+                if (this.Type != null) hashCode = hashCode * 59 + this.Type.GetHashCode();
                 return hashCode;
             }
         }

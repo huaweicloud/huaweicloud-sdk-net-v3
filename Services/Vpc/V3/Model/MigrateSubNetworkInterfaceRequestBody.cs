@@ -23,10 +23,10 @@ namespace HuaweiCloud.SDK.Vpc.V3.Model
         public bool? DryRun { get; set; }
 
         /// <summary>
-        /// 
+        /// 迁移辅助弹性网卡的请求体
         /// </summary>
         [JsonProperty("migration_info", NullValueHandling = NullValueHandling.Ignore)]
-        public MigrateSubNetworkInterfaceOption MigrationInfo { get; set; }
+        public List<MigrateSubNetworkInterfaceOption> MigrationInfo { get; set; }
 
 
 
@@ -58,7 +58,7 @@ namespace HuaweiCloud.SDK.Vpc.V3.Model
         {
             if (input == null) return false;
             if (this.DryRun != input.DryRun || (this.DryRun != null && !this.DryRun.Equals(input.DryRun))) return false;
-            if (this.MigrationInfo != input.MigrationInfo || (this.MigrationInfo != null && !this.MigrationInfo.Equals(input.MigrationInfo))) return false;
+            if (this.MigrationInfo != input.MigrationInfo || (this.MigrationInfo != null && input.MigrationInfo != null && !this.MigrationInfo.SequenceEqual(input.MigrationInfo))) return false;
 
             return true;
         }

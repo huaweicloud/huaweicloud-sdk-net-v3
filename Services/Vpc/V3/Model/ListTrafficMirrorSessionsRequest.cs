@@ -21,77 +21,77 @@ namespace HuaweiCloud.SDK.Vpc.V3.Model
         /// </summary>
         [SDKProperty("id", IsQuery = true)]
         [JsonProperty("id", NullValueHandling = NullValueHandling.Ignore)]
-        public string Id { get; set; }
+        public List<string> Id { get; set; }
 
         /// <summary>
         /// 使用镜像会话名称过滤或排序
         /// </summary>
         [SDKProperty("name", IsQuery = true)]
         [JsonProperty("name", NullValueHandling = NullValueHandling.Ignore)]
-        public string Name { get; set; }
+        public List<string> Name { get; set; }
 
         /// <summary>
         /// 使用镜像会话描述过滤
         /// </summary>
         [SDKProperty("description", IsQuery = true)]
         [JsonProperty("description", NullValueHandling = NullValueHandling.Ignore)]
-        public string Description { get; set; }
+        public List<string> Description { get; set; }
 
         /// <summary>
         /// 使用筛选条件ID过滤
         /// </summary>
         [SDKProperty("traffic_mirror_filter_id", IsQuery = true)]
         [JsonProperty("traffic_mirror_filter_id", NullValueHandling = NullValueHandling.Ignore)]
-        public string TrafficMirrorFilterId { get; set; }
+        public List<string> TrafficMirrorFilterId { get; set; }
 
         /// <summary>
         /// 使用镜像目的ID过滤
         /// </summary>
         [SDKProperty("traffic_mirror_target_id", IsQuery = true)]
         [JsonProperty("traffic_mirror_target_id", NullValueHandling = NullValueHandling.Ignore)]
-        public string TrafficMirrorTargetId { get; set; }
+        public List<string> TrafficMirrorTargetId { get; set; }
 
         /// <summary>
         /// 使用镜像目的类型过滤
         /// </summary>
         [SDKProperty("traffic_mirror_target_type", IsQuery = true)]
         [JsonProperty("traffic_mirror_target_type", NullValueHandling = NullValueHandling.Ignore)]
-        public string TrafficMirrorTargetType { get; set; }
+        public List<string> TrafficMirrorTargetType { get; set; }
 
         /// <summary>
         /// 使用VNI过滤
         /// </summary>
         [SDKProperty("virtual_network_id", IsQuery = true)]
         [JsonProperty("virtual_network_id", NullValueHandling = NullValueHandling.Ignore)]
-        public string VirtualNetworkId { get; set; }
+        public List<int?> VirtualNetworkId { get; set; }
 
         /// <summary>
         /// 使用最大传输单元MTU过滤
         /// </summary>
         [SDKProperty("packet_length", IsQuery = true)]
         [JsonProperty("packet_length", NullValueHandling = NullValueHandling.Ignore)]
-        public string PacketLength { get; set; }
+        public List<int?> PacketLength { get; set; }
 
         /// <summary>
         /// 使用镜像会话优先级过滤
         /// </summary>
         [SDKProperty("priority", IsQuery = true)]
         [JsonProperty("priority", NullValueHandling = NullValueHandling.Ignore)]
-        public string Priority { get; set; }
+        public List<int?> Priority { get; set; }
 
         /// <summary>
         /// 使用enabled过滤
         /// </summary>
         [SDKProperty("enabled", IsQuery = true)]
         [JsonProperty("enabled", NullValueHandling = NullValueHandling.Ignore)]
-        public string Enabled { get; set; }
+        public bool? Enabled { get; set; }
 
         /// <summary>
         /// 使用镜像源类型过滤
         /// </summary>
         [SDKProperty("type", IsQuery = true)]
         [JsonProperty("type", NullValueHandling = NullValueHandling.Ignore)]
-        public string Type { get; set; }
+        public List<string> Type { get; set; }
 
         /// <summary>
         /// 功能说明：每页返回的个数 取值范围：0-2000
@@ -147,17 +147,17 @@ namespace HuaweiCloud.SDK.Vpc.V3.Model
         public bool Equals(ListTrafficMirrorSessionsRequest input)
         {
             if (input == null) return false;
-            if (this.Id != input.Id || (this.Id != null && !this.Id.Equals(input.Id))) return false;
-            if (this.Name != input.Name || (this.Name != null && !this.Name.Equals(input.Name))) return false;
-            if (this.Description != input.Description || (this.Description != null && !this.Description.Equals(input.Description))) return false;
-            if (this.TrafficMirrorFilterId != input.TrafficMirrorFilterId || (this.TrafficMirrorFilterId != null && !this.TrafficMirrorFilterId.Equals(input.TrafficMirrorFilterId))) return false;
-            if (this.TrafficMirrorTargetId != input.TrafficMirrorTargetId || (this.TrafficMirrorTargetId != null && !this.TrafficMirrorTargetId.Equals(input.TrafficMirrorTargetId))) return false;
-            if (this.TrafficMirrorTargetType != input.TrafficMirrorTargetType || (this.TrafficMirrorTargetType != null && !this.TrafficMirrorTargetType.Equals(input.TrafficMirrorTargetType))) return false;
-            if (this.VirtualNetworkId != input.VirtualNetworkId || (this.VirtualNetworkId != null && !this.VirtualNetworkId.Equals(input.VirtualNetworkId))) return false;
-            if (this.PacketLength != input.PacketLength || (this.PacketLength != null && !this.PacketLength.Equals(input.PacketLength))) return false;
-            if (this.Priority != input.Priority || (this.Priority != null && !this.Priority.Equals(input.Priority))) return false;
+            if (this.Id != input.Id || (this.Id != null && input.Id != null && !this.Id.SequenceEqual(input.Id))) return false;
+            if (this.Name != input.Name || (this.Name != null && input.Name != null && !this.Name.SequenceEqual(input.Name))) return false;
+            if (this.Description != input.Description || (this.Description != null && input.Description != null && !this.Description.SequenceEqual(input.Description))) return false;
+            if (this.TrafficMirrorFilterId != input.TrafficMirrorFilterId || (this.TrafficMirrorFilterId != null && input.TrafficMirrorFilterId != null && !this.TrafficMirrorFilterId.SequenceEqual(input.TrafficMirrorFilterId))) return false;
+            if (this.TrafficMirrorTargetId != input.TrafficMirrorTargetId || (this.TrafficMirrorTargetId != null && input.TrafficMirrorTargetId != null && !this.TrafficMirrorTargetId.SequenceEqual(input.TrafficMirrorTargetId))) return false;
+            if (this.TrafficMirrorTargetType != input.TrafficMirrorTargetType || (this.TrafficMirrorTargetType != null && input.TrafficMirrorTargetType != null && !this.TrafficMirrorTargetType.SequenceEqual(input.TrafficMirrorTargetType))) return false;
+            if (this.VirtualNetworkId != input.VirtualNetworkId || (this.VirtualNetworkId != null && input.VirtualNetworkId != null && !this.VirtualNetworkId.SequenceEqual(input.VirtualNetworkId))) return false;
+            if (this.PacketLength != input.PacketLength || (this.PacketLength != null && input.PacketLength != null && !this.PacketLength.SequenceEqual(input.PacketLength))) return false;
+            if (this.Priority != input.Priority || (this.Priority != null && input.Priority != null && !this.Priority.SequenceEqual(input.Priority))) return false;
             if (this.Enabled != input.Enabled || (this.Enabled != null && !this.Enabled.Equals(input.Enabled))) return false;
-            if (this.Type != input.Type || (this.Type != null && !this.Type.Equals(input.Type))) return false;
+            if (this.Type != input.Type || (this.Type != null && input.Type != null && !this.Type.SequenceEqual(input.Type))) return false;
             if (this.Limit != input.Limit || (this.Limit != null && !this.Limit.Equals(input.Limit))) return false;
             if (this.Marker != input.Marker || (this.Marker != null && !this.Marker.Equals(input.Marker))) return false;
 

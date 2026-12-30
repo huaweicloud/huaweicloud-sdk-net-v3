@@ -23,6 +23,16 @@ namespace HuaweiCloud.SDK.Cloudtest.V1
             "https://cloudtest-ext.sa-brazil-1.myhuaweicloud.com");
         public static readonly Region AP_SOUTHEAST_3 = new Region("ap-southeast-3",
             "https://cloudtest-ext.ap-southeast-3.myhuaweicloud.com");
+        public static readonly Region ME_EAST_1 = new Region("me-east-1",
+            "https://testplan.me-east-1.myhuaweicloud.com");
+        public static readonly Region AF_SOUTH_1 = new Region("af-south-1",
+            "https://testplan.af-south-1.myhuaweicloud.com");
+        public static readonly Region LA_SOUTH_2 = new Region("la-south-2",
+            "https://cloudtest-ext.la-south-2.myhuaweicloud.com");
+        public static readonly Region TR_WEST_1 = new Region("tr-west-1",
+            "https://testplan.tr-west-1.myhuaweicloud.com");
+        public static readonly Region AF_NORTH_1 = new Region("af-north-1",
+            "https://testplan.af-north-1.myhuaweicloud.com");
         
         private static readonly IRegionProvider Provider = RegionProviderChain.GetDefault("CLOUDTEST");
 
@@ -36,6 +46,11 @@ namespace HuaweiCloud.SDK.Cloudtest.V1
                 { "la-north-2", LA_NORTH_2 },
                 { "sa-brazil-1", SA_BRAZIL_1 },
                 { "ap-southeast-3", AP_SOUTHEAST_3 },
+                { "me-east-1", ME_EAST_1 },
+                { "af-south-1", AF_SOUTH_1 },
+                { "la-south-2", LA_SOUTH_2 },
+                { "tr-west-1", TR_WEST_1 },
+                { "af-north-1", AF_NORTH_1 },
         };
 
         public static Region ValueOf(string regionId)

@@ -44,6 +44,13 @@ namespace HuaweiCloud.SDK.Vpc.V2.Model
         [JsonProperty("enterprise_project_id", NullValueHandling = NullValueHandling.Ignore)]
         public string EnterpriseProjectId { get; set; }
 
+        /// <summary>
+        /// 功能说明：远端IP地址组ID。您可以登录管理控制台，在IP地址组页面查看该ID。 约束：和remote_ip_prefix，remote_group_id功能互斥。
+        /// </summary>
+        [SDKProperty("remote_address_group_id", IsQuery = true)]
+        [JsonProperty("remote_address_group_id", NullValueHandling = NullValueHandling.Ignore)]
+        public string RemoteAddressGroupId { get; set; }
+
 
 
         /// <summary>
@@ -57,6 +64,7 @@ namespace HuaweiCloud.SDK.Vpc.V2.Model
             sb.Append("  marker: ").Append(Marker).Append("\n");
             sb.Append("  vpcId: ").Append(VpcId).Append("\n");
             sb.Append("  enterpriseProjectId: ").Append(EnterpriseProjectId).Append("\n");
+            sb.Append("  remoteAddressGroupId: ").Append(RemoteAddressGroupId).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -79,6 +87,7 @@ namespace HuaweiCloud.SDK.Vpc.V2.Model
             if (this.Marker != input.Marker || (this.Marker != null && !this.Marker.Equals(input.Marker))) return false;
             if (this.VpcId != input.VpcId || (this.VpcId != null && !this.VpcId.Equals(input.VpcId))) return false;
             if (this.EnterpriseProjectId != input.EnterpriseProjectId || (this.EnterpriseProjectId != null && !this.EnterpriseProjectId.Equals(input.EnterpriseProjectId))) return false;
+            if (this.RemoteAddressGroupId != input.RemoteAddressGroupId || (this.RemoteAddressGroupId != null && !this.RemoteAddressGroupId.Equals(input.RemoteAddressGroupId))) return false;
 
             return true;
         }
@@ -95,6 +104,7 @@ namespace HuaweiCloud.SDK.Vpc.V2.Model
                 if (this.Marker != null) hashCode = hashCode * 59 + this.Marker.GetHashCode();
                 if (this.VpcId != null) hashCode = hashCode * 59 + this.VpcId.GetHashCode();
                 if (this.EnterpriseProjectId != null) hashCode = hashCode * 59 + this.EnterpriseProjectId.GetHashCode();
+                if (this.RemoteAddressGroupId != null) hashCode = hashCode * 59 + this.RemoteAddressGroupId.GetHashCode();
                 return hashCode;
             }
         }

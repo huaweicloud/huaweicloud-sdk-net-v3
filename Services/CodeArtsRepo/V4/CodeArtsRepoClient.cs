@@ -8469,6 +8469,30 @@ namespace HuaweiCloud.SDK.CodeArtsRepo.V4
         }
         
         /// <summary>
+        /// 创建用户个人的临时访问令牌
+        ///
+        /// 创建用户个人的临时访问令牌
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public CreateUsersImpersonationBearerTokenResponse CreateUsersImpersonationBearerToken(CreateUsersImpersonationBearerTokenRequest createUsersImpersonationBearerTokenRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v4/users/impersonation-bearer-tokens", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", createUsersImpersonationBearerTokenRequest);
+            var response = DoHttpRequestSync("POST", request);
+            return JsonUtils.DeSerialize<CreateUsersImpersonationBearerTokenResponse>(response);
+        }
+
+        public SyncInvoker<CreateUsersImpersonationBearerTokenResponse> CreateUsersImpersonationBearerTokenInvoker(CreateUsersImpersonationBearerTokenRequest createUsersImpersonationBearerTokenRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v4/users/impersonation-bearer-tokens", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", createUsersImpersonationBearerTokenRequest);
+            return new SyncInvoker<CreateUsersImpersonationBearerTokenResponse>(this, "POST", request, JsonUtils.DeSerialize<CreateUsersImpersonationBearerTokenResponse>);
+        }
+        
+        /// <summary>
         /// 删除ssh公钥
         ///
         /// 删除ssh公钥
@@ -8571,6 +8595,37 @@ namespace HuaweiCloud.SDK.CodeArtsRepo.V4
             var urlPath = HttpUtils.AddUrlPath("/v4/user/keys", urlParam);
             var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listUserKeysRequest);
             return new SyncInvoker<ListUserKeysResponse>(this, "GET", request, JsonUtils.DeSerialize<ListUserKeysResponse>);
+        }
+        
+        /// <summary>
+        /// 获取用户个人的临时访问令牌
+        ///
+        /// 获取用户个人的临时访问令牌
+        /// 
+        /// Please refer to HUAWEI cloud API Explorer for details.
+        /// </summary>
+        public ListUsersImpersonationBearerTokensResponse ListUsersImpersonationBearerTokens(ListUsersImpersonationBearerTokensRequest listUsersImpersonationBearerTokensRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v4/users/impersonation-bearer-tokens", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listUsersImpersonationBearerTokensRequest);
+            var response = DoHttpRequestSync("GET", request);
+            var listUsersImpersonationBearerTokensResponse = JsonUtils.DeSerializeNull<ListUsersImpersonationBearerTokensResponse>(response);
+            listUsersImpersonationBearerTokensResponse.Body = JsonUtils.DeSerializeList<ImpersonationToken>(response);
+            return listUsersImpersonationBearerTokensResponse;
+        }
+
+        public SyncInvoker<ListUsersImpersonationBearerTokensResponse> ListUsersImpersonationBearerTokensInvoker(ListUsersImpersonationBearerTokensRequest listUsersImpersonationBearerTokensRequest)
+        {
+            var urlParam = new Dictionary<string, string>();
+            var urlPath = HttpUtils.AddUrlPath("/v4/users/impersonation-bearer-tokens", urlParam);
+            var request = HttpUtils.InitSdkRequest(urlPath, "application/json", listUsersImpersonationBearerTokensRequest);
+            return new SyncInvoker<ListUsersImpersonationBearerTokensResponse>(this, "GET", request, response =>
+            {
+                var listUsersImpersonationBearerTokensResponse = JsonUtils.DeSerializeNull<ListUsersImpersonationBearerTokensResponse>(response);
+                listUsersImpersonationBearerTokensResponse.Body = JsonUtils.DeSerializeList<ImpersonationToken>(response);
+                return listUsersImpersonationBearerTokensResponse;
+            });
         }
         
         /// <summary>

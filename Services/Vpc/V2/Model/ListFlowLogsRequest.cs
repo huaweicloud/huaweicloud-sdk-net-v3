@@ -566,7 +566,7 @@ namespace HuaweiCloud.SDK.Vpc.V2.Model
         /// </summary>
         [SDKProperty("limit", IsQuery = true)]
         [JsonProperty("limit", NullValueHandling = NullValueHandling.Ignore)]
-        public string Limit { get; set; }
+        public int? Limit { get; set; }
 
         /// <summary>
         /// 分页查询起始的资源ID，为空时为查询第一页

@@ -21,77 +21,77 @@ namespace HuaweiCloud.SDK.Vpc.V3.Model
         /// </summary>
         [SDKProperty("id", IsQuery = true)]
         [JsonProperty("id", NullValueHandling = NullValueHandling.Ignore)]
-        public string Id { get; set; }
+        public List<string> Id { get; set; }
 
         /// <summary>
         /// 使用规则描述过滤
         /// </summary>
         [SDKProperty("description", IsQuery = true)]
         [JsonProperty("description", NullValueHandling = NullValueHandling.Ignore)]
-        public string Description { get; set; }
+        public List<string> Description { get; set; }
 
         /// <summary>
         /// 使用筛选条件ID过滤
         /// </summary>
         [SDKProperty("traffic_mirror_filter_id", IsQuery = true)]
         [JsonProperty("traffic_mirror_filter_id", NullValueHandling = NullValueHandling.Ignore)]
-        public string TrafficMirrorFilterId { get; set; }
+        public List<string> TrafficMirrorFilterId { get; set; }
 
         /// <summary>
         /// 使用规则方向过滤
         /// </summary>
         [SDKProperty("direction", IsQuery = true)]
         [JsonProperty("direction", NullValueHandling = NullValueHandling.Ignore)]
-        public string Direction { get; set; }
+        public List<string> Direction { get; set; }
 
         /// <summary>
         /// 使用规则协议过滤
         /// </summary>
         [SDKProperty("protocol", IsQuery = true)]
         [JsonProperty("protocol", NullValueHandling = NullValueHandling.Ignore)]
-        public string Protocol { get; set; }
+        public List<string> Protocol { get; set; }
 
         /// <summary>
         /// 使用规则源网段过滤
         /// </summary>
         [SDKProperty("source_cidr_block", IsQuery = true)]
         [JsonProperty("source_cidr_block", NullValueHandling = NullValueHandling.Ignore)]
-        public string SourceCidrBlock { get; set; }
+        public List<string> SourceCidrBlock { get; set; }
 
         /// <summary>
         /// 使用规则目的网段过滤
         /// </summary>
         [SDKProperty("destination_cidr_block", IsQuery = true)]
         [JsonProperty("destination_cidr_block", NullValueHandling = NullValueHandling.Ignore)]
-        public string DestinationCidrBlock { get; set; }
+        public List<string> DestinationCidrBlock { get; set; }
 
         /// <summary>
         /// 使用规则源端口范围过滤
         /// </summary>
         [SDKProperty("source_port_range", IsQuery = true)]
         [JsonProperty("source_port_range", NullValueHandling = NullValueHandling.Ignore)]
-        public string SourcePortRange { get; set; }
+        public List<string> SourcePortRange { get; set; }
 
         /// <summary>
         /// 使用规则目的端口范围过滤
         /// </summary>
         [SDKProperty("destination_port_range", IsQuery = true)]
         [JsonProperty("destination_port_range", NullValueHandling = NullValueHandling.Ignore)]
-        public string DestinationPortRange { get; set; }
+        public List<string> DestinationPortRange { get; set; }
 
         /// <summary>
         /// 使用规则action过滤
         /// </summary>
         [SDKProperty("action", IsQuery = true)]
         [JsonProperty("action", NullValueHandling = NullValueHandling.Ignore)]
-        public string Action { get; set; }
+        public List<string> Action { get; set; }
 
         /// <summary>
         /// 使用规则优先级过滤
         /// </summary>
         [SDKProperty("priority", IsQuery = true)]
         [JsonProperty("priority", NullValueHandling = NullValueHandling.Ignore)]
-        public string Priority { get; set; }
+        public List<int?> Priority { get; set; }
 
         /// <summary>
         /// 功能说明：每页返回的个数 取值范围：0-2000
@@ -106,6 +106,13 @@ namespace HuaweiCloud.SDK.Vpc.V3.Model
         [SDKProperty("marker", IsQuery = true)]
         [JsonProperty("marker", NullValueHandling = NullValueHandling.Ignore)]
         public string Marker { get; set; }
+
+        /// <summary>
+        /// **参数解释**： 镜像源类型，可以通过此字段过滤流量镜像筛选规则，支持传入多个类型进行过滤。 **取值范围**： - eni：弹性网卡  **约束限制**： 不涉及。 **默认取值**： 不涉及。
+        /// </summary>
+        [SDKProperty("type", IsQuery = true)]
+        [JsonProperty("type", NullValueHandling = NullValueHandling.Ignore)]
+        public List<string> Type { get; set; }
 
 
 
@@ -129,6 +136,7 @@ namespace HuaweiCloud.SDK.Vpc.V3.Model
             sb.Append("  priority: ").Append(Priority).Append("\n");
             sb.Append("  limit: ").Append(Limit).Append("\n");
             sb.Append("  marker: ").Append(Marker).Append("\n");
+            sb.Append("  type: ").Append(Type).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -147,19 +155,20 @@ namespace HuaweiCloud.SDK.Vpc.V3.Model
         public bool Equals(ListTrafficMirrorFilterRulesRequest input)
         {
             if (input == null) return false;
-            if (this.Id != input.Id || (this.Id != null && !this.Id.Equals(input.Id))) return false;
-            if (this.Description != input.Description || (this.Description != null && !this.Description.Equals(input.Description))) return false;
-            if (this.TrafficMirrorFilterId != input.TrafficMirrorFilterId || (this.TrafficMirrorFilterId != null && !this.TrafficMirrorFilterId.Equals(input.TrafficMirrorFilterId))) return false;
-            if (this.Direction != input.Direction || (this.Direction != null && !this.Direction.Equals(input.Direction))) return false;
-            if (this.Protocol != input.Protocol || (this.Protocol != null && !this.Protocol.Equals(input.Protocol))) return false;
-            if (this.SourceCidrBlock != input.SourceCidrBlock || (this.SourceCidrBlock != null && !this.SourceCidrBlock.Equals(input.SourceCidrBlock))) return false;
-            if (this.DestinationCidrBlock != input.DestinationCidrBlock || (this.DestinationCidrBlock != null && !this.DestinationCidrBlock.Equals(input.DestinationCidrBlock))) return false;
-            if (this.SourcePortRange != input.SourcePortRange || (this.SourcePortRange != null && !this.SourcePortRange.Equals(input.SourcePortRange))) return false;
-            if (this.DestinationPortRange != input.DestinationPortRange || (this.DestinationPortRange != null && !this.DestinationPortRange.Equals(input.DestinationPortRange))) return false;
-            if (this.Action != input.Action || (this.Action != null && !this.Action.Equals(input.Action))) return false;
-            if (this.Priority != input.Priority || (this.Priority != null && !this.Priority.Equals(input.Priority))) return false;
+            if (this.Id != input.Id || (this.Id != null && input.Id != null && !this.Id.SequenceEqual(input.Id))) return false;
+            if (this.Description != input.Description || (this.Description != null && input.Description != null && !this.Description.SequenceEqual(input.Description))) return false;
+            if (this.TrafficMirrorFilterId != input.TrafficMirrorFilterId || (this.TrafficMirrorFilterId != null && input.TrafficMirrorFilterId != null && !this.TrafficMirrorFilterId.SequenceEqual(input.TrafficMirrorFilterId))) return false;
+            if (this.Direction != input.Direction || (this.Direction != null && input.Direction != null && !this.Direction.SequenceEqual(input.Direction))) return false;
+            if (this.Protocol != input.Protocol || (this.Protocol != null && input.Protocol != null && !this.Protocol.SequenceEqual(input.Protocol))) return false;
+            if (this.SourceCidrBlock != input.SourceCidrBlock || (this.SourceCidrBlock != null && input.SourceCidrBlock != null && !this.SourceCidrBlock.SequenceEqual(input.SourceCidrBlock))) return false;
+            if (this.DestinationCidrBlock != input.DestinationCidrBlock || (this.DestinationCidrBlock != null && input.DestinationCidrBlock != null && !this.DestinationCidrBlock.SequenceEqual(input.DestinationCidrBlock))) return false;
+            if (this.SourcePortRange != input.SourcePortRange || (this.SourcePortRange != null && input.SourcePortRange != null && !this.SourcePortRange.SequenceEqual(input.SourcePortRange))) return false;
+            if (this.DestinationPortRange != input.DestinationPortRange || (this.DestinationPortRange != null && input.DestinationPortRange != null && !this.DestinationPortRange.SequenceEqual(input.DestinationPortRange))) return false;
+            if (this.Action != input.Action || (this.Action != null && input.Action != null && !this.Action.SequenceEqual(input.Action))) return false;
+            if (this.Priority != input.Priority || (this.Priority != null && input.Priority != null && !this.Priority.SequenceEqual(input.Priority))) return false;
             if (this.Limit != input.Limit || (this.Limit != null && !this.Limit.Equals(input.Limit))) return false;
             if (this.Marker != input.Marker || (this.Marker != null && !this.Marker.Equals(input.Marker))) return false;
+            if (this.Type != input.Type || (this.Type != null && input.Type != null && !this.Type.SequenceEqual(input.Type))) return false;
 
             return true;
         }
@@ -185,6 +194,7 @@ namespace HuaweiCloud.SDK.Vpc.V3.Model
                 if (this.Priority != null) hashCode = hashCode * 59 + this.Priority.GetHashCode();
                 if (this.Limit != null) hashCode = hashCode * 59 + this.Limit.GetHashCode();
                 if (this.Marker != null) hashCode = hashCode * 59 + this.Marker.GetHashCode();
+                if (this.Type != null) hashCode = hashCode * 59 + this.Type.GetHashCode();
                 return hashCode;
             }
         }

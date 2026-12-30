@@ -65,7 +65,7 @@ namespace HuaweiCloud.SDK.Vpc.V3.Model
         public DateTime? UpdatedAt { get; set; }
 
         /// <summary>
-        /// 参数解释： 流量镜像筛选条件的镜像源类型。 取值范围： eni：弹性网卡
+        /// **参数解释**： 流量镜像筛选条件的镜像源类型。 **取值范围**： - eni：弹性网卡。
         /// </summary>
         [JsonProperty("type", NullValueHandling = NullValueHandling.Ignore)]
         public string Type { get; set; }

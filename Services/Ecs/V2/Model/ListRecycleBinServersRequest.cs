@@ -285,9 +285,9 @@ namespace HuaweiCloud.SDK.Ecs.V2.Model
         /// <summary>
         /// 
         /// </summary>
-        [SDKProperty("tags_key", IsQuery = true)]
-        [JsonProperty("tags_key", NullValueHandling = NullValueHandling.Ignore)]
-        public List<string> TagsKey { get; set; }
+        [SDKProperty("sort_key", IsQuery = true)]
+        [JsonProperty("sort_key", NullValueHandling = NullValueHandling.Ignore)]
+        public List<string> SortKey { get; set; }
 
 
 
@@ -307,7 +307,7 @@ namespace HuaweiCloud.SDK.Ecs.V2.Model
             sb.Append("  name: ").Append(Name).Append("\n");
             sb.Append("  offset: ").Append(Offset).Append("\n");
             sb.Append("  tags: ").Append(Tags).Append("\n");
-            sb.Append("  tagsKey: ").Append(TagsKey).Append("\n");
+            sb.Append("  sortKey: ").Append(SortKey).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -335,7 +335,7 @@ namespace HuaweiCloud.SDK.Ecs.V2.Model
             if (this.Name != input.Name || (this.Name != null && !this.Name.Equals(input.Name))) return false;
             if (this.Offset != input.Offset || (this.Offset != null && !this.Offset.Equals(input.Offset))) return false;
             if (this.Tags != input.Tags || (this.Tags != null && input.Tags != null && !this.Tags.SequenceEqual(input.Tags))) return false;
-            if (this.TagsKey != input.TagsKey || (this.TagsKey != null && input.TagsKey != null && !this.TagsKey.SequenceEqual(input.TagsKey))) return false;
+            if (this.SortKey != input.SortKey || (this.SortKey != null && input.SortKey != null && !this.SortKey.SequenceEqual(input.SortKey))) return false;
 
             return true;
         }
@@ -357,7 +357,7 @@ namespace HuaweiCloud.SDK.Ecs.V2.Model
                 if (this.Name != null) hashCode = hashCode * 59 + this.Name.GetHashCode();
                 if (this.Offset != null) hashCode = hashCode * 59 + this.Offset.GetHashCode();
                 if (this.Tags != null) hashCode = hashCode * 59 + this.Tags.GetHashCode();
-                if (this.TagsKey != null) hashCode = hashCode * 59 + this.TagsKey.GetHashCode();
+                if (this.SortKey != null) hashCode = hashCode * 59 + this.SortKey.GetHashCode();
                 return hashCode;
             }
         }

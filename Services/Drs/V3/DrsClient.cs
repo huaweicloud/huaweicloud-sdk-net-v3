@@ -251,6 +251,7 @@ namespace HuaweiCloud.SDK.Drs.V3
         /// 
         /// Please refer to HUAWEI cloud API Explorer for details.
         /// </summary>
+        [Obsolete("This method is deprecated and will be removed in the future versions")]
         public BatchListStructDetailResponse BatchListStructDetail(BatchListStructDetailRequest batchListStructDetailRequest)
         {
             var urlParam = new Dictionary<string, string>();
@@ -261,6 +262,7 @@ namespace HuaweiCloud.SDK.Drs.V3
             return JsonUtils.DeSerialize<BatchListStructDetailResponse>(response);
         }
 
+        [Obsolete("This method is deprecated and will be removed in the future versions")]
         public SyncInvoker<BatchListStructDetailResponse> BatchListStructDetailInvoker(BatchListStructDetailRequest batchListStructDetailRequest)
         {
             var urlParam = new Dictionary<string, string>();

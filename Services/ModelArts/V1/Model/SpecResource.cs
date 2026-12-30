@@ -41,6 +41,12 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
         public string PoolGroupId { get; set; }
 
         /// <summary>
+        /// **参数解释**：资源池创建训练作业使用的资源规格，如：“ma-hp.modelarts.bm.npu.arm.snt9e.five”。 **约束限制**：异构资源池下发同构作业时需填写。 **取值范围**：不涉及。 **默认取值**：不涉及。
+        /// </summary>
+        [JsonProperty("pool_resource_flavor", NullValueHandling = NullValueHandling.Ignore)]
+        public string PoolResourceFlavor { get; set; }
+
+        /// <summary>
         /// 
         /// </summary>
         [JsonProperty("main_container_customized_flavor", NullValueHandling = NullValueHandling.Ignore)]
@@ -59,6 +65,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             sb.Append("  nodeCount: ").Append(NodeCount).Append("\n");
             sb.Append("  poolId: ").Append(PoolId).Append("\n");
             sb.Append("  poolGroupId: ").Append(PoolGroupId).Append("\n");
+            sb.Append("  poolResourceFlavor: ").Append(PoolResourceFlavor).Append("\n");
             sb.Append("  mainContainerCustomizedFlavor: ").Append(MainContainerCustomizedFlavor).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
@@ -82,6 +89,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
             if (this.NodeCount != input.NodeCount || (this.NodeCount != null && !this.NodeCount.Equals(input.NodeCount))) return false;
             if (this.PoolId != input.PoolId || (this.PoolId != null && !this.PoolId.Equals(input.PoolId))) return false;
             if (this.PoolGroupId != input.PoolGroupId || (this.PoolGroupId != null && !this.PoolGroupId.Equals(input.PoolGroupId))) return false;
+            if (this.PoolResourceFlavor != input.PoolResourceFlavor || (this.PoolResourceFlavor != null && !this.PoolResourceFlavor.Equals(input.PoolResourceFlavor))) return false;
             if (this.MainContainerCustomizedFlavor != input.MainContainerCustomizedFlavor || (this.MainContainerCustomizedFlavor != null && !this.MainContainerCustomizedFlavor.Equals(input.MainContainerCustomizedFlavor))) return false;
 
             return true;
@@ -99,6 +107,7 @@ namespace HuaweiCloud.SDK.ModelArts.V1.Model
                 if (this.NodeCount != null) hashCode = hashCode * 59 + this.NodeCount.GetHashCode();
                 if (this.PoolId != null) hashCode = hashCode * 59 + this.PoolId.GetHashCode();
                 if (this.PoolGroupId != null) hashCode = hashCode * 59 + this.PoolGroupId.GetHashCode();
+                if (this.PoolResourceFlavor != null) hashCode = hashCode * 59 + this.PoolResourceFlavor.GetHashCode();
                 if (this.MainContainerCustomizedFlavor != null) hashCode = hashCode * 59 + this.MainContainerCustomizedFlavor.GetHashCode();
                 return hashCode;
             }
